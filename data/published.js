@@ -6587,5 +6587,14 @@ window.FA_PUBLISHED = [
 "camera-shutter:20",
 "arrow-right-arrow-left:35",
 "message-sms:22",
-"square-danish-krone:6"
+"square-danish-krone:6",
+"mars-stroke-h:8",
+"face-persevering:0",
+"seal-exclamation:7",
+"t-rex:26",
+"line-height:6",
+"rouble:1",
+"square-o:22",
+"shield-dog:21",
+"capsule:3"
 ];

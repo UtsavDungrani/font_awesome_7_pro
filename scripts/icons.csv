@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-inbox,26,fa-sharp-duotone fa-thin fa-inbox,Inbox,Sharp Duotone Thin
-arrow-alt-from-right,3,fa-thin fa-arrow-alt-from-right,Arrow Alt From Right,Thin
-registered,2,fa-light fa-registered,Registered,Light
-balloon,24,fa-sharp-duotone fa-regular fa-balloon,Balloon,Sharp Duotone Regular
-elephant,9,fa-duotone fa-thin fa-elephant,Elephant,Duotone Thin
-trillium,2,fa-light fa-trillium,Trillium,Light
-arrow-turn-right,22,fa-sharp fa-thin fa-arrow-turn-right,Arrow Turn Right,Sharp Thin
-glass-martini-alt,1,fa-regular fa-glass-martini-alt,Glass Martini Alt,Regular
-television,9,fa-duotone fa-thin fa-television,Television,Duotone Thin
 chemex,6,fa-duotone fa-chemex,Chemex,Duotone Solid
 hand-point-ribbon,7,fa-duotone fa-light fa-hand-point-ribbon,Hand Point Ribbon,Duotone Light
 sneaker,7,fa-duotone fa-light fa-sneaker,Sneaker,Duotone Light

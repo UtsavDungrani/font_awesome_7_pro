@@ -6533,5 +6533,14 @@ window.FA_PUBLISHED = [
 "bell-on:26",
 "user-hair-long:0",
 "not-equal:1",
-"inbox:10"
+"inbox:10",
+"inbox:26",
+"arrow-alt-from-right:3",
+"registered:2",
+"balloon:24",
+"elephant:9",
+"trillium:2",
+"arrow-turn-right:22",
+"glass-martini-alt:1",
+"television:9"
 ];

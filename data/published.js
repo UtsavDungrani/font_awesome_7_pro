@@ -6515,5 +6515,14 @@ window.FA_PUBLISHED = [
 "circle-t:3",
 "down-from-dotted-line:1",
 "plane-arrival:9",
-"train-tram:23"
+"train-tram:23",
+"bow-arrow:1",
+"umbrella:33",
+"moped:3",
+"calendar-circle-exclamation:2",
+"card-spade:3",
+"circle-sort-up:2",
+"circle-bolt:0",
+"hat-witch:26",
+"head-side-mask:25"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bow-arrow,1,fa-regular fa-bow-arrow,Bow Arrow,Regular
-umbrella,33,fa-utility-duo fa-semibold fa-umbrella,Umbrella,Utility Duo Semibold
-moped,3,fa-thin fa-moped,Moped,Thin
-calendar-circle-exclamation,2,fa-light fa-calendar-circle-exclamation,Calendar Circle Exclamation,Light
-card-spade,3,fa-thin fa-card-spade,Card Spade,Thin
-circle-sort-up,2,fa-light fa-circle-sort-up,Circle Sort Up,Light
-circle-bolt,0,fa-solid fa-circle-bolt,Circle Bolt,Solid
-hat-witch,26,fa-sharp-duotone fa-thin fa-hat-witch,Hat Witch,Sharp Duotone Thin
-head-side-mask,25,fa-sharp-duotone fa-solid fa-head-side-mask,Head Side Mask,Sharp Duotone Solid
 circle-minus,1,fa-regular fa-circle-minus,Circle Minus,Regular
 fire-flame,25,fa-sharp-duotone fa-solid fa-fire-flame,Fire Flame,Sharp Duotone Solid
 file-circle-xmark,25,fa-sharp-duotone fa-solid fa-file-circle-xmark,File Circle Xmark,Sharp Duotone Solid

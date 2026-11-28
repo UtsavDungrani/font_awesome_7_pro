@@ -6551,5 +6551,14 @@ window.FA_PUBLISHED = [
 "cart-plus:20",
 "menorah:26",
 "soap:8",
-"bucket:7"
+"bucket:7",
+"home:10",
+"t-rex:24",
+"tick:24",
+"circle-heart:3",
+"bracket:9",
+"slider-circle:24",
+"table-rows-remove-below:3",
+"storybook:4",
+"square-manat:22"
 ];

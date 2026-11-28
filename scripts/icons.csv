@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-home,10,fa-etch fa-solid fa-home,Home,Etch Solid
-t-rex,24,fa-sharp-duotone fa-regular fa-t-rex,T Rex,Sharp Duotone Regular
-tick,24,fa-sharp-duotone fa-regular fa-tick,Tick,Sharp Duotone Regular
-circle-heart,3,fa-thin fa-circle-heart,Circle Heart,Thin
-bracket,9,fa-duotone fa-thin fa-bracket,Bracket,Duotone Thin
-slider-circle,24,fa-sharp-duotone fa-regular fa-slider-circle,Slider Circle,Sharp Duotone Regular
-table-rows-remove-below,3,fa-thin fa-table-rows-remove-below,Table Rows Remove Below,Thin
-storybook,4,fa-brands fa-storybook,Storybook,Brands
-square-manat,22,fa-sharp fa-thin fa-square-manat,Square Manat,Sharp Thin
 caret-circle-right,22,fa-sharp fa-thin fa-caret-circle-right,Caret Circle Right,Sharp Thin
 hourglass,12,fa-jelly fa-regular fa-hourglass,Hourglass,Jelly Regular
 octopus,20,fa-sharp fa-regular fa-octopus,Octopus,Sharp Regular

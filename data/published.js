@@ -6596,5 +6596,14 @@ window.FA_PUBLISHED = [
 "rouble:1",
 "square-o:22",
 "shield-dog:21",
-"capsule:3"
+"capsule:3",
+"octagon-divide:20",
+"hydra:1",
+"tent-arrow-left-right:6",
+"card-heart:0",
+"award:6",
+"grip-dots-vertical:2",
+"5:25",
+"jack-o-lantern:6",
+"midi:22"
 ];

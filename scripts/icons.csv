@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-octagon-divide,20,fa-sharp fa-regular fa-octagon-divide,Octagon Divide,Sharp Regular
-hydra,1,fa-regular fa-hydra,Hydra,Regular
-tent-arrow-left-right,6,fa-duotone fa-tent-arrow-left-right,Tent Arrow Left Right,Duotone Solid
-card-heart,0,fa-solid fa-card-heart,Card Heart,Solid
-award,6,fa-duotone fa-award,Award,Duotone Solid
-grip-dots-vertical,2,fa-light fa-grip-dots-vertical,Grip Dots Vertical,Light
-5,25,fa-sharp-duotone fa-solid fa-5,5,Sharp Duotone Solid
-jack-o-lantern,6,fa-duotone fa-jack-o-lantern,Jack O Lantern,Duotone Solid
-midi,22,fa-sharp fa-thin fa-midi,Midi,Sharp Thin
 slider-circle,20,fa-sharp fa-regular fa-slider-circle,Slider Circle,Sharp Regular
 wand-sparkles,7,fa-duotone fa-light fa-wand-sparkles,Wand Sparkles,Duotone Light
 icicles,25,fa-sharp-duotone fa-solid fa-icicles,Icicles,Sharp Duotone Solid

@@ -6569,5 +6569,14 @@ window.FA_PUBLISHED = [
 "ampersand:7",
 "dial-min:1",
 "face-sleeping:19",
-"bitcoin-sign:22"
+"bitcoin-sign:22",
+"film:12",
+"face-persevering:26",
+"square-z:24",
+"mars-double:9",
+"user-bounty-hunter:26",
+"dice-d4:7",
+"face-confused:1",
+"speaker:8",
+"cart-shopping:10"
 ];

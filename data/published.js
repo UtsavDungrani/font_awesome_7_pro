@@ -6614,5 +6614,14 @@ window.FA_PUBLISHED = [
 "republican:1",
 "bow-archery:22",
 "dog-leashed:6",
-"bus-school:23"
+"bus-school:23",
+"bracket-round-right:26",
+"toothbrush:24",
+"octopus:23",
+"file-caret-up:20",
+"pen-alt:6",
+"hexagon-vertical-nft:23",
+"cloud-arrow-down:23",
+"fire-smoke:22",
+"shredder:1"
 ];

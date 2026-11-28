@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-caret-circle-right,22,fa-sharp fa-thin fa-caret-circle-right,Caret Circle Right,Sharp Thin
-hourglass,12,fa-jelly fa-regular fa-hourglass,Hourglass,Jelly Regular
-octopus,20,fa-sharp fa-regular fa-octopus,Octopus,Sharp Regular
-shield-cross,19,fa-sharp fa-light fa-shield-cross,Shield Cross,Sharp Light
-square-arrow-down-right,6,fa-duotone fa-square-arrow-down-right,Square Arrow Down Right,Duotone Solid
-ampersand,7,fa-duotone fa-light fa-ampersand,Ampersand,Duotone Light
-dial-min,1,fa-regular fa-dial-min,Dial Min,Regular
-face-sleeping,19,fa-sharp fa-light fa-face-sleeping,Face Sleeping,Sharp Light
-bitcoin-sign,22,fa-sharp fa-thin fa-bitcoin-sign,Bitcoin Sign,Sharp Thin
 film,12,fa-jelly fa-regular fa-film,Film,Jelly Regular
 face-persevering,26,fa-sharp-duotone fa-thin fa-face-persevering,Face Persevering,Sharp Duotone Thin
 square-z,24,fa-sharp-duotone fa-regular fa-square-z,Square Z,Sharp Duotone Regular

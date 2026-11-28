@@ -6560,5 +6560,14 @@ window.FA_PUBLISHED = [
 "slider-circle:24",
 "table-rows-remove-below:3",
 "storybook:4",
-"square-manat:22"
+"square-manat:22",
+"caret-circle-right:22",
+"hourglass:12",
+"octopus:20",
+"shield-cross:19",
+"square-arrow-down-right:6",
+"ampersand:7",
+"dial-min:1",
+"face-sleeping:19",
+"bitcoin-sign:22"
 ];

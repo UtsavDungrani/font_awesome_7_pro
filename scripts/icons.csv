@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-long-arrow-alt-right,2,fa-light fa-long-arrow-alt-right,Long Arrow Alt Right,Light
-g,20,fa-sharp fa-regular fa-g,G,Sharp Regular
-life-ring,23,fa-sharp-duotone fa-light fa-life-ring,Life Ring,Sharp Duotone Light
-book-tanakh,8,fa-duotone fa-regular fa-book-tanakh,Book Tanakh,Duotone Regular
-tamale,23,fa-sharp-duotone fa-light fa-tamale,Tamale,Sharp Duotone Light
-camera-shutter,20,fa-sharp fa-regular fa-camera-shutter,Camera Shutter,Sharp Regular
-arrow-right-arrow-left,35,fa-vellum fa-solid fa-arrow-right-arrow-left,Arrow Right Arrow Left,Vellum Solid
-message-sms,22,fa-sharp fa-thin fa-message-sms,Message Sms,Sharp Thin
-square-danish-krone,6,fa-duotone fa-square-danish-krone,Square Danish Krone,Duotone Solid
 mars-stroke-h,8,fa-duotone fa-regular fa-mars-stroke-h,Mars Stroke H,Duotone Regular
 face-persevering,0,fa-solid fa-face-persevering,Face Persevering,Solid
 seal-exclamation,7,fa-duotone fa-light fa-seal-exclamation,Seal Exclamation,Duotone Light

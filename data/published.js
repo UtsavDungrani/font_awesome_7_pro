@@ -6578,5 +6578,14 @@ window.FA_PUBLISHED = [
 "dice-d4:7",
 "face-confused:1",
 "speaker:8",
-"cart-shopping:10"
+"cart-shopping:10",
+"long-arrow-alt-right:2",
+"g:20",
+"life-ring:23",
+"book-tanakh:8",
+"tamale:23",
+"camera-shutter:20",
+"arrow-right-arrow-left:35",
+"message-sms:22",
+"square-danish-krone:6"
 ];

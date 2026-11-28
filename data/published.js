@@ -6542,5 +6542,14 @@ window.FA_PUBLISHED = [
 "trillium:2",
 "arrow-turn-right:22",
 "glass-martini-alt:1",
-"television:9"
+"television:9",
+"chemex:6",
+"hand-point-ribbon:7",
+"sneaker:7",
+"podcast:26",
+"fish-fins:24",
+"cart-plus:20",
+"menorah:26",
+"soap:8",
+"bucket:7"
 ];

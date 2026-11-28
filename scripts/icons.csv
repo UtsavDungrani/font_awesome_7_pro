@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-chemex,6,fa-duotone fa-chemex,Chemex,Duotone Solid
-hand-point-ribbon,7,fa-duotone fa-light fa-hand-point-ribbon,Hand Point Ribbon,Duotone Light
-sneaker,7,fa-duotone fa-light fa-sneaker,Sneaker,Duotone Light
-podcast,26,fa-sharp-duotone fa-thin fa-podcast,Podcast,Sharp Duotone Thin
-fish-fins,24,fa-sharp-duotone fa-regular fa-fish-fins,Fish Fins,Sharp Duotone Regular
-cart-plus,20,fa-sharp fa-regular fa-cart-plus,Cart Plus,Sharp Regular
-menorah,26,fa-sharp-duotone fa-thin fa-menorah,Menorah,Sharp Duotone Thin
-soap,8,fa-duotone fa-regular fa-soap,Soap,Duotone Regular
-bucket,7,fa-duotone fa-light fa-bucket,Bucket,Duotone Light
 home,10,fa-etch fa-solid fa-home,Home,Etch Solid
 t-rex,24,fa-sharp-duotone fa-regular fa-t-rex,T Rex,Sharp Duotone Regular
 tick,24,fa-sharp-duotone fa-regular fa-tick,Tick,Sharp Duotone Regular

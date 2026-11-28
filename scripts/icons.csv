@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-minus,1,fa-regular fa-circle-minus,Circle Minus,Regular
-fire-flame,25,fa-sharp-duotone fa-solid fa-fire-flame,Fire Flame,Sharp Duotone Solid
-file-circle-xmark,25,fa-sharp-duotone fa-solid fa-file-circle-xmark,File Circle Xmark,Sharp Duotone Solid
-droplet-plus,19,fa-sharp fa-light fa-droplet-plus,Droplet Plus,Sharp Light
-circle-polish-zloty,8,fa-duotone fa-regular fa-circle-polish-zloty,Circle Polish Zloty,Duotone Regular
-bell-on,26,fa-sharp-duotone fa-thin fa-bell-on,Bell On,Sharp Duotone Thin
-user-hair-long,0,fa-solid fa-user-hair-long,User Hair Long,Solid
-not-equal,1,fa-regular fa-not-equal,Not Equal,Regular
-inbox,10,fa-etch fa-solid fa-inbox,Inbox,Etch Solid
 inbox,26,fa-sharp-duotone fa-thin fa-inbox,Inbox,Sharp Duotone Thin
 arrow-alt-from-right,3,fa-thin fa-arrow-alt-from-right,Arrow Alt From Right,Thin
 registered,2,fa-light fa-registered,Registered,Light

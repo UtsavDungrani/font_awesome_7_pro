@@ -6524,5 +6524,14 @@ window.FA_PUBLISHED = [
 "circle-sort-up:2",
 "circle-bolt:0",
 "hat-witch:26",
-"head-side-mask:25"
+"head-side-mask:25",
+"circle-minus:1",
+"fire-flame:25",
+"file-circle-xmark:25",
+"droplet-plus:19",
+"circle-polish-zloty:8",
+"bell-on:26",
+"user-hair-long:0",
+"not-equal:1",
+"inbox:10"
 ];

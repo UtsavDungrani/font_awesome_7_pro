@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-lamp-floor,20,fa-sharp fa-regular fa-lamp-floor,Lamp Floor,Sharp Regular
-people-dress,25,fa-sharp-duotone fa-solid fa-people-dress,People Dress,Sharp Duotone Solid
-hurricane,24,fa-sharp-duotone fa-regular fa-hurricane,Hurricane,Sharp Duotone Regular
-ruler-triangle,7,fa-duotone fa-light fa-ruler-triangle,Ruler Triangle,Duotone Light
-ear-waveform,1,fa-regular fa-ear-waveform,Ear Waveform,Regular
-table-cells-split,24,fa-sharp-duotone fa-regular fa-table-cells-split,Table Cells Split,Sharp Duotone Regular
-glass-whiskey,1,fa-regular fa-glass-whiskey,Glass Whiskey,Regular
-chart-pie-simple-circle-currency,6,fa-duotone fa-chart-pie-simple-circle-currency,Chart Pie Simple Circle Currency,Duotone Solid
-disc-drive,26,fa-sharp-duotone fa-thin fa-disc-drive,Disc Drive,Sharp Duotone Thin
 mill-sign,19,fa-sharp fa-light fa-mill-sign,Mill Sign,Sharp Light
 car-siren,25,fa-sharp-duotone fa-solid fa-car-siren,Car Siren,Sharp Duotone Solid
 link-simple,22,fa-sharp fa-thin fa-link-simple,Link Simple,Sharp Thin

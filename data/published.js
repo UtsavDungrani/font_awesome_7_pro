@@ -6623,5 +6623,14 @@ window.FA_PUBLISHED = [
 "hexagon-vertical-nft:23",
 "cloud-arrow-down:23",
 "fire-smoke:22",
-"shredder:1"
+"shredder:1",
+"lamp-floor:20",
+"people-dress:25",
+"hurricane:24",
+"ruler-triangle:7",
+"ear-waveform:1",
+"table-cells-split:24",
+"glass-whiskey:1",
+"chart-pie-simple-circle-currency:6",
+"disc-drive:26"
 ];

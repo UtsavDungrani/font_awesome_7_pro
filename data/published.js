@@ -6605,5 +6605,14 @@ window.FA_PUBLISHED = [
 "grip-dots-vertical:2",
 "5:25",
 "jack-o-lantern:6",
-"midi:22"
+"midi:22",
+"slider-circle:20",
+"wand-sparkles:7",
+"icicles:25",
+"screen-users:6",
+"bird:25",
+"republican:1",
+"bow-archery:22",
+"dog-leashed:6",
+"bus-school:23"
 ];

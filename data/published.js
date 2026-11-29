@@ -6740,5 +6740,14 @@ window.FA_PUBLISHED = [
 "arrow-down-long-to-line:23",
 "expand-wide:2",
 "angry:20",
-"external-link-alt:9"
+"external-link-alt:9",
+"address-book:9",
+"cart-circle-arrow-down:6",
+"function:23",
+"circle-yen:24",
+"drumstick-bite:24",
+"code-simple:23",
+"file-zip:9",
+"camera-rotate:20",
+"stadium:22"
 ];

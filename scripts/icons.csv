@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-address-book,9,fa-duotone fa-thin fa-address-book,Address Book,Duotone Thin
-cart-circle-arrow-down,6,fa-duotone fa-cart-circle-arrow-down,Cart Circle Arrow Down,Duotone Solid
-function,23,fa-sharp-duotone fa-light fa-function,Function,Sharp Duotone Light
-circle-yen,24,fa-sharp-duotone fa-regular fa-circle-yen,Circle Yen,Sharp Duotone Regular
-drumstick-bite,24,fa-sharp-duotone fa-regular fa-drumstick-bite,Drumstick Bite,Sharp Duotone Regular
-code-simple,23,fa-sharp-duotone fa-light fa-code-simple,Code Simple,Sharp Duotone Light
-file-zip,9,fa-duotone fa-thin fa-file-zip,File Zip,Duotone Thin
-camera-rotate,20,fa-sharp fa-regular fa-camera-rotate,Camera Rotate,Sharp Regular
-stadium,22,fa-sharp fa-thin fa-stadium,Stadium,Sharp Thin
 head-side,25,fa-sharp-duotone fa-solid fa-head-side,Head Side,Sharp Duotone Solid
 square-9,3,fa-thin fa-square-9,Square 9,Thin
 alarm-plus,3,fa-thin fa-alarm-plus,Alarm Plus,Thin

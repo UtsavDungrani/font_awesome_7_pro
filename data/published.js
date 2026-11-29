@@ -6749,5 +6749,14 @@ window.FA_PUBLISHED = [
 "code-simple:23",
 "file-zip:9",
 "camera-rotate:20",
-"stadium:22"
+"stadium:22",
+"head-side:25",
+"square-9:3",
+"alarm-plus:3",
+"cross:2",
+"chestnut:23",
+"dialpad:23",
+"subway:33",
+"user-chef-hair-long:2",
+"redo-alt:7"
 ];

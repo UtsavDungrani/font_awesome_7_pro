@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-head-side,25,fa-sharp-duotone fa-solid fa-head-side,Head Side,Sharp Duotone Solid
-square-9,3,fa-thin fa-square-9,Square 9,Thin
-alarm-plus,3,fa-thin fa-alarm-plus,Alarm Plus,Thin
-cross,2,fa-light fa-cross,Cross,Light
-chestnut,23,fa-sharp-duotone fa-light fa-chestnut,Chestnut,Sharp Duotone Light
-dialpad,23,fa-sharp-duotone fa-light fa-dialpad,Dialpad,Sharp Duotone Light
-subway,33,fa-utility-duo fa-semibold fa-subway,Subway,Utility Duo Semibold
-user-chef-hair-long,2,fa-light fa-user-chef-hair-long,User Chef Hair Long,Light
-redo-alt,7,fa-duotone fa-light fa-redo-alt,Redo Alt,Duotone Light
 laptop-slash,3,fa-thin fa-laptop-slash,Laptop Slash,Thin
 plane-landing-gear,7,fa-duotone fa-light fa-plane-landing-gear,Plane Landing Gear,Duotone Light
 clock-ten-thirty,7,fa-duotone fa-light fa-clock-ten-thirty,Clock Ten Thirty,Duotone Light

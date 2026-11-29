@@ -6758,5 +6758,14 @@ window.FA_PUBLISHED = [
 "dialpad:23",
 "subway:33",
 "user-chef-hair-long:2",
-"redo-alt:7"
+"redo-alt:7",
+"laptop-slash:3",
+"plane-landing-gear:7",
+"clock-ten-thirty:7",
+"plane-arrival:1",
+"calendar-arrow-up:22",
+"webhook:7",
+"up-to-dotted-line:19",
+"font:6",
+"table-bar:20"
 ];

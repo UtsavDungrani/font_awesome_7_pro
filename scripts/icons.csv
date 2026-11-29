@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-laptop-slash,3,fa-thin fa-laptop-slash,Laptop Slash,Thin
-plane-landing-gear,7,fa-duotone fa-light fa-plane-landing-gear,Plane Landing Gear,Duotone Light
-clock-ten-thirty,7,fa-duotone fa-light fa-clock-ten-thirty,Clock Ten Thirty,Duotone Light
-plane-arrival,1,fa-regular fa-plane-arrival,Plane Arrival,Regular
-calendar-arrow-up,22,fa-sharp fa-thin fa-calendar-arrow-up,Calendar Arrow Up,Sharp Thin
-webhook,7,fa-duotone fa-light fa-webhook,Webhook,Duotone Light
-up-to-dotted-line,19,fa-sharp fa-light fa-up-to-dotted-line,Up To Dotted Line,Sharp Light
-font,6,fa-duotone fa-font,Font,Duotone Solid
-table-bar,20,fa-sharp fa-regular fa-table-bar,Table Bar,Sharp Regular
 utility-pole,2,fa-light fa-utility-pole,Utility Pole,Light
 hand-receiving,26,fa-sharp-duotone fa-thin fa-hand-receiving,Hand Receiving,Sharp Duotone Thin
 square-code,1,fa-regular fa-square-code,Square Code,Regular

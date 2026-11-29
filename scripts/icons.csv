@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-gifts,9,fa-duotone fa-thin fa-gifts,Gifts,Duotone Thin
-atlas,7,fa-duotone fa-light fa-atlas,Atlas,Duotone Light
-wine-glass-alt,24,fa-sharp-duotone fa-regular fa-wine-glass-alt,Wine Glass Alt,Sharp Duotone Regular
-almost-equal-to,7,fa-duotone fa-light fa-almost-equal-to,Almost Equal To,Duotone Light
-clock-rotate-left,2,fa-light fa-clock-rotate-left,Clock Rotate Left,Light
-republican,21,fa-sharp fa-solid fa-republican,Republican,Sharp Solid
-square-quarters,0,fa-solid fa-square-quarters,Square Quarters,Solid
-arrow-down-to-square,3,fa-thin fa-arrow-down-to-square,Arrow Down To Square,Thin
-arrow-alt-circle-left,22,fa-sharp fa-thin fa-arrow-alt-circle-left,Arrow Alt Circle Left,Sharp Thin
 cloud-xmark,8,fa-duotone fa-regular fa-cloud-xmark,Cloud Xmark,Duotone Regular
 font-awesome-alt,4,fa-brands fa-font-awesome-alt,Font Awesome Alt,Brands
 table-tennis-paddle,24,fa-sharp-duotone fa-regular fa-table-tennis-paddle,Table Tennis Paddle,Sharp Duotone Regular

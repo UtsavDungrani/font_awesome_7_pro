@@ -6659,5 +6659,14 @@ window.FA_PUBLISHED = [
 "person-swimming-pool:3",
 "knife-kitchen:19",
 "scroll-torah:0",
-"hashtag-lock:6"
+"hashtag-lock:6",
+"gifts:9",
+"atlas:7",
+"wine-glass-alt:24",
+"almost-equal-to:7",
+"clock-rotate-left:2",
+"republican:21",
+"square-quarters:0",
+"arrow-down-to-square:3",
+"arrow-alt-circle-left:22"
 ];

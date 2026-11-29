@@ -6713,5 +6713,14 @@ window.FA_PUBLISHED = [
 "ice-cream:8",
 "tree:35",
 "accent-grave:1",
-"file-xml:22"
+"file-xml:22",
+"square-cedi:6",
+"person-meditating:24",
+"sidebar-flip:9",
+"q:8",
+"quote-left:15",
+"book-circle-arrow-right:2",
+"arrow-down-to-line:19",
+"wreath-laurel:24",
+"phone-xmark:20"
 ];

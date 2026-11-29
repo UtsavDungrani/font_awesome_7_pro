@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-moon-full-inverse,8,fa-duotone fa-regular fa-moon-full-inverse,Moon Full Inverse,Duotone Regular
-hexagon,21,fa-sharp fa-solid fa-hexagon,Hexagon,Sharp Solid
-bell,19,fa-sharp fa-light fa-bell,Bell,Sharp Light
-add,16,fa-notdog fa-solid fa-add,Add,Notdog Solid
-comment-question,22,fa-sharp fa-thin fa-comment-question,Comment Question,Sharp Thin
-arrow-down-long-to-line,23,fa-sharp-duotone fa-light fa-arrow-down-long-to-line,Arrow Down Long To Line,Sharp Duotone Light
-expand-wide,2,fa-light fa-expand-wide,Expand Wide,Light
-angry,20,fa-sharp fa-regular fa-angry,Angry,Sharp Regular
-external-link-alt,9,fa-duotone fa-thin fa-external-link-alt,External Link Alt,Duotone Thin
 address-book,9,fa-duotone fa-thin fa-address-book,Address Book,Duotone Thin
 cart-circle-arrow-down,6,fa-duotone fa-cart-circle-arrow-down,Cart Circle Arrow Down,Duotone Solid
 function,23,fa-sharp-duotone fa-light fa-function,Function,Sharp Duotone Light

@@ -6731,5 +6731,14 @@ window.FA_PUBLISHED = [
 "clinic-medical:24",
 "tv-retro:32",
 "cog:36",
-"gas-pump-right:25"
+"gas-pump-right:25",
+"moon-full-inverse:8",
+"hexagon:21",
+"bell:19",
+"add:16",
+"comment-question:22",
+"arrow-down-long-to-line:23",
+"expand-wide:2",
+"angry:20",
+"external-link-alt:9"
 ];

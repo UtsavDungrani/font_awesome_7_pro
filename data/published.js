@@ -6668,5 +6668,14 @@ window.FA_PUBLISHED = [
 "republican:21",
 "square-quarters:0",
 "arrow-down-to-square:3",
-"arrow-alt-circle-left:22"
+"arrow-alt-circle-left:22",
+"cloud-xmark:8",
+"font-awesome-alt:4",
+"table-tennis-paddle:24",
+"hippo:19",
+"magnifying-glass-plus:1",
+"location-crosshairs-slash:22",
+"gauge-circle-plus:25",
+"k:25",
+"bars:15"
 ];

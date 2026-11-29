@@ -6686,5 +6686,14 @@ window.FA_PUBLISHED = [
 "hands-holding-dollar:21",
 "copy:23",
 "temperature-3:26",
-"sun-alt:8"
+"sun-alt:8",
+"hand-point-up:3",
+"bag-shopping:26",
+"circle-3:3",
+"cart-flatbed-suitcase:20",
+"pen-nib:2",
+"inbox:25",
+"notdef:32",
+"face-hand-peeking:3",
+"meat:26"
 ];

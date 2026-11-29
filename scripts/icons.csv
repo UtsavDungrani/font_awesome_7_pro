@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand-point-up,3,fa-thin fa-hand-point-up,Hand Point Up,Thin
-bag-shopping,26,fa-sharp-duotone fa-thin fa-bag-shopping,Bag Shopping,Sharp Duotone Thin
-circle-3,3,fa-thin fa-circle-3,Circle 3,Thin
-cart-flatbed-suitcase,20,fa-sharp fa-regular fa-cart-flatbed-suitcase,Cart Flatbed Suitcase,Sharp Regular
-pen-nib,2,fa-light fa-pen-nib,Pen Nib,Light
-inbox,25,fa-sharp-duotone fa-solid fa-inbox,Inbox,Sharp Duotone Solid
-notdef,32,fa-utility fa-semibold fa-notdef,Notdef,Utility Semibold
-face-hand-peeking,3,fa-thin fa-face-hand-peeking,Face Hand Peeking,Thin
-meat,26,fa-sharp-duotone fa-thin fa-meat,Meat,Sharp Duotone Thin
 strawberry,3,fa-thin fa-strawberry,Strawberry,Thin
 camera-slash,19,fa-sharp fa-light fa-camera-slash,Camera Slash,Sharp Light
 circle-k,6,fa-duotone fa-circle-k,Circle K,Duotone Solid

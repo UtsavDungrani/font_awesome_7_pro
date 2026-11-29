@@ -6650,5 +6650,14 @@ window.FA_PUBLISHED = [
 "leaf:6",
 "motorcycle:22",
 "circle-divide:0",
-"comment-exclamation:2"
+"comment-exclamation:2",
+"horizontal-rule:8",
+"location-arrow:5",
+"school-lock:3",
+"phone-office:2",
+"octagon-plus:9",
+"person-swimming-pool:3",
+"knife-kitchen:19",
+"scroll-torah:0",
+"hashtag-lock:6"
 ];

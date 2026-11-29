@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-horizontal-rule,8,fa-duotone fa-regular fa-horizontal-rule,Horizontal Rule,Duotone Regular
-location-arrow,5,fa-chisel fa-regular fa-location-arrow,Location Arrow,Chisel Regular
-school-lock,3,fa-thin fa-school-lock,School Lock,Thin
-phone-office,2,fa-light fa-phone-office,Phone Office,Light
-octagon-plus,9,fa-duotone fa-thin fa-octagon-plus,Octagon Plus,Duotone Thin
-person-swimming-pool,3,fa-thin fa-person-swimming-pool,Person Swimming Pool,Thin
-knife-kitchen,19,fa-sharp fa-light fa-knife-kitchen,Knife Kitchen,Sharp Light
-scroll-torah,0,fa-solid fa-scroll-torah,Scroll Torah,Solid
-hashtag-lock,6,fa-duotone fa-hashtag-lock,Hashtag Lock,Duotone Solid
 gifts,9,fa-duotone fa-thin fa-gifts,Gifts,Duotone Thin
 atlas,7,fa-duotone fa-light fa-atlas,Atlas,Duotone Light
 wine-glass-alt,24,fa-sharp-duotone fa-regular fa-wine-glass-alt,Wine Glass Alt,Sharp Duotone Regular

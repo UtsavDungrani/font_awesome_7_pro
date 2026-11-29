@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-rectangle-times,2,fa-light fa-rectangle-times,Rectangle Times,Light
-clone,35,fa-vellum fa-solid fa-clone,Clone,Vellum Solid
-video-question,2,fa-light fa-video-question,Video Question,Light
-horseshoe,22,fa-sharp fa-thin fa-horseshoe,Horseshoe,Sharp Thin
-tape,6,fa-duotone fa-tape,Tape,Duotone Solid
-leaf,6,fa-duotone fa-leaf,Leaf,Duotone Solid
-motorcycle,22,fa-sharp fa-thin fa-motorcycle,Motorcycle,Sharp Thin
-circle-divide,0,fa-solid fa-circle-divide,Circle Divide,Solid
-comment-exclamation,2,fa-light fa-comment-exclamation,Comment Exclamation,Light
 horizontal-rule,8,fa-duotone fa-regular fa-horizontal-rule,Horizontal Rule,Duotone Regular
 location-arrow,5,fa-chisel fa-regular fa-location-arrow,Location Arrow,Chisel Regular
 school-lock,3,fa-thin fa-school-lock,School Lock,Thin

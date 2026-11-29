@@ -6641,5 +6641,14 @@ window.FA_PUBLISHED = [
 "up-from-bracket:22",
 "person-circle-xmark:1",
 "album-collection-circle-plus:2",
-"hiking:8"
+"hiking:8",
+"rectangle-times:2",
+"clone:35",
+"video-question:2",
+"horseshoe:22",
+"tape:6",
+"leaf:6",
+"motorcycle:22",
+"circle-divide:0",
+"comment-exclamation:2"
 ];

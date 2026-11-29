@@ -6677,5 +6677,14 @@ window.FA_PUBLISHED = [
 "location-crosshairs-slash:22",
 "gauge-circle-plus:25",
 "k:25",
-"bars:15"
+"bars:15",
+"home-lg:25",
+"ils:19",
+"trowel-bricks:22",
+"comment-heart:0",
+"earth:22",
+"hands-holding-dollar:21",
+"copy:23",
+"temperature-3:26",
+"sun-alt:8"
 ];

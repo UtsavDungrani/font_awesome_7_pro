@@ -6704,5 +6704,14 @@ window.FA_PUBLISHED = [
 "files:5",
 "field-hockey-stick:2",
 "table-columns-merge-previous:3",
-"biohazard:20"
+"biohazard:20",
+"money-bill:26",
+"envelope-square:9",
+"tire-rugged:2",
+"key-skeleton:8",
+"lights-holiday:23",
+"ice-cream:8",
+"tree:35",
+"accent-grave:1",
+"file-xml:22"
 ];

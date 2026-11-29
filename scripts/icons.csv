@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-money-bill,26,fa-sharp-duotone fa-thin fa-money-bill,Money Bill,Sharp Duotone Thin
-envelope-square,9,fa-duotone fa-thin fa-envelope-square,Envelope Square,Duotone Thin
-tire-rugged,2,fa-light fa-tire-rugged,Tire Rugged,Light
-key-skeleton,8,fa-duotone fa-regular fa-key-skeleton,Key Skeleton,Duotone Regular
-lights-holiday,23,fa-sharp-duotone fa-light fa-lights-holiday,Lights Holiday,Sharp Duotone Light
-ice-cream,8,fa-duotone fa-regular fa-ice-cream,Ice Cream,Duotone Regular
-tree,35,fa-vellum fa-solid fa-tree,Tree,Vellum Solid
-accent-grave,1,fa-regular fa-accent-grave,Accent Grave,Regular
-file-xml,22,fa-sharp fa-thin fa-file-xml,File Xml,Sharp Thin
 square-cedi,6,fa-duotone fa-square-cedi,Square Cedi,Duotone Solid
 person-meditating,24,fa-sharp-duotone fa-regular fa-person-meditating,Person Meditating,Sharp Duotone Regular
 sidebar-flip,9,fa-duotone fa-thin fa-sidebar-flip,Sidebar Flip,Duotone Thin

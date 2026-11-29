@@ -6632,5 +6632,14 @@ window.FA_PUBLISHED = [
 "table-cells-split:24",
 "glass-whiskey:1",
 "chart-pie-simple-circle-currency:6",
-"disc-drive:26"
+"disc-drive:26",
+"mill-sign:19",
+"car-siren:25",
+"link-simple:22",
+"trash-alt-slash:3",
+"c:7",
+"up-from-bracket:22",
+"person-circle-xmark:1",
+"album-collection-circle-plus:2",
+"hiking:8"
 ];

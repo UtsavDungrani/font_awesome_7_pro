@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-mill-sign,19,fa-sharp fa-light fa-mill-sign,Mill Sign,Sharp Light
-car-siren,25,fa-sharp-duotone fa-solid fa-car-siren,Car Siren,Sharp Duotone Solid
-link-simple,22,fa-sharp fa-thin fa-link-simple,Link Simple,Sharp Thin
-trash-alt-slash,3,fa-thin fa-trash-alt-slash,Trash Alt Slash,Thin
-c,7,fa-duotone fa-light fa-c,C,Duotone Light
-up-from-bracket,22,fa-sharp fa-thin fa-up-from-bracket,Up From Bracket,Sharp Thin
-person-circle-xmark,1,fa-regular fa-person-circle-xmark,Person Circle Xmark,Regular
-album-collection-circle-plus,2,fa-light fa-album-collection-circle-plus,Album Collection Circle Plus,Light
-hiking,8,fa-duotone fa-regular fa-hiking,Hiking,Duotone Regular
 rectangle-times,2,fa-light fa-rectangle-times,Rectangle Times,Light
 clone,35,fa-vellum fa-solid fa-clone,Clone,Vellum Solid
 video-question,2,fa-light fa-video-question,Video Question,Light

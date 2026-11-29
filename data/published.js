@@ -6722,5 +6722,14 @@ window.FA_PUBLISHED = [
 "book-circle-arrow-right:2",
 "arrow-down-to-line:19",
 "wreath-laurel:24",
-"phone-xmark:20"
+"phone-xmark:20",
+"pancakes:1",
+"square-c:26",
+"lightbulb:34",
+"angle-down:34",
+"helicopter:8",
+"clinic-medical:24",
+"tv-retro:32",
+"cog:36",
+"gas-pump-right:25"
 ];

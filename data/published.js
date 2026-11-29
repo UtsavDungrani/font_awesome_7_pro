@@ -6695,5 +6695,14 @@ window.FA_PUBLISHED = [
 "inbox:25",
 "notdef:32",
 "face-hand-peeking:3",
-"meat:26"
+"meat:26",
+"strawberry:3",
+"camera-slash:19",
+"circle-k:6",
+"dolly:24",
+"square-down-left:9",
+"files:5",
+"field-hockey-stick:2",
+"table-columns-merge-previous:3",
+"biohazard:20"
 ];

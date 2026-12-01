@@ -6875,5 +6875,14 @@ window.FA_PUBLISHED = [
 "sign-posts-wrench:0",
 "swords-laser:20",
 "filter-circle-dollar:20",
-"blanket-fire:6"
+"blanket-fire:6",
+"border-bottom:6",
+"circle-yen:3",
+"section:1",
+"scrubber:26",
+"person-circle-plus:24",
+"square-n:0",
+"circle-rupiah:9",
+"axe:23",
+"rectangle-irc:9"
 ];

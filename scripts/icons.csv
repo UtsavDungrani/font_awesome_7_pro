@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-border-bottom,6,fa-duotone fa-border-bottom,Border Bottom,Duotone Solid
-circle-yen,3,fa-thin fa-circle-yen,Circle Yen,Thin
-section,1,fa-regular fa-section,Section,Regular
-scrubber,26,fa-sharp-duotone fa-thin fa-scrubber,Scrubber,Sharp Duotone Thin
-person-circle-plus,24,fa-sharp-duotone fa-regular fa-person-circle-plus,Person Circle Plus,Sharp Duotone Regular
-square-n,0,fa-solid fa-square-n,Square N,Solid
-circle-rupiah,9,fa-duotone fa-thin fa-circle-rupiah,Circle Rupiah,Duotone Thin
-axe,23,fa-sharp-duotone fa-light fa-axe,Axe,Sharp Duotone Light
-rectangle-irc,9,fa-duotone fa-thin fa-rectangle-irc,Rectangle Irc,Duotone Thin
 face-grin-wide,2,fa-light fa-face-grin-wide,Face Grin Wide,Light
 s,26,fa-sharp-duotone fa-thin fa-s,S,Sharp Duotone Thin
 bookmark-plus,9,fa-duotone fa-thin fa-bookmark-plus,Bookmark Plus,Duotone Thin

@@ -6866,5 +6866,14 @@ window.FA_PUBLISHED = [
 "openai:4",
 "comment-waveform:26",
 "rouble:22",
-"square-half-stroke:21"
+"square-half-stroke:21",
+"circle-z:6",
+"person-sledding:6",
+"sack:20",
+"shield:16",
+"cart-arrow-up:22",
+"sign-posts-wrench:0",
+"swords-laser:20",
+"filter-circle-dollar:20",
+"blanket-fire:6"
 ];

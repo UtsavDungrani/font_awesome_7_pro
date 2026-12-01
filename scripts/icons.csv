@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-z,6,fa-duotone fa-circle-z,Circle Z,Duotone Solid
-person-sledding,6,fa-duotone fa-person-sledding,Person Sledding,Duotone Solid
-sack,20,fa-sharp fa-regular fa-sack,Sack,Sharp Regular
-shield,16,fa-notdog fa-solid fa-shield,Shield,Notdog Solid
-cart-arrow-up,22,fa-sharp fa-thin fa-cart-arrow-up,Cart Arrow Up,Sharp Thin
-sign-posts-wrench,0,fa-solid fa-sign-posts-wrench,Sign Posts Wrench,Solid
-swords-laser,20,fa-sharp fa-regular fa-swords-laser,Swords Laser,Sharp Regular
-filter-circle-dollar,20,fa-sharp fa-regular fa-filter-circle-dollar,Filter Circle Dollar,Sharp Regular
-blanket-fire,6,fa-duotone fa-blanket-fire,Blanket Fire,Duotone Solid
 border-bottom,6,fa-duotone fa-border-bottom,Border Bottom,Duotone Solid
 circle-yen,3,fa-thin fa-circle-yen,Circle Yen,Thin
 section,1,fa-regular fa-section,Section,Regular

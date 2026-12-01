@@ -6857,5 +6857,14 @@ window.FA_PUBLISHED = [
 "money-bill:19",
 "clock-nine-thirty:0",
 "cake-slice:20",
-"square-k:9"
+"square-k:9",
+"football-helmet:3",
+"binary-lock:9",
+"align-right:24",
+"message-heart:19",
+"arrows-rotate:34",
+"openai:4",
+"comment-waveform:26",
+"rouble:22",
+"square-half-stroke:21"
 ];

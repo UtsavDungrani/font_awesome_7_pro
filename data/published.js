@@ -6767,5 +6767,14 @@ window.FA_PUBLISHED = [
 "webhook:7",
 "up-to-dotted-line:19",
 "font:6",
-"table-bar:20"
+"table-bar:20",
+"utility-pole:2",
+"hand-receiving:26",
+"square-code:1",
+"dice-six:7",
+"store-slash:22",
+"person-arms-raised:3",
+"circle-envelope:26",
+"head-side-goggles:0",
+"buoy:24"
 ];

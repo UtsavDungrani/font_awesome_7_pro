@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand-holding-medical,20,fa-sharp fa-regular fa-hand-holding-medical,Hand Holding Medical,Sharp Regular
-cloud-snow,19,fa-sharp fa-light fa-cloud-snow,Cloud Snow,Sharp Light
-arrow-square-down,25,fa-sharp-duotone fa-solid fa-arrow-square-down,Arrow Square Down,Sharp Duotone Solid
-alarm-clock,35,fa-vellum fa-solid fa-alarm-clock,Alarm Clock,Vellum Solid
-interrobang,7,fa-duotone fa-light fa-interrobang,Interrobang,Duotone Light
-grid-round-2-plus,24,fa-sharp-duotone fa-regular fa-grid-round-2-plus,Grid Round 2 Plus,Sharp Duotone Regular
-columns,24,fa-sharp-duotone fa-regular fa-columns,Columns,Sharp Duotone Regular
-square-7,25,fa-sharp-duotone fa-solid fa-square-7,Square 7,Sharp Duotone Solid
-circle-renminbi,21,fa-sharp fa-solid fa-circle-renminbi,Circle Renminbi,Sharp Solid
 dialpad,2,fa-light fa-dialpad,Dialpad,Light
 car-on,20,fa-sharp fa-regular fa-car-on,Car On,Sharp Regular
 currency-sign,24,fa-sharp-duotone fa-regular fa-currency-sign,Currency Sign,Sharp Duotone Regular

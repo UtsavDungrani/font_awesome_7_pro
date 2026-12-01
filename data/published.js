@@ -6830,5 +6830,14 @@ window.FA_PUBLISHED = [
 "forklift:25",
 "comment-dollar:9",
 "check-circle:22",
-"eyes:3"
+"eyes:3",
+"hand-holding-medical:20",
+"cloud-snow:19",
+"arrow-square-down:25",
+"alarm-clock:35",
+"interrobang:7",
+"grid-round-2-plus:24",
+"columns:24",
+"square-7:25",
+"circle-renminbi:21"
 ];

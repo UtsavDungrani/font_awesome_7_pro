@@ -6821,5 +6821,14 @@ window.FA_PUBLISHED = [
 "house-circle-check:24",
 "grid-vertical:1",
 "plane-lock:19",
-"svelte:4"
+"svelte:4",
+"hospitals:3",
+"sidebar:12",
+"u-turn-down-left:25",
+"slider-circle:2",
+"garage-empty:6",
+"forklift:25",
+"comment-dollar:9",
+"check-circle:22",
+"eyes:3"
 ];

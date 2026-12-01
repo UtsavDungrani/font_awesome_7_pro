@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hospitals,3,fa-thin fa-hospitals,Hospitals,Thin
-sidebar,12,fa-jelly fa-regular fa-sidebar,Sidebar,Jelly Regular
-u-turn-down-left,25,fa-sharp-duotone fa-solid fa-u-turn-down-left,U Turn Down Left,Sharp Duotone Solid
-slider-circle,2,fa-light fa-slider-circle,Slider Circle,Light
-garage-empty,6,fa-duotone fa-garage-empty,Garage Empty,Duotone Solid
-forklift,25,fa-sharp-duotone fa-solid fa-forklift,Forklift,Sharp Duotone Solid
-comment-dollar,9,fa-duotone fa-thin fa-comment-dollar,Comment Dollar,Duotone Thin
-check-circle,22,fa-sharp fa-thin fa-check-circle,Check Circle,Sharp Thin
-eyes,3,fa-thin fa-eyes,Eyes,Thin
 hand-holding-medical,20,fa-sharp fa-regular fa-hand-holding-medical,Hand Holding Medical,Sharp Regular
 cloud-snow,19,fa-sharp fa-light fa-cloud-snow,Cloud Snow,Sharp Light
 arrow-square-down,25,fa-sharp-duotone fa-solid fa-arrow-square-down,Arrow Square Down,Sharp Duotone Solid

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-camera-cctv,1,fa-regular fa-camera-cctv,Camera Cctv,Regular
-person-cane,25,fa-sharp-duotone fa-solid fa-person-cane,Person Cane,Sharp Duotone Solid
-battery,26,fa-sharp-duotone fa-thin fa-battery,Battery,Sharp Duotone Thin
-truck-couch,1,fa-regular fa-truck-couch,Truck Couch,Regular
-volume-mute,7,fa-duotone fa-light fa-volume-mute,Volume Mute,Duotone Light
-cedi-sign,22,fa-sharp fa-thin fa-cedi-sign,Cedi Sign,Sharp Thin
-do-not-enter,8,fa-duotone fa-regular fa-do-not-enter,Do Not Enter,Duotone Regular
-star-shooting,0,fa-solid fa-star-shooting,Star Shooting,Solid
-tree,0,fa-solid fa-tree,Tree,Solid
 padel,23,fa-sharp-duotone fa-light fa-padel,Padel,Sharp Duotone Light
 file-ppt,9,fa-duotone fa-thin fa-file-ppt,File Ppt,Duotone Thin
 box-check,2,fa-light fa-box-check,Box Check,Light

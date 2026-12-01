@@ -6776,5 +6776,14 @@ window.FA_PUBLISHED = [
 "person-arms-raised:3",
 "circle-envelope:26",
 "head-side-goggles:0",
-"buoy:24"
+"buoy:24",
+"camera-cctv:1",
+"person-cane:25",
+"battery:26",
+"truck-couch:1",
+"volume-mute:7",
+"cedi-sign:22",
+"do-not-enter:8",
+"star-shooting:0",
+"tree:0"
 ];

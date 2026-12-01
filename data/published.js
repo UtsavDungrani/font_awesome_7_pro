@@ -6893,5 +6893,14 @@ window.FA_PUBLISHED = [
 "square-quarters:19",
 "elevator:20",
 "play:18",
-"square-bitcoin:2"
+"square-bitcoin:2",
+"paintbrush-pencil:26",
+"rectangle-history-circle-plus:3",
+"arrow-down-short-wide:26",
+"adjust:23",
+"bed:32",
+"skull:30",
+"arrow-left-to-dotted-line:2",
+"cloud-sun:33",
+"filters:26"
 ];

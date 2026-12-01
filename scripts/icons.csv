@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-paintbrush-pencil,26,fa-sharp-duotone fa-thin fa-paintbrush-pencil,Paintbrush Pencil,Sharp Duotone Thin
-rectangle-history-circle-plus,3,fa-thin fa-rectangle-history-circle-plus,Rectangle History Circle Plus,Thin
-arrow-down-short-wide,26,fa-sharp-duotone fa-thin fa-arrow-down-short-wide,Arrow Down Short Wide,Sharp Duotone Thin
-adjust,23,fa-sharp-duotone fa-light fa-adjust,Adjust,Sharp Duotone Light
-bed,32,fa-utility fa-semibold fa-bed,Bed,Utility Semibold
-skull,30,fa-slab-press-duo fa-regular fa-skull,Skull,Slab Press Duo Regular
-arrow-left-to-dotted-line,2,fa-light fa-arrow-left-to-dotted-line,Arrow Left To Dotted Line,Light
-cloud-sun,33,fa-utility-duo fa-semibold fa-cloud-sun,Cloud Sun,Utility Duo Semibold
-filters,26,fa-sharp-duotone fa-thin fa-filters,Filters,Sharp Duotone Thin
 comment-middle-top,2,fa-light fa-comment-middle-top,Comment Middle Top,Light
 camera-polaroid,8,fa-duotone fa-regular fa-camera-polaroid,Camera Polaroid,Duotone Regular
 sack,23,fa-sharp-duotone fa-light fa-sack,Sack,Sharp Duotone Light

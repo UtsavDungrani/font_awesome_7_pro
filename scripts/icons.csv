@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-flashlight,21,fa-sharp fa-solid fa-flashlight,Flashlight,Sharp Solid
-blinds-raised,23,fa-sharp-duotone fa-light fa-blinds-raised,Blinds Raised,Sharp Duotone Light
-rectangle-tall,6,fa-duotone fa-rectangle-tall,Rectangle Tall,Duotone Solid
-list-radio,20,fa-sharp fa-regular fa-list-radio,List Radio,Sharp Regular
-chart-simple,26,fa-sharp-duotone fa-thin fa-chart-simple,Chart Simple,Sharp Duotone Thin
-arrow-right-long,24,fa-sharp-duotone fa-regular fa-arrow-right-long,Arrow Right Long,Sharp Duotone Regular
-file-plus-minus,3,fa-thin fa-file-plus-minus,File Plus Minus,Thin
-rectangle-new,20,fa-sharp fa-regular fa-rectangle-new,Rectangle New,Sharp Regular
-baby-carriage,26,fa-sharp-duotone fa-thin fa-baby-carriage,Baby Carriage,Sharp Duotone Thin
 wifi,16,fa-notdog fa-solid fa-wifi,Wifi,Notdog Solid
 toilets-portable,25,fa-sharp-duotone fa-solid fa-toilets-portable,Toilets Portable,Sharp Duotone Solid
 clipboard-prescription,20,fa-sharp fa-regular fa-clipboard-prescription,Clipboard Prescription,Sharp Regular

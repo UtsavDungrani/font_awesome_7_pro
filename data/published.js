@@ -6794,5 +6794,14 @@ window.FA_PUBLISHED = [
 "face-sunglasses:8",
 "file-times:7",
 "hexagon:0",
-"up-left:21"
+"up-left:21",
+"flashlight:21",
+"blinds-raised:23",
+"rectangle-tall:6",
+"list-radio:20",
+"chart-simple:26",
+"arrow-right-long:24",
+"file-plus-minus:3",
+"rectangle-new:20",
+"baby-carriage:26"
 ];

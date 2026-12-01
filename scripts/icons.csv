@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-padel,23,fa-sharp-duotone fa-light fa-padel,Padel,Sharp Duotone Light
-file-ppt,9,fa-duotone fa-thin fa-file-ppt,File Ppt,Duotone Thin
-box-check,2,fa-light fa-box-check,Box Check,Light
-brain-arrow-curved-right,2,fa-light fa-brain-arrow-curved-right,Brain Arrow Curved Right,Light
-arrow-rotate-left-10,1,fa-regular fa-arrow-rotate-left-10,Arrow Rotate Left 10,Regular
-face-sunglasses,8,fa-duotone fa-regular fa-face-sunglasses,Face Sunglasses,Duotone Regular
-file-times,7,fa-duotone fa-light fa-file-times,File Times,Duotone Light
-hexagon,0,fa-solid fa-hexagon,Hexagon,Solid
-up-left,21,fa-sharp fa-solid fa-up-left,Up Left,Sharp Solid
 flashlight,21,fa-sharp fa-solid fa-flashlight,Flashlight,Sharp Solid
 blinds-raised,23,fa-sharp-duotone fa-light fa-blinds-raised,Blinds Raised,Sharp Duotone Light
 rectangle-tall,6,fa-duotone fa-rectangle-tall,Rectangle Tall,Duotone Solid

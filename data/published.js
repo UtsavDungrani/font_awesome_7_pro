@@ -6785,5 +6785,14 @@ window.FA_PUBLISHED = [
 "cedi-sign:22",
 "do-not-enter:8",
 "star-shooting:0",
-"tree:0"
+"tree:0",
+"padel:23",
+"file-ppt:9",
+"box-check:2",
+"brain-arrow-curved-right:2",
+"arrow-rotate-left-10:1",
+"face-sunglasses:8",
+"file-times:7",
+"hexagon:0",
+"up-left:21"
 ];

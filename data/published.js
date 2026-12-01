@@ -6839,5 +6839,14 @@ window.FA_PUBLISHED = [
 "grid-round-2-plus:24",
 "columns:24",
 "square-7:25",
-"circle-renminbi:21"
+"circle-renminbi:21",
+"dialpad:2",
+"car-on:20",
+"currency-sign:24",
+"share-from-square:3",
+"salt-shaker:7",
+"grid-round:8",
+"wine-glass-alt:19",
+"arrow-left-to-arc:26",
+"bracket:26"
 ];

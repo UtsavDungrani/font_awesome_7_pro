@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-flower,7,fa-duotone fa-light fa-flower,Flower,Duotone Light
-chess-clock,23,fa-sharp-duotone fa-light fa-chess-clock,Chess Clock,Sharp Duotone Light
-person-from-portal,3,fa-thin fa-person-from-portal,Person From Portal,Thin
-chart-line-up,0,fa-solid fa-chart-line-up,Chart Line Up,Solid
-flashlight,9,fa-duotone fa-thin fa-flashlight,Flashlight,Duotone Thin
-money-bill,19,fa-sharp fa-light fa-money-bill,Money Bill,Sharp Light
-clock-nine-thirty,0,fa-solid fa-clock-nine-thirty,Clock Nine Thirty,Solid
-cake-slice,20,fa-sharp fa-regular fa-cake-slice,Cake Slice,Sharp Regular
-square-k,9,fa-duotone fa-thin fa-square-k,Square K,Duotone Thin
 football-helmet,3,fa-thin fa-football-helmet,Football Helmet,Thin
 binary-lock,9,fa-duotone fa-thin fa-binary-lock,Binary Lock,Duotone Thin
 align-right,24,fa-sharp-duotone fa-regular fa-align-right,Align Right,Sharp Duotone Regular

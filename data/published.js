@@ -6848,5 +6848,14 @@ window.FA_PUBLISHED = [
 "grid-round:8",
 "wine-glass-alt:19",
 "arrow-left-to-arc:26",
-"bracket:26"
+"bracket:26",
+"flower:7",
+"chess-clock:23",
+"person-from-portal:3",
+"chart-line-up:0",
+"flashlight:9",
+"money-bill:19",
+"clock-nine-thirty:0",
+"cake-slice:20",
+"square-k:9"
 ];

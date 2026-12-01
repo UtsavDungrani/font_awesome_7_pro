@@ -6884,5 +6884,14 @@ window.FA_PUBLISHED = [
 "square-n:0",
 "circle-rupiah:9",
 "axe:23",
-"rectangle-irc:9"
+"rectangle-irc:9",
+"face-grin-wide:2",
+"s:26",
+"bookmark-plus:9",
+"dungeon:7",
+"hydra:6",
+"square-quarters:19",
+"elevator:20",
+"play:18",
+"square-bitcoin:2"
 ];

@@ -6803,5 +6803,14 @@ window.FA_PUBLISHED = [
 "arrow-right-long:24",
 "file-plus-minus:3",
 "rectangle-new:20",
-"baby-carriage:26"
+"baby-carriage:26",
+"wifi:16",
+"toilets-portable:25",
+"clipboard-prescription:20",
+"square-star:24",
+"book-tanakh:25",
+"user-police-tie-hair-long:23",
+"timeline:19",
+"vial-circle-check:23",
+"cloud-showers-water:6"
 ];

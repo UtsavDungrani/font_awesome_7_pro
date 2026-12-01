@@ -6812,5 +6812,14 @@ window.FA_PUBLISHED = [
 "user-police-tie-hair-long:23",
 "timeline:19",
 "vial-circle-check:23",
-"cloud-showers-water:6"
+"cloud-showers-water:6",
+"folder-user:6",
+"tower-control:19",
+"arrow-rotate-right-10:0",
+"box-dollar:7",
+"comment-smile:20",
+"house-circle-check:24",
+"grid-vertical:1",
+"plane-lock:19",
+"svelte:4"
 ];

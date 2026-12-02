@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-vial-virus,23,fa-sharp-duotone fa-light fa-vial-virus,Vial Virus,Sharp Duotone Light
-forward-step,15,fa-mosaic fa-solid fa-forward-step,Forward Step,Mosaic Solid
-sort,15,fa-mosaic fa-solid fa-sort,Sort,Mosaic Solid
-rectangle-wide,29,fa-slab-press fa-regular fa-rectangle-wide,Rectangle Wide,Slab Press Regular
-temperature-high,2,fa-light fa-temperature-high,Temperature High,Light
-octagon-exclamation,26,fa-sharp-duotone fa-thin fa-octagon-exclamation,Octagon Exclamation,Sharp Duotone Thin
-p,6,fa-duotone fa-p,P,Duotone Solid
-thumbs-down,10,fa-etch fa-solid fa-thumbs-down,Thumbs Down,Etch Solid
-earth-europe,7,fa-duotone fa-light fa-earth-europe,Earth Europe,Duotone Light
 rectangle-wide,3,fa-thin fa-rectangle-wide,Rectangle Wide,Thin
 square-5,8,fa-duotone fa-regular fa-square-5,Square 5,Duotone Regular
 arrow-up-9-1,26,fa-sharp-duotone fa-thin fa-arrow-up-9-1,Arrow Up 9 1,Sharp Duotone Thin

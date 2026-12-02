@@ -6992,5 +6992,14 @@ window.FA_PUBLISHED = [
 "hand-holding-circle-dollar:3",
 "speakers:9",
 "reflect-both:6",
-"book-journal-whills:2"
+"book-journal-whills:2",
+"vial-virus:23",
+"forward-step:15",
+"sort:15",
+"rectangle-wide:29",
+"temperature-high:2",
+"octagon-exclamation:26",
+"p:6",
+"thumbs-down:10",
+"earth-europe:7"
 ];

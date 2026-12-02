@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-brightness-low,19,fa-sharp fa-light fa-brightness-low,Brightness Low,Sharp Light
-volume,9,fa-duotone fa-thin fa-volume,Volume,Duotone Thin
-venus-mars,1,fa-regular fa-venus-mars,Venus Mars,Regular
-route,24,fa-sharp-duotone fa-regular fa-route,Route,Sharp Duotone Regular
-person-pinball,2,fa-light fa-person-pinball,Person Pinball,Light
-location-pin,8,fa-duotone fa-regular fa-location-pin,Location Pin,Duotone Regular
-plane-tail,22,fa-sharp fa-thin fa-plane-tail,Plane Tail,Sharp Thin
-circle-peseta,19,fa-sharp fa-light fa-circle-peseta,Circle Peseta,Sharp Light
-glass-water,8,fa-duotone fa-regular fa-glass-water,Glass Water,Duotone Regular
 bell-exclamation,1,fa-regular fa-bell-exclamation,Bell Exclamation,Regular
 moon,16,fa-notdog fa-solid fa-moon,Moon,Notdog Solid
 heart-circle-xmark,22,fa-sharp fa-thin fa-heart-circle-xmark,Heart Circle Xmark,Sharp Thin

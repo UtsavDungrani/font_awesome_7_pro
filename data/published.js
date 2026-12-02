@@ -6938,5 +6938,14 @@ window.FA_PUBLISHED = [
 "heart-music-camera-bolt:24",
 "face-shaking-horizontal:0",
 "person-chalkboard:20",
-"hexagon-plus:9"
+"hexagon-plus:9",
+"brightness-low:19",
+"volume:9",
+"venus-mars:1",
+"route:24",
+"person-pinball:2",
+"location-pin:8",
+"plane-tail:22",
+"circle-peseta:19",
+"glass-water:8"
 ];

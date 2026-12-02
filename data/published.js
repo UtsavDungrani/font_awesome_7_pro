@@ -7010,5 +7010,14 @@ window.FA_PUBLISHED = [
 "trash-arrow-turn-left:24",
 "temperature-0:25",
 "arrow-right-from-file:9",
-"meat:25"
+"meat:25",
+"files-medical:7",
+"inbox-arrow-down:22",
+"mars:9",
+"house-circle-check:8",
+"apple-crate:9",
+"rectangle-new:6",
+"tencent-weibo:4",
+"golf-club:8",
+"phone-arrow-right:32"
 ];

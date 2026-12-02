@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-files-medical,7,fa-duotone fa-light fa-files-medical,Files Medical,Duotone Light
-inbox-arrow-down,22,fa-sharp fa-thin fa-inbox-arrow-down,Inbox Arrow Down,Sharp Thin
-mars,9,fa-duotone fa-thin fa-mars,Mars,Duotone Thin
-house-circle-check,8,fa-duotone fa-regular fa-house-circle-check,House Circle Check,Duotone Regular
-apple-crate,9,fa-duotone fa-thin fa-apple-crate,Apple Crate,Duotone Thin
-rectangle-new,6,fa-duotone fa-rectangle-new,Rectangle New,Duotone Solid
-tencent-weibo,4,fa-brands fa-tencent-weibo,Tencent Weibo,Brands
-golf-club,8,fa-duotone fa-regular fa-golf-club,Golf Club,Duotone Regular
-phone-arrow-right,32,fa-utility fa-semibold fa-phone-arrow-right,Phone Arrow Right,Utility Semibold
 caret-square-down,26,fa-sharp-duotone fa-thin fa-caret-square-down,Caret Square Down,Sharp Duotone Thin
 subtitles,22,fa-sharp fa-thin fa-subtitles,Subtitles,Sharp Thin
 industry,21,fa-sharp fa-solid fa-industry,Industry,Sharp Solid

@@ -6920,5 +6920,14 @@ window.FA_PUBLISHED = [
 "id-badge:20",
 "face-smile:12",
 "arrow-up-from-square:21",
-"person-simple:26"
+"person-simple:26",
+"bag-shopping:15",
+"puzzle-piece:22",
+"border-all:22",
+"hard-hat:23",
+"cart-flatbed-empty:19",
+"planet-moon:22",
+"arrow-alt-right:26",
+"ellipsis-h-alt:9",
+"border-bottom-right:22"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-comment-middle-top,2,fa-light fa-comment-middle-top,Comment Middle Top,Light
-camera-polaroid,8,fa-duotone fa-regular fa-camera-polaroid,Camera Polaroid,Duotone Regular
-sack,23,fa-sharp-duotone fa-light fa-sack,Sack,Sharp Duotone Light
-conveyor-belt-empty,23,fa-sharp-duotone fa-light fa-conveyor-belt-empty,Conveyor Belt Empty,Sharp Duotone Light
-face-nose-steam,21,fa-sharp fa-solid fa-face-nose-steam,Face Nose Steam,Sharp Solid
-hiking,21,fa-sharp fa-solid fa-hiking,Hiking,Sharp Solid
-square-chf,20,fa-sharp fa-regular fa-square-chf,Square Chf,Sharp Regular
-candy,3,fa-thin fa-candy,Candy,Thin
-film,5,fa-chisel fa-regular fa-film,Film,Chisel Regular
 user-plus,9,fa-duotone fa-thin fa-user-plus,User Plus,Duotone Thin
 gopuram,2,fa-light fa-gopuram,Gopuram,Light
 pen-paintbrush,22,fa-sharp fa-thin fa-pen-paintbrush,Pen Paintbrush,Sharp Thin

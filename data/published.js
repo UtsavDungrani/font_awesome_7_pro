@@ -6902,5 +6902,14 @@ window.FA_PUBLISHED = [
 "skull:30",
 "arrow-left-to-dotted-line:2",
 "cloud-sun:33",
-"filters:26"
+"filters:26",
+"comment-middle-top:2",
+"camera-polaroid:8",
+"sack:23",
+"conveyor-belt-empty:23",
+"face-nose-steam:21",
+"hiking:21",
+"square-chf:20",
+"candy:3",
+"film:5"
 ];

@@ -6983,5 +6983,14 @@ window.FA_PUBLISHED = [
 "brightness:26",
 "wardrobe:26",
 "desktop-medical:2",
-"circle-bangladeshi-taka:22"
+"circle-bangladeshi-taka:22",
+"disc-drive:23",
+"drumstick:1",
+"arrow-left-to-line:21",
+"toilet-paper-check:9",
+"burn:25",
+"hand-holding-circle-dollar:3",
+"speakers:9",
+"reflect-both:6",
+"book-journal-whills:2"
 ];

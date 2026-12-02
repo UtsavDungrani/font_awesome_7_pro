@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-rectangle-wide,3,fa-thin fa-rectangle-wide,Rectangle Wide,Thin
-square-5,8,fa-duotone fa-regular fa-square-5,Square 5,Duotone Regular
-arrow-up-9-1,26,fa-sharp-duotone fa-thin fa-arrow-up-9-1,Arrow Up 9 1,Sharp Duotone Thin
-phone-xmark,9,fa-duotone fa-thin fa-phone-xmark,Phone Xmark,Duotone Thin
-indent,9,fa-duotone fa-thin fa-indent,Indent,Duotone Thin
-trash-arrow-turn-left,24,fa-sharp-duotone fa-regular fa-trash-arrow-turn-left,Trash Arrow Turn Left,Sharp Duotone Regular
-temperature-0,25,fa-sharp-duotone fa-solid fa-temperature-0,Temperature 0,Sharp Duotone Solid
-arrow-right-from-file,9,fa-duotone fa-thin fa-arrow-right-from-file,Arrow Right From File,Duotone Thin
-meat,25,fa-sharp-duotone fa-solid fa-meat,Meat,Sharp Duotone Solid
 files-medical,7,fa-duotone fa-light fa-files-medical,Files Medical,Duotone Light
 inbox-arrow-down,22,fa-sharp fa-thin fa-inbox-arrow-down,Inbox Arrow Down,Sharp Thin
 mars,9,fa-duotone fa-thin fa-mars,Mars,Duotone Thin

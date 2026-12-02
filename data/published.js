@@ -7001,5 +7001,14 @@ window.FA_PUBLISHED = [
 "octagon-exclamation:26",
 "p:6",
 "thumbs-down:10",
-"earth-europe:7"
+"earth-europe:7",
+"rectangle-wide:3",
+"square-5:8",
+"arrow-up-9-1:26",
+"phone-xmark:9",
+"indent:9",
+"trash-arrow-turn-left:24",
+"temperature-0:25",
+"arrow-right-from-file:9",
+"meat:25"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-user-plus,9,fa-duotone fa-thin fa-user-plus,User Plus,Duotone Thin
-gopuram,2,fa-light fa-gopuram,Gopuram,Light
-pen-paintbrush,22,fa-sharp fa-thin fa-pen-paintbrush,Pen Paintbrush,Sharp Thin
-hot-tub,7,fa-duotone fa-light fa-hot-tub,Hot Tub,Duotone Light
-plane-lock,0,fa-solid fa-plane-lock,Plane Lock,Solid
-id-badge,20,fa-sharp fa-regular fa-id-badge,Id Badge,Sharp Regular
-face-smile,12,fa-jelly fa-regular fa-face-smile,Face Smile,Jelly Regular
-arrow-up-from-square,21,fa-sharp fa-solid fa-arrow-up-from-square,Arrow Up From Square,Sharp Solid
-person-simple,26,fa-sharp-duotone fa-thin fa-person-simple,Person Simple,Sharp Duotone Thin
 bag-shopping,15,fa-mosaic fa-solid fa-bag-shopping,Bag Shopping,Mosaic Solid
 puzzle-piece,22,fa-sharp fa-thin fa-puzzle-piece,Puzzle Piece,Sharp Thin
 border-all,22,fa-sharp fa-thin fa-border-all,Border All,Sharp Thin

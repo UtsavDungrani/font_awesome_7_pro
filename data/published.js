@@ -6911,5 +6911,14 @@ window.FA_PUBLISHED = [
 "hiking:21",
 "square-chf:20",
 "candy:3",
-"film:5"
+"film:5",
+"user-plus:9",
+"gopuram:2",
+"pen-paintbrush:22",
+"hot-tub:7",
+"plane-lock:0",
+"id-badge:20",
+"face-smile:12",
+"arrow-up-from-square:21",
+"person-simple:26"
 ];

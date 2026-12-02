@@ -6974,5 +6974,14 @@ window.FA_PUBLISHED = [
 "face-fearful:21",
 "arrow-up-to-arc:25",
 "hand-holding-magic:25",
-"ship-large:1"
+"ship-large:1",
+"face-eyes-xmarks:24",
+"road-spikes:6",
+"microscope:24",
+"circle-minus:22",
+"direction-up-down:19",
+"brightness:26",
+"wardrobe:26",
+"desktop-medical:2",
+"circle-bangladeshi-taka:22"
 ];

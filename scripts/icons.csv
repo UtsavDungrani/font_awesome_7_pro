@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-truck-moving,25,fa-sharp-duotone fa-solid fa-truck-moving,Truck Moving,Sharp Duotone Solid
-user-circle-minus,8,fa-duotone fa-regular fa-user-circle-minus,User Circle Minus,Duotone Regular
-pipe-circle-check,0,fa-solid fa-pipe-circle-check,Pipe Circle Check,Solid
-strikethrough,32,fa-utility fa-semibold fa-strikethrough,Strikethrough,Utility Semibold
-text,36,fa-whiteboard fa-semibold fa-text,Text,Whiteboard Semibold
-face-fearful,21,fa-sharp fa-solid fa-face-fearful,Face Fearful,Sharp Solid
-arrow-up-to-arc,25,fa-sharp-duotone fa-solid fa-arrow-up-to-arc,Arrow Up To Arc,Sharp Duotone Solid
-hand-holding-magic,25,fa-sharp-duotone fa-solid fa-hand-holding-magic,Hand Holding Magic,Sharp Duotone Solid
-ship-large,1,fa-regular fa-ship-large,Ship Large,Regular
 face-eyes-xmarks,24,fa-sharp-duotone fa-regular fa-face-eyes-xmarks,Face Eyes Xmarks,Sharp Duotone Regular
 road-spikes,6,fa-duotone fa-road-spikes,Road Spikes,Duotone Solid
 microscope,24,fa-sharp-duotone fa-regular fa-microscope,Microscope,Sharp Duotone Regular

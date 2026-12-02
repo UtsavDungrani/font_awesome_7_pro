@@ -6965,5 +6965,14 @@ window.FA_PUBLISHED = [
 "reflect-vertical:26",
 "coin-blank:0",
 "user-tie:20",
-"cloud-drizzle:3"
+"cloud-drizzle:3",
+"truck-moving:25",
+"user-circle-minus:8",
+"pipe-circle-check:0",
+"strikethrough:32",
+"text:36",
+"face-fearful:21",
+"arrow-up-to-arc:25",
+"hand-holding-magic:25",
+"ship-large:1"
 ];

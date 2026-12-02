@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-right-from-bracket,2,fa-light fa-right-from-bracket,Right From Bracket,Light
-shield-cross,1,fa-regular fa-shield-cross,Shield Cross,Regular
-unlock,36,fa-whiteboard fa-semibold fa-unlock,Unlock,Whiteboard Semibold
-w,21,fa-sharp fa-solid fa-w,W,Sharp Solid
-kidneys,24,fa-sharp-duotone fa-regular fa-kidneys,Kidneys,Sharp Duotone Regular
-heart-music-camera-bolt,24,fa-sharp-duotone fa-regular fa-heart-music-camera-bolt,Heart Music Camera Bolt,Sharp Duotone Regular
-face-shaking-horizontal,0,fa-solid fa-face-shaking-horizontal,Face Shaking Horizontal,Solid
-person-chalkboard,20,fa-sharp fa-regular fa-person-chalkboard,Person Chalkboard,Sharp Regular
-hexagon-plus,9,fa-duotone fa-thin fa-hexagon-plus,Hexagon Plus,Duotone Thin
 brightness-low,19,fa-sharp fa-light fa-brightness-low,Brightness Low,Sharp Light
 volume,9,fa-duotone fa-thin fa-volume,Volume,Duotone Thin
 venus-mars,1,fa-regular fa-venus-mars,Venus Mars,Regular

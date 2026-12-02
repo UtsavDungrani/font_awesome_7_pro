@@ -6929,5 +6929,14 @@ window.FA_PUBLISHED = [
 "planet-moon:22",
 "arrow-alt-right:26",
 "ellipsis-h-alt:9",
-"border-bottom-right:22"
+"border-bottom-right:22",
+"right-from-bracket:2",
+"shield-cross:1",
+"unlock:36",
+"w:21",
+"kidneys:24",
+"heart-music-camera-bolt:24",
+"face-shaking-horizontal:0",
+"person-chalkboard:20",
+"hexagon-plus:9"
 ];

@@ -6947,5 +6947,14 @@ window.FA_PUBLISHED = [
 "location-pin:8",
 "plane-tail:22",
 "circle-peseta:19",
-"glass-water:8"
+"glass-water:8",
+"bell-exclamation:1",
+"moon:16",
+"heart-circle-xmark:22",
+"bone:20",
+"v:0",
+"sort-desc:7",
+"holly-berry:9",
+"tire-pressure-warning:9",
+"tamale:21"
 ];

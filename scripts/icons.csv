@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bell-exclamation,1,fa-regular fa-bell-exclamation,Bell Exclamation,Regular
-moon,16,fa-notdog fa-solid fa-moon,Moon,Notdog Solid
-heart-circle-xmark,22,fa-sharp fa-thin fa-heart-circle-xmark,Heart Circle Xmark,Sharp Thin
-bone,20,fa-sharp fa-regular fa-bone,Bone,Sharp Regular
-v,0,fa-solid fa-v,V,Solid
-sort-desc,7,fa-duotone fa-light fa-sort-desc,Sort Desc,Duotone Light
-holly-berry,9,fa-duotone fa-thin fa-holly-berry,Holly Berry,Duotone Thin
-tire-pressure-warning,9,fa-duotone fa-thin fa-tire-pressure-warning,Tire Pressure Warning,Duotone Thin
-tamale,21,fa-sharp fa-solid fa-tamale,Tamale,Sharp Solid
 circle-arrow-down-left,1,fa-regular fa-circle-arrow-down-left,Circle Arrow Down Left,Regular
 comment-code,1,fa-regular fa-comment-code,Comment Code,Regular
 buildings,31,fa-thumbprint fa-light fa-buildings,Buildings,Thumbprint Light

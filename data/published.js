@@ -6956,5 +6956,14 @@ window.FA_PUBLISHED = [
 "sort-desc:7",
 "holly-berry:9",
 "tire-pressure-warning:9",
-"tamale:21"
+"tamale:21",
+"circle-arrow-down-left:1",
+"comment-code:1",
+"buildings:31",
+"glass-empty:8",
+"whale:21",
+"reflect-vertical:26",
+"coin-blank:0",
+"user-tie:20",
+"cloud-drizzle:3"
 ];

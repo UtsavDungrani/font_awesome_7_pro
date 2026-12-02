@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-arrow-down-left,1,fa-regular fa-circle-arrow-down-left,Circle Arrow Down Left,Regular
-comment-code,1,fa-regular fa-comment-code,Comment Code,Regular
-buildings,31,fa-thumbprint fa-light fa-buildings,Buildings,Thumbprint Light
-glass-empty,8,fa-duotone fa-regular fa-glass-empty,Glass Empty,Duotone Regular
-whale,21,fa-sharp fa-solid fa-whale,Whale,Sharp Solid
-reflect-vertical,26,fa-sharp-duotone fa-thin fa-reflect-vertical,Reflect Vertical,Sharp Duotone Thin
-coin-blank,0,fa-solid fa-coin-blank,Coin Blank,Solid
-user-tie,20,fa-sharp fa-regular fa-user-tie,User Tie,Sharp Regular
-cloud-drizzle,3,fa-thin fa-cloud-drizzle,Cloud Drizzle,Thin
 truck-moving,25,fa-sharp-duotone fa-solid fa-truck-moving,Truck Moving,Sharp Duotone Solid
 user-circle-minus,8,fa-duotone fa-regular fa-user-circle-minus,User Circle Minus,Duotone Regular
 pipe-circle-check,0,fa-solid fa-pipe-circle-check,Pipe Circle Check,Solid

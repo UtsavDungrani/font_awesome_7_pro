@@ -7028,5 +7028,14 @@ window.FA_PUBLISHED = [
 "chain:18",
 "raindrops:19",
 "h1:1",
-"diamond:19"
+"diamond:19",
+"comment-alt-music:2",
+"game-board:2",
+"user-group-crown:9",
+"tickets-simple:3",
+"person-circle-xmark:23",
+"box-tissue:21",
+"skull-crossbones:30",
+"person-golfing:8",
+"face-confused:7"
 ];

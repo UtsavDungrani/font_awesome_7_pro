@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-comment-alt-music,2,fa-light fa-comment-alt-music,Comment Alt Music,Light
-game-board,2,fa-light fa-game-board,Game Board,Light
-user-group-crown,9,fa-duotone fa-thin fa-user-group-crown,User Group Crown,Duotone Thin
-tickets-simple,3,fa-thin fa-tickets-simple,Tickets Simple,Thin
-person-circle-xmark,23,fa-sharp-duotone fa-light fa-person-circle-xmark,Person Circle Xmark,Sharp Duotone Light
-box-tissue,21,fa-sharp fa-solid fa-box-tissue,Box Tissue,Sharp Solid
-skull-crossbones,30,fa-slab-press-duo fa-regular fa-skull-crossbones,Skull Crossbones,Slab Press Duo Regular
-person-golfing,8,fa-duotone fa-regular fa-person-golfing,Person Golfing,Duotone Regular
-face-confused,7,fa-duotone fa-light fa-face-confused,Face Confused,Duotone Light
 lamp,8,fa-duotone fa-regular fa-lamp,Lamp,Duotone Regular
 brain-circuit,7,fa-duotone fa-light fa-brain-circuit,Brain Circuit,Duotone Light
 bin-bottles,20,fa-sharp fa-regular fa-bin-bottles,Bin Bottles,Sharp Regular

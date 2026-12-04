@@ -7019,5 +7019,14 @@ window.FA_PUBLISHED = [
 "rectangle-new:6",
 "tencent-weibo:4",
 "golf-club:8",
-"phone-arrow-right:32"
+"phone-arrow-right:32",
+"caret-square-down:26",
+"subtitles:22",
+"industry:21",
+"arrow-up-right-from-square:31",
+"mug:21",
+"chain:18",
+"raindrops:19",
+"h1:1",
+"diamond:19"
 ];

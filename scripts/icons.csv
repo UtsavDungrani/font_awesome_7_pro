@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-austral,8,fa-duotone fa-regular fa-square-austral,Square Austral,Duotone Regular
-sleigh,2,fa-light fa-sleigh,Sleigh,Light
-arrow-down-from-bracket,8,fa-duotone fa-regular fa-arrow-down-from-bracket,Arrow Down From Bracket,Duotone Regular
-mattress-pillow,21,fa-sharp fa-solid fa-mattress-pillow,Mattress Pillow,Sharp Solid
-angle-up,5,fa-chisel fa-regular fa-angle-up,Angle Up,Chisel Regular
-home-blank,19,fa-sharp fa-light fa-home-blank,Home Blank,Sharp Light
-building-ngo,0,fa-solid fa-building-ngo,Building Ngo,Solid
-raccoon,23,fa-sharp-duotone fa-light fa-raccoon,Raccoon,Sharp Duotone Light
-blueberries,21,fa-sharp fa-solid fa-blueberries,Blueberries,Sharp Solid
 bowl-food,2,fa-light fa-bowl-food,Bowl Food,Light
 location-crosshairs-slash,1,fa-regular fa-location-crosshairs-slash,Location Crosshairs Slash,Regular
 message-code,2,fa-light fa-message-code,Message Code,Light

@@ -7064,5 +7064,14 @@ window.FA_PUBLISHED = [
 "blanket-fire:23",
 "arrow-circle-left:1",
 "plane-departure:1",
-"truck:27"
+"truck:27",
+"square-austral:8",
+"sleigh:2",
+"arrow-down-from-bracket:8",
+"mattress-pillow:21",
+"angle-up:5",
+"home-blank:19",
+"building-ngo:0",
+"raccoon:23",
+"blueberries:21"
 ];

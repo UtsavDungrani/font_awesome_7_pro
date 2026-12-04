@@ -7055,5 +7055,14 @@ window.FA_PUBLISHED = [
 "bracket-round:22",
 "seedling:24",
 "square-terminal:3",
-"simplybuilt:4"
+"simplybuilt:4",
+"train-tunnel:24",
+"angle-right:11",
+"building-wheat:3",
+"at:15",
+"tree-palm:20",
+"blanket-fire:23",
+"arrow-circle-left:1",
+"plane-departure:1",
+"truck:27"
 ];

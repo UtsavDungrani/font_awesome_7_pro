@@ -7046,5 +7046,14 @@ window.FA_PUBLISHED = [
 "location-xmark:0",
 "arrows-repeat:23",
 "mustache:1",
-"inbox-arrow-down:8"
+"inbox-arrow-down:8",
+"face-shaking-vertical:1",
+"biking:20",
+"v:7",
+"bottle-baby:22",
+"wine-glass:7",
+"bracket-round:22",
+"seedling:24",
+"square-terminal:3",
+"simplybuilt:4"
 ];

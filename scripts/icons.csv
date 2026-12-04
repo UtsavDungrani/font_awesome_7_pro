@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-lamp,8,fa-duotone fa-regular fa-lamp,Lamp,Duotone Regular
-brain-circuit,7,fa-duotone fa-light fa-brain-circuit,Brain Circuit,Duotone Light
-bin-bottles,20,fa-sharp fa-regular fa-bin-bottles,Bin Bottles,Sharp Regular
-ticket,33,fa-utility-duo fa-semibold fa-ticket,Ticket,Utility Duo Semibold
-note-sticky,1,fa-regular fa-note-sticky,Note Sticky,Regular
-location-xmark,0,fa-solid fa-location-xmark,Location Xmark,Solid
-arrows-repeat,23,fa-sharp-duotone fa-light fa-arrows-repeat,Arrows Repeat,Sharp Duotone Light
-mustache,1,fa-regular fa-mustache,Mustache,Regular
-inbox-arrow-down,8,fa-duotone fa-regular fa-inbox-arrow-down,Inbox Arrow Down,Duotone Regular
 face-shaking-vertical,1,fa-regular fa-face-shaking-vertical,Face Shaking Vertical,Regular
 biking,20,fa-sharp fa-regular fa-biking,Biking,Sharp Regular
 v,7,fa-duotone fa-light fa-v,V,Duotone Light

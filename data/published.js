@@ -7037,5 +7037,14 @@ window.FA_PUBLISHED = [
 "box-tissue:21",
 "skull-crossbones:30",
 "person-golfing:8",
-"face-confused:7"
+"face-confused:7",
+"lamp:8",
+"brain-circuit:7",
+"bin-bottles:20",
+"ticket:33",
+"note-sticky:1",
+"location-xmark:0",
+"arrows-repeat:23",
+"mustache:1",
+"inbox-arrow-down:8"
 ];

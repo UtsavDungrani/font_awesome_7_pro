@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bowl-food,2,fa-light fa-bowl-food,Bowl Food,Light
-location-crosshairs-slash,1,fa-regular fa-location-crosshairs-slash,Location Crosshairs Slash,Regular
-message-code,2,fa-light fa-message-code,Message Code,Light
-arrows-down-to-people,8,fa-duotone fa-regular fa-arrows-down-to-people,Arrows Down To People,Duotone Regular
-person-drowning,19,fa-sharp fa-light fa-person-drowning,Person Drowning,Sharp Light
-person-limbs-wide,21,fa-sharp fa-solid fa-person-limbs-wide,Person Limbs Wide,Sharp Solid
-money-bill-transfer,25,fa-sharp-duotone fa-solid fa-money-bill-transfer,Money Bill Transfer,Sharp Duotone Solid
-box-ballot,24,fa-sharp-duotone fa-regular fa-box-ballot,Box Ballot,Sharp Duotone Regular
-box-arrow-up,23,fa-sharp-duotone fa-light fa-box-arrow-up,Box Arrow Up,Sharp Duotone Light
 u-turn,2,fa-light fa-u-turn,U Turn,Light
 children,3,fa-thin fa-children,Children,Thin
 money-simple-from-bracket,1,fa-regular fa-money-simple-from-bracket,Money Simple From Bracket,Regular

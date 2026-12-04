@@ -7073,5 +7073,14 @@ window.FA_PUBLISHED = [
 "home-blank:19",
 "building-ngo:0",
 "raccoon:23",
-"blueberries:21"
+"blueberries:21",
+"bowl-food:2",
+"location-crosshairs-slash:1",
+"message-code:2",
+"arrows-down-to-people:8",
+"person-drowning:19",
+"person-limbs-wide:21",
+"money-bill-transfer:25",
+"box-ballot:24",
+"box-arrow-up:23"
 ];

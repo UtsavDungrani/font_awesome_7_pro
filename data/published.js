@@ -7082,5 +7082,14 @@ window.FA_PUBLISHED = [
 "person-limbs-wide:21",
 "money-bill-transfer:25",
 "box-ballot:24",
-"box-arrow-up:23"
+"box-arrow-up:23",
+"u-turn:2",
+"children:3",
+"money-simple-from-bracket:1",
+"arrow-down-triangle-square:25",
+"square-2:26",
+"align-right:0",
+"head-side-cough:24",
+"code-commit:2",
+"folder-open:23"
 ];

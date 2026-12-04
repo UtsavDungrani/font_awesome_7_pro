@@ -7091,5 +7091,14 @@ window.FA_PUBLISHED = [
 "align-right:0",
 "head-side-cough:24",
 "code-commit:2",
-"folder-open:23"
+"folder-open:23",
+"signal-alt-3:26",
+"ticket:8",
+"restroom:6",
+"cart-arrow-down:22",
+"hexagon-xmark:22",
+"fish-cooked:21",
+"hospitals:19",
+"wagon-covered:1",
+"inbox:33"
 ];

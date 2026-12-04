@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-signal-alt-3,26,fa-sharp-duotone fa-thin fa-signal-alt-3,Signal Alt 3,Sharp Duotone Thin
-ticket,8,fa-duotone fa-regular fa-ticket,Ticket,Duotone Regular
-restroom,6,fa-duotone fa-restroom,Restroom,Duotone Solid
-cart-arrow-down,22,fa-sharp fa-thin fa-cart-arrow-down,Cart Arrow Down,Sharp Thin
-hexagon-xmark,22,fa-sharp fa-thin fa-hexagon-xmark,Hexagon Xmark,Sharp Thin
-fish-cooked,21,fa-sharp fa-solid fa-fish-cooked,Fish Cooked,Sharp Solid
-hospitals,19,fa-sharp fa-light fa-hospitals,Hospitals,Sharp Light
-wagon-covered,1,fa-regular fa-wagon-covered,Wagon Covered,Regular
-inbox,33,fa-utility-duo fa-semibold fa-inbox,Inbox,Utility Duo Semibold
 aperture,24,fa-sharp-duotone fa-regular fa-aperture,Aperture,Sharp Duotone Regular
 bag-shopping,3,fa-thin fa-bag-shopping,Bag Shopping,Thin
 home,33,fa-utility-duo fa-semibold fa-home,Home,Utility Duo Semibold

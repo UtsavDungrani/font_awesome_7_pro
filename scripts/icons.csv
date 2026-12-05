@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-user-ninja,1,fa-regular fa-user-ninja,User Ninja,Regular
-bookmark,11,fa-graphite fa-thin fa-bookmark,Bookmark,Graphite Thin
-bible,0,fa-solid fa-bible,Bible,Solid
-box,8,fa-duotone fa-regular fa-box,Box,Duotone Regular
-table-tree,9,fa-duotone fa-thin fa-table-tree,Table Tree,Duotone Thin
-oil-temp,19,fa-sharp fa-light fa-oil-temp,Oil Temp,Sharp Light
-manat-sign,20,fa-sharp fa-regular fa-manat-sign,Manat Sign,Sharp Regular
-laptop-medical,22,fa-sharp fa-thin fa-laptop-medical,Laptop Medical,Sharp Thin
-flute,8,fa-duotone fa-regular fa-flute,Flute,Duotone Regular
 tire-pressure-warning,2,fa-light fa-tire-pressure-warning,Tire Pressure Warning,Light
 file-plus,22,fa-sharp fa-thin fa-file-plus,File Plus,Sharp Thin
 mortar-pestle,26,fa-sharp-duotone fa-thin fa-mortar-pestle,Mortar Pestle,Sharp Duotone Thin

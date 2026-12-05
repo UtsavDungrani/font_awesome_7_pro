@@ -7217,5 +7217,14 @@ window.FA_PUBLISHED = [
 "file-code:6",
 "book-dead:21",
 "trash:18",
-"transmission:25"
+"transmission:25",
+"user-ninja:1",
+"bookmark:11",
+"bible:0",
+"box:8",
+"table-tree:9",
+"oil-temp:19",
+"manat-sign:20",
+"laptop-medical:22",
+"flute:8"
 ];

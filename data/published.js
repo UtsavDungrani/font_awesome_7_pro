@@ -7145,5 +7145,14 @@ window.FA_PUBLISHED = [
 "octagon-xmark:22",
 "coin-blank:21",
 "truck-pickup:3",
-"gavel:9"
+"gavel:9",
+"wpforms:4",
+"globe-www:24",
+"book-dead:19",
+"plug-circle-plus:22",
+"signal-alt-1:16",
+"folder-check:2",
+"car-on:26",
+"arrow-left:25",
+"bread-slice-butter:21"
 ];

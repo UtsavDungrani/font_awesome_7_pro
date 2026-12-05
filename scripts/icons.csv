@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-wpforms,4,fa-brands fa-wpforms,Wpforms,Brands
-globe-www,24,fa-sharp-duotone fa-regular fa-globe-www,Globe Www,Sharp Duotone Regular
-book-dead,19,fa-sharp fa-light fa-book-dead,Book Dead,Sharp Light
-plug-circle-plus,22,fa-sharp fa-thin fa-plug-circle-plus,Plug Circle Plus,Sharp Thin
-signal-alt-1,16,fa-notdog fa-solid fa-signal-alt-1,Signal Alt 1,Notdog Solid
-folder-check,2,fa-light fa-folder-check,Folder Check,Light
-car-on,26,fa-sharp-duotone fa-thin fa-car-on,Car On,Sharp Duotone Thin
-arrow-left,25,fa-sharp-duotone fa-solid fa-arrow-left,Arrow Left,Sharp Duotone Solid
-bread-slice-butter,21,fa-sharp fa-solid fa-bread-slice-butter,Bread Slice Butter,Sharp Solid
 css3-alt,4,fa-brands fa-css3-alt,Css3 Alt,Brands
 c,19,fa-sharp fa-light fa-c,C,Sharp Light
 check-to-slot,22,fa-sharp fa-thin fa-check-to-slot,Check To Slot,Sharp Thin

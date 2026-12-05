@@ -7190,5 +7190,14 @@ window.FA_PUBLISHED = [
 "cauldron:1",
 "album-collection:20",
 "bath:23",
-"print-magnifying-glass:8"
+"print-magnifying-glass:8",
+"user-group-simple:24",
+"face-fearful:22",
+"sliders-simple:0",
+"arrows-cross:21",
+"u-turn-up-left:26",
+"user-alien:26",
+"arrow-circle-left:26",
+"face-saluting:9",
+"diagram-next:26"
 ];

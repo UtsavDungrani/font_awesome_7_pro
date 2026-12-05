@@ -7154,5 +7154,14 @@ window.FA_PUBLISHED = [
 "folder-check:2",
 "car-on:26",
 "arrow-left:25",
-"bread-slice-butter:21"
+"bread-slice-butter:21",
+"css3-alt:4",
+"c:19",
+"check-to-slot:22",
+"fire:2",
+"wifi-slash:8",
+"mattress-pillow:20",
+"notdef:5",
+"caravan:3",
+"baht-sign:2"
 ];

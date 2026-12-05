@@ -7100,5 +7100,14 @@ window.FA_PUBLISHED = [
 "fish-cooked:21",
 "hospitals:19",
 "wagon-covered:1",
-"inbox:33"
+"inbox:33",
+"aperture:24",
+"bag-shopping:3",
+"home:33",
+"archway:21",
+"flask:8",
+"boxes:7",
+"gopuram:3",
+"heptagon:19",
+"moon-waning-crescent-inverse:9"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-thermometer,20,fa-sharp fa-regular fa-face-thermometer,Face Thermometer,Sharp Regular
-shirt-running,26,fa-sharp-duotone fa-thin fa-shirt-running,Shirt Running,Sharp Duotone Thin
-mailbox-open-letter,6,fa-duotone fa-mailbox-open-letter,Mailbox Open Letter,Duotone Solid
-diagram-subtask,26,fa-sharp-duotone fa-thin fa-diagram-subtask,Diagram Subtask,Sharp Duotone Thin
-mars-and-venus-burst,24,fa-sharp-duotone fa-regular fa-mars-and-venus-burst,Mars And Venus Burst,Sharp Duotone Regular
-sunglasses,1,fa-regular fa-sunglasses,Sunglasses,Regular
-virus-covid-slash,6,fa-duotone fa-virus-covid-slash,Virus Covid Slash,Duotone Solid
-credit-card-front,2,fa-light fa-credit-card-front,Credit Card Front,Light
-file-circle-xmark,19,fa-sharp fa-light fa-file-circle-xmark,File Circle Xmark,Sharp Light
 ruler-horizontal,8,fa-duotone fa-regular fa-ruler-horizontal,Ruler Horizontal,Duotone Regular
 chimney,19,fa-sharp fa-light fa-chimney,Chimney,Sharp Light
 face-persevering,8,fa-duotone fa-regular fa-face-persevering,Face Persevering,Duotone Regular

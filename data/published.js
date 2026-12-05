@@ -7118,5 +7118,14 @@ window.FA_PUBLISHED = [
 "left-to-dotted-line:7",
 "file-alt:1",
 "tv-music:25",
-"anchor:17"
+"anchor:17",
+"face-thermometer:20",
+"shirt-running:26",
+"mailbox-open-letter:6",
+"diagram-subtask:26",
+"mars-and-venus-burst:24",
+"sunglasses:1",
+"virus-covid-slash:6",
+"credit-card-front:2",
+"file-circle-xmark:19"
 ];

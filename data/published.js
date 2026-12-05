@@ -7109,5 +7109,14 @@ window.FA_PUBLISHED = [
 "boxes:7",
 "gopuram:3",
 "heptagon:19",
-"moon-waning-crescent-inverse:9"
+"moon-waning-crescent-inverse:9",
+"brave-reverse:4",
+"pump:24",
+"file-zip:25",
+"sliders-h-square:19",
+"right-to-dotted-line:22",
+"left-to-dotted-line:7",
+"file-alt:1",
+"tv-music:25",
+"anchor:17"
 ];

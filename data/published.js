@@ -7127,5 +7127,14 @@ window.FA_PUBLISHED = [
 "sunglasses:1",
 "virus-covid-slash:6",
 "credit-card-front:2",
-"file-circle-xmark:19"
+"file-circle-xmark:19",
+"ruler-horizontal:8",
+"chimney:19",
+"face-persevering:8",
+"icons-alt:2",
+"garlic:0",
+"globe-pointer:21",
+"circle-microphone-lines:9",
+"circle-ellipsis-vertical:19",
+"circle-l:6"
 ];

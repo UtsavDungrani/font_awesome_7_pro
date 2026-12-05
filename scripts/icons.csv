@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-ruler-horizontal,8,fa-duotone fa-regular fa-ruler-horizontal,Ruler Horizontal,Duotone Regular
-chimney,19,fa-sharp fa-light fa-chimney,Chimney,Sharp Light
-face-persevering,8,fa-duotone fa-regular fa-face-persevering,Face Persevering,Duotone Regular
-icons-alt,2,fa-light fa-icons-alt,Icons Alt,Light
-garlic,0,fa-solid fa-garlic,Garlic,Solid
-globe-pointer,21,fa-sharp fa-solid fa-globe-pointer,Globe Pointer,Sharp Solid
-circle-microphone-lines,9,fa-duotone fa-thin fa-circle-microphone-lines,Circle Microphone Lines,Duotone Thin
-circle-ellipsis-vertical,19,fa-sharp fa-light fa-circle-ellipsis-vertical,Circle Ellipsis Vertical,Sharp Light
-circle-l,6,fa-duotone fa-circle-l,Circle L,Duotone Solid
 moon-first-quarter,1,fa-regular fa-moon-first-quarter,Moon First Quarter,Regular
 chevron-square-right,26,fa-sharp-duotone fa-thin fa-chevron-square-right,Chevron Square Right,Sharp Duotone Thin
 caret-square-down,6,fa-duotone fa-caret-square-down,Caret Square Down,Duotone Solid

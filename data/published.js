@@ -7181,5 +7181,14 @@ window.FA_PUBLISHED = [
 "arrow-alt-down:7",
 "resolving:4",
 "face-hand-over-mouth:21",
-"pencil-line:24"
+"pencil-line:24",
+"comment-dot:8",
+"times-to-slot:1",
+"sun:5",
+"tag:18",
+"align-center:0",
+"cauldron:1",
+"album-collection:20",
+"bath:23",
+"print-magnifying-glass:8"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-comment-dot,8,fa-duotone fa-regular fa-comment-dot,Comment Dot,Duotone Regular
-times-to-slot,1,fa-regular fa-times-to-slot,Times To Slot,Regular
-sun,5,fa-chisel fa-regular fa-sun,Sun,Chisel Regular
-tag,18,fa-pixel fa-regular fa-tag,Tag,Pixel Regular
-align-center,0,fa-solid fa-align-center,Align Center,Solid
-cauldron,1,fa-regular fa-cauldron,Cauldron,Regular
-album-collection,20,fa-sharp fa-regular fa-album-collection,Album Collection,Sharp Regular
-bath,23,fa-sharp-duotone fa-light fa-bath,Bath,Sharp Duotone Light
-print-magnifying-glass,8,fa-duotone fa-regular fa-print-magnifying-glass,Print Magnifying Glass,Duotone Regular
 user-group-simple,24,fa-sharp-duotone fa-regular fa-user-group-simple,User Group Simple,Sharp Duotone Regular
 face-fearful,22,fa-sharp fa-thin fa-face-fearful,Face Fearful,Sharp Thin
 sliders-simple,0,fa-solid fa-sliders-simple,Sliders Simple,Solid

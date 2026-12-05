@@ -7199,5 +7199,14 @@ window.FA_PUBLISHED = [
 "user-alien:26",
 "arrow-circle-left:26",
 "face-saluting:9",
-"diagram-next:26"
+"diagram-next:26",
+"up-to-bracket:9",
+"battery-2:9",
+"lari-sign:1",
+"person-skating:6",
+"diamond-half-stroke:9",
+"car-siren-on:20",
+"computer-speaker:8",
+"ticket-perforated:19",
+"padel-ball:22"
 ];

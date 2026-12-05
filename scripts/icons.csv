@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-virus-covid,7,fa-duotone fa-light fa-virus-covid,Virus Covid,Duotone Light
-star,23,fa-sharp-duotone fa-light fa-star,Star,Sharp Duotone Light
-presentation,19,fa-sharp fa-light fa-presentation,Presentation,Sharp Light
-truck-fire,20,fa-sharp fa-regular fa-truck-fire,Truck Fire,Sharp Regular
-location-arrow-slash,21,fa-sharp fa-solid fa-location-arrow-slash,Location Arrow Slash,Sharp Solid
-file-code,6,fa-duotone fa-file-code,File Code,Duotone Solid
-book-dead,21,fa-sharp fa-solid fa-book-dead,Book Dead,Sharp Solid
-trash,18,fa-pixel fa-regular fa-trash,Trash,Pixel Regular
-transmission,25,fa-sharp-duotone fa-solid fa-transmission,Transmission,Sharp Duotone Solid
 user-ninja,1,fa-regular fa-user-ninja,User Ninja,Regular
 bookmark,11,fa-graphite fa-thin fa-bookmark,Bookmark,Graphite Thin
 bible,0,fa-solid fa-bible,Bible,Solid

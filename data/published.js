@@ -7208,5 +7208,14 @@ window.FA_PUBLISHED = [
 "car-siren-on:20",
 "computer-speaker:8",
 "ticket-perforated:19",
-"padel-ball:22"
+"padel-ball:22",
+"virus-covid:7",
+"star:23",
+"presentation:19",
+"truck-fire:20",
+"location-arrow-slash:21",
+"file-code:6",
+"book-dead:21",
+"trash:18",
+"transmission:25"
 ];

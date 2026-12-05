@@ -7172,5 +7172,14 @@ window.FA_PUBLISHED = [
 "text-height:8",
 "hexagon-equals:21",
 "book-dead:9",
-"hose:20"
+"hose:20",
+"cassette-tape:21",
+"circle-user-circle-minus:23",
+"right-long-to-line:2",
+"hotel:23",
+"sparkles:14",
+"arrow-alt-down:7",
+"resolving:4",
+"face-hand-over-mouth:21",
+"pencil-line:24"
 ];

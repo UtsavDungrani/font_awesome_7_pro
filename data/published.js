@@ -7163,5 +7163,14 @@ window.FA_PUBLISHED = [
 "mattress-pillow:20",
 "notdef:5",
 "caravan:3",
-"baht-sign:2"
+"baht-sign:2",
+"bookmark-slash:8",
+"prescription-bottle:7",
+"image-portrait:3",
+"circle-down-left:2",
+"plate-utensils:3",
+"text-height:8",
+"hexagon-equals:21",
+"book-dead:9",
+"hose:20"
 ];

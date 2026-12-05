@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bookmark-slash,8,fa-duotone fa-regular fa-bookmark-slash,Bookmark Slash,Duotone Regular
-prescription-bottle,7,fa-duotone fa-light fa-prescription-bottle,Prescription Bottle,Duotone Light
-image-portrait,3,fa-thin fa-image-portrait,Image Portrait,Thin
-circle-down-left,2,fa-light fa-circle-down-left,Circle Down Left,Light
-plate-utensils,3,fa-thin fa-plate-utensils,Plate Utensils,Thin
-text-height,8,fa-duotone fa-regular fa-text-height,Text Height,Duotone Regular
-hexagon-equals,21,fa-sharp fa-solid fa-hexagon-equals,Hexagon Equals,Sharp Solid
-book-dead,9,fa-duotone fa-thin fa-book-dead,Book Dead,Duotone Thin
-hose,20,fa-sharp fa-regular fa-hose,Hose,Sharp Regular
 cassette-tape,21,fa-sharp fa-solid fa-cassette-tape,Cassette Tape,Sharp Solid
 circle-user-circle-minus,23,fa-sharp-duotone fa-light fa-circle-user-circle-minus,Circle User Circle Minus,Sharp Duotone Light
 right-long-to-line,2,fa-light fa-right-long-to-line,Right Long To Line,Light

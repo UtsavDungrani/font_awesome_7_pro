@@ -7136,5 +7136,14 @@ window.FA_PUBLISHED = [
 "globe-pointer:21",
 "circle-microphone-lines:9",
 "circle-ellipsis-vertical:19",
-"circle-l:6"
+"circle-l:6",
+"moon-first-quarter:1",
+"chevron-square-right:26",
+"caret-square-down:6",
+"lamp-floor:21",
+"bookmark:23",
+"octagon-xmark:22",
+"coin-blank:21",
+"truck-pickup:3",
+"gavel:9"
 ];

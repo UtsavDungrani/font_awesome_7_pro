@@ -7226,5 +7226,14 @@ window.FA_PUBLISHED = [
 "oil-temp:19",
 "manat-sign:20",
 "laptop-medical:22",
-"flute:8"
+"flute:8",
+"tire-pressure-warning:2",
+"file-plus:22",
+"mortar-pestle:26",
+"arrow-alt-to-top:6",
+"lightbulb-exclamation-on:8",
+"square-eurozone:2",
+"mobile:13",
+"pump-soap:7",
+"prescription-bottle:8"
 ];

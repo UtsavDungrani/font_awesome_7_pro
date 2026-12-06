@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-peapod,7,fa-duotone fa-light fa-peapod,Peapod,Duotone Light
-arrow-down-short-wide,6,fa-duotone fa-arrow-down-short-wide,Arrow Down Short Wide,Duotone Solid
-language,9,fa-duotone fa-thin fa-language,Language,Duotone Thin
-comet,0,fa-solid fa-comet,Comet,Solid
-arrow-alt-from-top,19,fa-sharp fa-light fa-arrow-alt-from-top,Arrow Alt From Top,Sharp Light
-user-nurse-hair,19,fa-sharp fa-light fa-user-nurse-hair,User Nurse Hair,Sharp Light
-arrow-down-left,0,fa-solid fa-arrow-down-left,Arrow Down Left,Solid
-bars,31,fa-thumbprint fa-light fa-bars,Bars,Thumbprint Light
-paragraph,9,fa-duotone fa-thin fa-paragraph,Paragraph,Duotone Thin
 seat-airline,22,fa-sharp fa-thin fa-seat-airline,Seat Airline,Sharp Thin
 paw,7,fa-duotone fa-light fa-paw,Paw,Duotone Light
 bowl-hot,26,fa-sharp-duotone fa-thin fa-bowl-hot,Bowl Hot,Sharp Duotone Thin

@@ -7316,5 +7316,14 @@ window.FA_PUBLISHED = [
 "album-collection-circle-plus:1",
 "gun-squirt:9",
 "circle-user-circle-moon:3",
-"circle-sort:7"
+"circle-sort:7",
+"peapod:7",
+"arrow-down-short-wide:6",
+"language:9",
+"comet:0",
+"arrow-alt-from-top:19",
+"user-nurse-hair:19",
+"arrow-down-left:0",
+"bars:31",
+"paragraph:9"
 ];

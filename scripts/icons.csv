@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-seat-airline,22,fa-sharp fa-thin fa-seat-airline,Seat Airline,Sharp Thin
-paw,7,fa-duotone fa-light fa-paw,Paw,Duotone Light
-bowl-hot,26,fa-sharp-duotone fa-thin fa-bowl-hot,Bowl Hot,Sharp Duotone Thin
-nfc,20,fa-sharp fa-regular fa-nfc,Nfc,Sharp Regular
-photo-film,21,fa-sharp fa-solid fa-photo-film,Photo Film,Sharp Solid
-mill-sign,7,fa-duotone fa-light fa-mill-sign,Mill Sign,Duotone Light
-bars,1,fa-regular fa-bars,Bars,Regular
-gallery-thumbnails,23,fa-sharp-duotone fa-light fa-gallery-thumbnails,Gallery Thumbnails,Sharp Duotone Light
-sliders-up,21,fa-sharp fa-solid fa-sliders-up,Sliders Up,Sharp Solid
 chain,12,fa-jelly fa-regular fa-chain,Chain,Jelly Regular
 trailer,26,fa-sharp-duotone fa-thin fa-trailer,Trailer,Sharp Duotone Thin
 volume,15,fa-mosaic fa-solid fa-volume,Volume,Mosaic Solid

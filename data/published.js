@@ -7325,5 +7325,14 @@ window.FA_PUBLISHED = [
 "user-nurse-hair:19",
 "arrow-down-left:0",
 "bars:31",
-"paragraph:9"
+"paragraph:9",
+"seat-airline:22",
+"paw:7",
+"bowl-hot:26",
+"nfc:20",
+"photo-film:21",
+"mill-sign:7",
+"bars:1",
+"gallery-thumbnails:23",
+"sliders-up:21"
 ];

@@ -7280,5 +7280,14 @@ window.FA_PUBLISHED = [
 "umbrella-beach:3",
 "cart-minus:3",
 "biking:14",
-"user:10"
+"user:10",
+"route:6",
+"binary:2",
+"staff:24",
+"megaphone:20",
+"unicycle:3",
+"mailbox-open-empty:22",
+"truck-container-empty:19",
+"book-medical:26",
+"microphone:11"
 ];

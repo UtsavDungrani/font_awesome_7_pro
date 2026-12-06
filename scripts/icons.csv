@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-down-short-wide,24,fa-sharp-duotone fa-regular fa-arrow-down-short-wide,Arrow Down Short Wide,Sharp Duotone Regular
-house-circle-xmark,24,fa-sharp-duotone fa-regular fa-house-circle-xmark,House Circle Xmark,Sharp Duotone Regular
-signal-1,33,fa-utility-duo fa-semibold fa-signal-1,Signal 1,Utility Duo Semibold
-cloud-fog,25,fa-sharp-duotone fa-solid fa-cloud-fog,Cloud Fog,Sharp Duotone Solid
-bacterium,6,fa-duotone fa-bacterium,Bacterium,Duotone Solid
-spider-web,2,fa-light fa-spider-web,Spider Web,Light
-cube,2,fa-light fa-cube,Cube,Light
-circle-exclamation-check,25,fa-sharp-duotone fa-solid fa-circle-exclamation-check,Circle Exclamation Check,Sharp Duotone Solid
-file-txt,9,fa-duotone fa-thin fa-file-txt,File Txt,Duotone Thin
 file-spreadsheet,9,fa-duotone fa-thin fa-file-spreadsheet,File Spreadsheet,Duotone Thin
 mobile-rotate-reverse,8,fa-duotone fa-regular fa-mobile-rotate-reverse,Mobile Rotate Reverse,Duotone Regular
 text,1,fa-regular fa-text,Text,Regular

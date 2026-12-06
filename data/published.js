@@ -7244,5 +7244,14 @@ window.FA_PUBLISHED = [
 "cloud:11",
 "chart-diagram:7",
 "mug-hot:28",
-"comment-alt-arrow-down:22"
+"comment-alt-arrow-down:22",
+"arrow-down-short-wide:24",
+"house-circle-xmark:24",
+"signal-1:33",
+"cloud-fog:25",
+"bacterium:6",
+"spider-web:2",
+"cube:2",
+"circle-exclamation-check:25",
+"file-txt:9"
 ];

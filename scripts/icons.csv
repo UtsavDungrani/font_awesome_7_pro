@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-file-spreadsheet,9,fa-duotone fa-thin fa-file-spreadsheet,File Spreadsheet,Duotone Thin
-mobile-rotate-reverse,8,fa-duotone fa-regular fa-mobile-rotate-reverse,Mobile Rotate Reverse,Duotone Regular
-text,1,fa-regular fa-text,Text,Regular
-square-microphone,8,fa-duotone fa-regular fa-square-microphone,Square Microphone,Duotone Regular
-square-yen,0,fa-solid fa-square-yen,Square Yen,Solid
-u-turn-down-right,3,fa-thin fa-u-turn-down-right,U Turn Down Right,Thin
-arrow-right-long,23,fa-sharp-duotone fa-light fa-arrow-right-long,Arrow Right Long,Sharp Duotone Light
-cedi-sign,3,fa-thin fa-cedi-sign,Cedi Sign,Thin
-circle-austral,22,fa-sharp fa-thin fa-circle-austral,Circle Austral,Sharp Thin
 circle-user-circle-user,26,fa-sharp-duotone fa-thin fa-circle-user-circle-user,Circle User Circle User,Sharp Duotone Thin
 trash-can-plus,1,fa-regular fa-trash-can-plus,Trash Can Plus,Regular
 5,22,fa-sharp fa-thin fa-5,5,Sharp Thin

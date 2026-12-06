@@ -7253,5 +7253,14 @@ window.FA_PUBLISHED = [
 "spider-web:2",
 "cube:2",
 "circle-exclamation-check:25",
-"file-txt:9"
+"file-txt:9",
+"file-spreadsheet:9",
+"mobile-rotate-reverse:8",
+"text:1",
+"square-microphone:8",
+"square-yen:0",
+"u-turn-down-right:3",
+"arrow-right-long:23",
+"cedi-sign:3",
+"circle-austral:22"
 ];

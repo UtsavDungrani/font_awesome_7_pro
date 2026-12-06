@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-poll,25,fa-sharp-duotone fa-solid fa-poll,Poll,Sharp Duotone Solid
-sd-cards,3,fa-thin fa-sd-cards,Sd Cards,Thin
-laptop-file,7,fa-duotone fa-light fa-laptop-file,Laptop File,Duotone Light
-nfc,26,fa-sharp-duotone fa-thin fa-nfc,Nfc,Sharp Duotone Thin
-diagram-nested,0,fa-solid fa-diagram-nested,Diagram Nested,Solid
-tricycle,26,fa-sharp-duotone fa-thin fa-tricycle,Tricycle,Sharp Duotone Thin
-stool,0,fa-solid fa-stool,Stool,Solid
-chess-pawn-alt,24,fa-sharp-duotone fa-regular fa-chess-pawn-alt,Chess Pawn Alt,Sharp Duotone Regular
-angle-down,30,fa-slab-press-duo fa-regular fa-angle-down,Angle Down,Slab Press Duo Regular
 bin,24,fa-sharp-duotone fa-regular fa-bin,Bin,Sharp Duotone Regular
 fish,26,fa-sharp-duotone fa-thin fa-fish,Fish,Sharp Duotone Thin
 chart-mixed-up-circle-dollar,25,fa-sharp-duotone fa-solid fa-chart-mixed-up-circle-dollar,Chart Mixed Up Circle Dollar,Sharp Duotone Solid

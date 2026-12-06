@@ -7289,5 +7289,14 @@ window.FA_PUBLISHED = [
 "mailbox-open-empty:22",
 "truck-container-empty:19",
 "book-medical:26",
-"microphone:11"
+"microphone:11",
+"poll:25",
+"sd-cards:3",
+"laptop-file:7",
+"nfc:26",
+"diagram-nested:0",
+"tricycle:26",
+"stool:0",
+"chess-pawn-alt:24",
+"angle-down:30"
 ];

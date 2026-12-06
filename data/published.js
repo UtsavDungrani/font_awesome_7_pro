@@ -7235,5 +7235,14 @@ window.FA_PUBLISHED = [
 "square-eurozone:2",
 "mobile:13",
 "pump-soap:7",
-"prescription-bottle:8"
+"prescription-bottle:8",
+"squirrel:1",
+"whistle:7",
+"vacuum-robot:6",
+"bottle-droplet:23",
+"circle-user-circle-user:1",
+"cloud:11",
+"chart-diagram:7",
+"mug-hot:28",
+"comment-alt-arrow-down:22"
 ];

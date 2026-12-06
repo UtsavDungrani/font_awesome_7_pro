@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-squirrel,1,fa-regular fa-squirrel,Squirrel,Regular
-whistle,7,fa-duotone fa-light fa-whistle,Whistle,Duotone Light
-vacuum-robot,6,fa-duotone fa-vacuum-robot,Vacuum Robot,Duotone Solid
-bottle-droplet,23,fa-sharp-duotone fa-light fa-bottle-droplet,Bottle Droplet,Sharp Duotone Light
-circle-user-circle-user,1,fa-regular fa-circle-user-circle-user,Circle User Circle User,Regular
-cloud,11,fa-graphite fa-thin fa-cloud,Cloud,Graphite Thin
-chart-diagram,7,fa-duotone fa-light fa-chart-diagram,Chart Diagram,Duotone Light
-mug-hot,28,fa-slab-duo fa-regular fa-mug-hot,Mug Hot,Slab Duo Regular
-comment-alt-arrow-down,22,fa-sharp fa-thin fa-comment-alt-arrow-down,Comment Alt Arrow Down,Sharp Thin
 arrow-down-short-wide,24,fa-sharp-duotone fa-regular fa-arrow-down-short-wide,Arrow Down Short Wide,Sharp Duotone Regular
 house-circle-xmark,24,fa-sharp-duotone fa-regular fa-house-circle-xmark,House Circle Xmark,Sharp Duotone Regular
 signal-1,33,fa-utility-duo fa-semibold fa-signal-1,Signal 1,Utility Duo Semibold

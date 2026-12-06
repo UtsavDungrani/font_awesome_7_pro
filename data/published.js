@@ -7271,5 +7271,14 @@ window.FA_PUBLISHED = [
 "leaf-oak:7",
 "person-pregnant:21",
 "lungs-virus:21",
-"badge:19"
+"badge:19",
+"pan-food:9",
+"clapperboard-play:23",
+"hands-holding:20",
+"battery-0:28",
+"subscript:23",
+"umbrella-beach:3",
+"cart-minus:3",
+"biking:14",
+"user:10"
 ];

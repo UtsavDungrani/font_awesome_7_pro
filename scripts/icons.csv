@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-user-astronaut,26,fa-sharp-duotone fa-thin fa-user-astronaut,User Astronaut,Sharp Duotone Thin
-camera-movie,26,fa-sharp-duotone fa-thin fa-camera-movie,Camera Movie,Sharp Duotone Thin
-flying-disc,2,fa-light fa-flying-disc,Flying Disc,Light
-rabbit,23,fa-sharp-duotone fa-light fa-rabbit,Rabbit,Sharp Duotone Light
-inventory,19,fa-sharp fa-light fa-inventory,Inventory,Sharp Light
-box-ballot,3,fa-thin fa-box-ballot,Box Ballot,Thin
-square-arrow-up-left,2,fa-light fa-square-arrow-up-left,Square Arrow Up Left,Light
-circle-y,9,fa-duotone fa-thin fa-circle-y,Circle Y,Duotone Thin
-scanner-keyboard,6,fa-duotone fa-scanner-keyboard,Scanner Keyboard,Duotone Solid
 arrow-rotate-left-10,9,fa-duotone fa-thin fa-arrow-rotate-left-10,Arrow Rotate Left 10,Duotone Thin
 heart-square,1,fa-regular fa-heart-square,Heart Square,Regular
 arrow-up-a-z,24,fa-sharp-duotone fa-regular fa-arrow-up-a-z,Arrow Up A Z,Sharp Duotone Regular

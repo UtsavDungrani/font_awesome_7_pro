@@ -7352,5 +7352,14 @@ window.FA_PUBLISHED = [
 "hospitals:20",
 "person-dress-simple:26",
 "walker:9",
-"user-hair-buns:24"
+"user-hair-buns:24",
+"user-astronaut:26",
+"camera-movie:26",
+"flying-disc:2",
+"rabbit:23",
+"inventory:19",
+"box-ballot:3",
+"square-arrow-up-left:2",
+"circle-y:9",
+"scanner-keyboard:6"
 ];

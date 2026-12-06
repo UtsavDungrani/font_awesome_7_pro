@@ -7343,5 +7343,14 @@ window.FA_PUBLISHED = [
 "bell-on:19",
 "trash-list:23",
 "tablet-rugged:6",
-"cloud-music:24"
+"cloud-music:24",
+"goodreads:4",
+"table-tree:6",
+"car-wash:1",
+"star-half-alt:8",
+"dumpster-fire:20",
+"hospitals:20",
+"person-dress-simple:26",
+"walker:9",
+"user-hair-buns:24"
 ];

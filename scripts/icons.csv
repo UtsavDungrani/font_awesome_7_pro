@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-chain,12,fa-jelly fa-regular fa-chain,Chain,Jelly Regular
-trailer,26,fa-sharp-duotone fa-thin fa-trailer,Trailer,Sharp Duotone Thin
-volume,15,fa-mosaic fa-solid fa-volume,Volume,Mosaic Solid
-bell-ring,23,fa-sharp-duotone fa-light fa-bell-ring,Bell Ring,Sharp Duotone Light
-hockey-sticks,20,fa-sharp fa-regular fa-hockey-sticks,Hockey Sticks,Sharp Regular
-bell-on,19,fa-sharp fa-light fa-bell-on,Bell On,Sharp Light
-trash-list,23,fa-sharp-duotone fa-light fa-trash-list,Trash List,Sharp Duotone Light
-tablet-rugged,6,fa-duotone fa-tablet-rugged,Tablet Rugged,Duotone Solid
-cloud-music,24,fa-sharp-duotone fa-regular fa-cloud-music,Cloud Music,Sharp Duotone Regular
 goodreads,4,fa-brands fa-goodreads,Goodreads,Brands
 table-tree,6,fa-duotone fa-table-tree,Table Tree,Duotone Solid
 car-wash,1,fa-regular fa-car-wash,Car Wash,Regular

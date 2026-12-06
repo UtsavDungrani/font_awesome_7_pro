@@ -7334,5 +7334,14 @@ window.FA_PUBLISHED = [
 "mill-sign:7",
 "bars:1",
 "gallery-thumbnails:23",
-"sliders-up:21"
+"sliders-up:21",
+"chain:12",
+"trailer:26",
+"volume:15",
+"bell-ring:23",
+"hockey-sticks:20",
+"bell-on:19",
+"trash-list:23",
+"tablet-rugged:6",
+"cloud-music:24"
 ];

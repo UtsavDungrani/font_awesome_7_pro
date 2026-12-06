@@ -7307,5 +7307,14 @@ window.FA_PUBLISHED = [
 "plus-square:22",
 "comment-alt-medical:2",
 "list-music:34",
-"transformer-bolt:8"
+"transformer-bolt:8",
+"landmark-alt:33",
+"dice-d4:21",
+"dresser:7",
+"tv-retro:33",
+"shuttle-space-vertical:2",
+"album-collection-circle-plus:1",
+"gun-squirt:9",
+"circle-user-circle-moon:3",
+"circle-sort:7"
 ];

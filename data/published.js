@@ -7298,5 +7298,14 @@ window.FA_PUBLISHED = [
 "tricycle:26",
 "stool:0",
 "chess-pawn-alt:24",
-"angle-down:30"
+"angle-down:30",
+"bin:24",
+"fish:26",
+"chart-mixed-up-circle-dollar:25",
+"square-danish-krone:25",
+"monitor-heart-rate:9",
+"plus-square:22",
+"comment-alt-medical:2",
+"list-music:34",
+"transformer-bolt:8"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bin,24,fa-sharp-duotone fa-regular fa-bin,Bin,Sharp Duotone Regular
-fish,26,fa-sharp-duotone fa-thin fa-fish,Fish,Sharp Duotone Thin
-chart-mixed-up-circle-dollar,25,fa-sharp-duotone fa-solid fa-chart-mixed-up-circle-dollar,Chart Mixed Up Circle Dollar,Sharp Duotone Solid
-square-danish-krone,25,fa-sharp-duotone fa-solid fa-square-danish-krone,Square Danish Krone,Sharp Duotone Solid
-monitor-heart-rate,9,fa-duotone fa-thin fa-monitor-heart-rate,Monitor Heart Rate,Duotone Thin
-plus-square,22,fa-sharp fa-thin fa-plus-square,Plus Square,Sharp Thin
-comment-alt-medical,2,fa-light fa-comment-alt-medical,Comment Alt Medical,Light
-list-music,34,fa-utility-fill fa-semibold fa-list-music,List Music,Utility Fill Semibold
-transformer-bolt,8,fa-duotone fa-regular fa-transformer-bolt,Transformer Bolt,Duotone Regular
 landmark-alt,33,fa-utility-duo fa-semibold fa-landmark-alt,Landmark Alt,Utility Duo Semibold
 dice-d4,21,fa-sharp fa-solid fa-dice-d4,Dice D4,Sharp Solid
 dresser,7,fa-duotone fa-light fa-dresser,Dresser,Duotone Light

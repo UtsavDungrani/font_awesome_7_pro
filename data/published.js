@@ -7262,5 +7262,14 @@ window.FA_PUBLISHED = [
 "u-turn-down-right:3",
 "arrow-right-long:23",
 "cedi-sign:3",
-"circle-austral:22"
+"circle-austral:22",
+"circle-user-circle-user:26",
+"trash-can-plus:1",
+"5:22",
+"paintbrush-fine-slash:7",
+"home-lg:6",
+"leaf-oak:7",
+"person-pregnant:21",
+"lungs-virus:21",
+"badge:19"
 ];

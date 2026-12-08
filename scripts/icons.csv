@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-grid-round-2-minus,23,fa-sharp-duotone fa-light fa-grid-round-2-minus,Grid Round 2 Minus,Sharp Duotone Light
-cloud,21,fa-sharp fa-solid fa-cloud,Cloud,Sharp Solid
-arrow-down-right,0,fa-solid fa-arrow-down-right,Arrow Down Right,Solid
-down-long,24,fa-sharp-duotone fa-regular fa-down-long,Down Long,Sharp Duotone Regular
-edit,8,fa-duotone fa-regular fa-edit,Edit,Duotone Regular
-pause,13,fa-jelly-duo fa-regular fa-pause,Pause,Jelly Duo Regular
-tree-alt,0,fa-solid fa-tree-alt,Tree Alt,Solid
-fish,8,fa-duotone fa-regular fa-fish,Fish,Duotone Regular
-podium,7,fa-duotone fa-light fa-podium,Podium,Duotone Light
 conveyor-belt-arm,0,fa-solid fa-conveyor-belt-arm,Conveyor Belt Arm,Solid
 border-inner,22,fa-sharp fa-thin fa-border-inner,Border Inner,Sharp Thin
 squareapore-dollar,1,fa-regular fa-squareapore-dollar,Squareapore Dollar,Regular

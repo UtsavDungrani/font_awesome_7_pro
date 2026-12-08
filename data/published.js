@@ -7370,5 +7370,14 @@ window.FA_PUBLISHED = [
 "bullseye:1",
 "people-dress:26",
 "venus-double:23",
-"lightbulb-dollar:23"
+"lightbulb-dollar:23",
+"grid-round-2-minus:23",
+"cloud:21",
+"arrow-down-right:0",
+"down-long:24",
+"edit:8",
+"pause:13",
+"tree-alt:0",
+"fish:8",
+"podium:7"
 ];

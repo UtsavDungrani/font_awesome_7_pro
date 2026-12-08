@@ -7514,5 +7514,14 @@ window.FA_PUBLISHED = [
 "teletype:9",
 "balance-scale-left:24",
 "computer-mouse-button-left:1",
-"up-from-bracket:21"
+"up-from-bracket:21",
+"route:9",
+"cherries:22",
+"wind-turbine:26",
+"popcorn:8",
+"suitcase:23",
+"flower-daffodil:7",
+"voicemail:1",
+"compass-drafting:0",
+"bolt-slash:19"
 ];

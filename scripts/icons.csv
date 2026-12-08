@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-route,9,fa-duotone fa-thin fa-route,Route,Duotone Thin
-cherries,22,fa-sharp fa-thin fa-cherries,Cherries,Sharp Thin
-wind-turbine,26,fa-sharp-duotone fa-thin fa-wind-turbine,Wind Turbine,Sharp Duotone Thin
-popcorn,8,fa-duotone fa-regular fa-popcorn,Popcorn,Duotone Regular
-suitcase,23,fa-sharp-duotone fa-light fa-suitcase,Suitcase,Sharp Duotone Light
-flower-daffodil,7,fa-duotone fa-light fa-flower-daffodil,Flower Daffodil,Duotone Light
-voicemail,1,fa-regular fa-voicemail,Voicemail,Regular
-compass-drafting,0,fa-solid fa-compass-drafting,Compass Drafting,Solid
-bolt-slash,19,fa-sharp fa-light fa-bolt-slash,Bolt Slash,Sharp Light
 thumb-tack,31,fa-thumbprint fa-light fa-thumb-tack,Thumb Tack,Thumbprint Light
 file-minus,34,fa-utility-fill fa-semibold fa-file-minus,File Minus,Utility Fill Semibold
 user-vneck,22,fa-sharp fa-thin fa-user-vneck,User Vneck,Sharp Thin

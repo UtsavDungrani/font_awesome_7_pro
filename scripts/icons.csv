@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-smiling-hands,21,fa-sharp fa-solid fa-face-smiling-hands,Face Smiling Hands,Sharp Solid
-door-closed,26,fa-sharp-duotone fa-thin fa-door-closed,Door Closed,Sharp Duotone Thin
-pegasus,3,fa-thin fa-pegasus,Pegasus,Thin
-stomach,3,fa-thin fa-stomach,Stomach,Thin
-square-user,24,fa-sharp-duotone fa-regular fa-square-user,Square User,Sharp Duotone Regular
-transporter-1,25,fa-sharp-duotone fa-solid fa-transporter-1,Transporter 1,Sharp Duotone Solid
-user-friends,22,fa-sharp fa-thin fa-user-friends,User Friends,Sharp Thin
-waves-sine,1,fa-regular fa-waves-sine,Waves Sine,Regular
-bold,34,fa-utility-fill fa-semibold fa-bold,Bold,Utility Fill Semibold
 diamond-turn-right,2,fa-light fa-diamond-turn-right,Diamond Turn Right,Light
 image,19,fa-sharp fa-light fa-image,Image,Sharp Light
 face-viewfinder,8,fa-duotone fa-regular fa-face-viewfinder,Face Viewfinder,Duotone Regular

@@ -7478,5 +7478,14 @@ window.FA_PUBLISHED = [
 "clock-eleven:20",
 "lamp-desk:21",
 "file-doc:1",
-"box-fragile:1"
+"box-fragile:1",
+"face-smiling-hands:21",
+"door-closed:26",
+"pegasus:3",
+"stomach:3",
+"square-user:24",
+"transporter-1:25",
+"user-friends:22",
+"waves-sine:1",
+"bold:34"
 ];

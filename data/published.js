@@ -7433,5 +7433,14 @@ window.FA_PUBLISHED = [
 "arrow-alt-square-down:26",
 "money-bill:1",
 "face-smirking:6",
-"starship:7"
+"starship:7",
+"arrows-from-line:9",
+"subtitles-slash:3",
+"flag:20",
+"trash-can-clock:0",
+"print:11",
+"expand-wide:26",
+"rotate-exclamation:21",
+"circle-2:19",
+"repeat:23"
 ];

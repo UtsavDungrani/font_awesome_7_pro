@@ -7568,5 +7568,14 @@ window.FA_PUBLISHED = [
 "seedling:19",
 "filters:3",
 "vacuum:0",
-"sheet-plastic:26"
+"sheet-plastic:26",
+"thumbs-up:18",
+"router:23",
+"cup-straw:0",
+"desktop-medical:25",
+"star-sharp:26",
+"expand:18",
+"list-dots:23",
+"file-edit:7",
+"school:0"
 ];

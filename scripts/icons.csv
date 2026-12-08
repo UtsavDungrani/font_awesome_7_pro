@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-user-alien,23,fa-sharp-duotone fa-light fa-user-alien,User Alien,Sharp Duotone Light
-house-tsunami,6,fa-duotone fa-house-tsunami,House Tsunami,Duotone Solid
-broccoli,21,fa-sharp fa-solid fa-broccoli,Broccoli,Sharp Solid
-file-invoice,0,fa-solid fa-file-invoice,File Invoice,Solid
-pallet-box,21,fa-sharp fa-solid fa-pallet-box,Pallet Box,Sharp Solid
-stair-car,19,fa-sharp fa-light fa-stair-car,Stair Car,Sharp Light
-head-side-speak,1,fa-regular fa-head-side-speak,Head Side Speak,Regular
-circle-6,6,fa-duotone fa-circle-6,Circle 6,Duotone Solid
-xmark-large,25,fa-sharp-duotone fa-solid fa-xmark-large,Xmark Large,Sharp Duotone Solid
 square-up-left,8,fa-duotone fa-regular fa-square-up-left,Square Up Left,Duotone Regular
 box-dollar,21,fa-sharp fa-solid fa-box-dollar,Box Dollar,Sharp Solid
 cassette-tape,23,fa-sharp-duotone fa-light fa-cassette-tape,Cassette Tape,Sharp Duotone Light

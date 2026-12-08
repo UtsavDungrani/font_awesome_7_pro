@@ -7496,5 +7496,14 @@ window.FA_PUBLISHED = [
 "ruler-horizontal:7",
 "road:21",
 "phone:19",
-"objects-align-center-vertical:7"
+"objects-align-center-vertical:7",
+"user-alien:23",
+"house-tsunami:6",
+"broccoli:21",
+"file-invoice:0",
+"pallet-box:21",
+"stair-car:19",
+"head-side-speak:1",
+"circle-6:6",
+"xmark-large:25"
 ];

@@ -7424,5 +7424,14 @@ window.FA_PUBLISHED = [
 "file-signature:2",
 "flag-alt:1",
 "arrow-alt-square-left:23",
-"mace:26"
+"mace:26",
+"face-grin-tears:1",
+"cross:19",
+"butterfly:23",
+"chess-knight-alt:0",
+"arrow-right-from-bracket:28",
+"arrow-alt-square-down:26",
+"money-bill:1",
+"face-smirking:6",
+"starship:7"
 ];

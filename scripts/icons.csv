@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-grin-tears,1,fa-regular fa-face-grin-tears,Face Grin Tears,Regular
-cross,19,fa-sharp fa-light fa-cross,Cross,Sharp Light
-butterfly,23,fa-sharp-duotone fa-light fa-butterfly,Butterfly,Sharp Duotone Light
-chess-knight-alt,0,fa-solid fa-chess-knight-alt,Chess Knight Alt,Solid
-arrow-right-from-bracket,28,fa-slab-duo fa-regular fa-arrow-right-from-bracket,Arrow Right From Bracket,Slab Duo Regular
-arrow-alt-square-down,26,fa-sharp-duotone fa-thin fa-arrow-alt-square-down,Arrow Alt Square Down,Sharp Duotone Thin
-money-bill,1,fa-regular fa-money-bill,Money Bill,Regular
-face-smirking,6,fa-duotone fa-face-smirking,Face Smirking,Duotone Solid
-starship,7,fa-duotone fa-light fa-starship,Starship,Duotone Light
 arrows-from-line,9,fa-duotone fa-thin fa-arrows-from-line,Arrows From Line,Duotone Thin
 subtitles-slash,3,fa-thin fa-subtitles-slash,Subtitles Slash,Thin
 flag,20,fa-sharp fa-regular fa-flag,Flag,Sharp Regular

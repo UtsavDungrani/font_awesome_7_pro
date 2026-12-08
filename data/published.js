@@ -7442,5 +7442,14 @@ window.FA_PUBLISHED = [
 "expand-wide:26",
 "rotate-exclamation:21",
 "circle-2:19",
-"repeat:23"
+"repeat:23",
+"snowflakes:23",
+"truck-front:24",
+"credit-card-blank:22",
+"boxing-glove:9",
+"scanner-keyboard:1",
+"circle-rupiah:19",
+"message-sms:26",
+"rectangle-wide:20",
+"grid-2-plus:8"
 ];

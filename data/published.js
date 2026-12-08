@@ -7406,5 +7406,14 @@ window.FA_PUBLISHED = [
 "arrow-up-long:3",
 "arrows-maximize:22",
 "images:29",
-"signal-alt-2:29"
+"signal-alt-2:29",
+"laptop-mobile:25",
+"trophy:13",
+"cabin:3",
+"envelope-certificate:19",
+"mailbox-flag-up:3",
+"pen-square:2",
+"square-star:21",
+"circle-quarter:8",
+"ethernet:1"
 ];

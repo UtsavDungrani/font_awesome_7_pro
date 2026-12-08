@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-laptop-mobile,25,fa-sharp-duotone fa-solid fa-laptop-mobile,Laptop Mobile,Sharp Duotone Solid
-trophy,13,fa-jelly-duo fa-regular fa-trophy,Trophy,Jelly Duo Regular
-cabin,3,fa-thin fa-cabin,Cabin,Thin
-envelope-certificate,19,fa-sharp fa-light fa-envelope-certificate,Envelope Certificate,Sharp Light
-mailbox-flag-up,3,fa-thin fa-mailbox-flag-up,Mailbox Flag Up,Thin
-pen-square,2,fa-light fa-pen-square,Pen Square,Light
-square-star,21,fa-sharp fa-solid fa-square-star,Square Star,Sharp Solid
-circle-quarter,8,fa-duotone fa-regular fa-circle-quarter,Circle Quarter,Duotone Regular
-ethernet,1,fa-regular fa-ethernet,Ethernet,Regular
 code,24,fa-sharp-duotone fa-regular fa-code,Code,Sharp Duotone Regular
 aries,8,fa-duotone fa-regular fa-aries,Aries,Duotone Regular
 arrow-rotate-left-30,19,fa-sharp fa-light fa-arrow-rotate-left-30,Arrow Rotate Left 30,Sharp Light

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-diamond-turn-right,2,fa-light fa-diamond-turn-right,Diamond Turn Right,Light
-image,19,fa-sharp fa-light fa-image,Image,Sharp Light
-face-viewfinder,8,fa-duotone fa-regular fa-face-viewfinder,Face Viewfinder,Duotone Regular
-chevron-square-down,6,fa-duotone fa-chevron-square-down,Chevron Square Down,Duotone Solid
-wifi,17,fa-notdog-duo fa-solid fa-wifi,Wifi,Notdog Duo Solid
-ruler-horizontal,7,fa-duotone fa-light fa-ruler-horizontal,Ruler Horizontal,Duotone Light
-road,21,fa-sharp fa-solid fa-road,Road,Sharp Solid
-phone,19,fa-sharp fa-light fa-phone,Phone,Sharp Light
-objects-align-center-vertical,7,fa-duotone fa-light fa-objects-align-center-vertical,Objects Align Center Vertical,Duotone Light
 user-alien,23,fa-sharp-duotone fa-light fa-user-alien,User Alien,Sharp Duotone Light
 house-tsunami,6,fa-duotone fa-house-tsunami,House Tsunami,Duotone Solid
 broccoli,21,fa-sharp fa-solid fa-broccoli,Broccoli,Sharp Solid

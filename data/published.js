@@ -7487,5 +7487,14 @@ window.FA_PUBLISHED = [
 "transporter-1:25",
 "user-friends:22",
 "waves-sine:1",
-"bold:34"
+"bold:34",
+"diamond-turn-right:2",
+"image:19",
+"face-viewfinder:8",
+"chevron-square-down:6",
+"wifi:17",
+"ruler-horizontal:7",
+"road:21",
+"phone:19",
+"objects-align-center-vertical:7"
 ];

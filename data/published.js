@@ -7361,5 +7361,14 @@ window.FA_PUBLISHED = [
 "box-ballot:3",
 "square-arrow-up-left:2",
 "circle-y:9",
-"scanner-keyboard:6"
+"scanner-keyboard:6",
+"arrow-rotate-left-10:9",
+"heart-square:1",
+"arrow-up-a-z:24",
+"lacrosse-stick:9",
+"arrow-down-small-big:7",
+"bullseye:1",
+"people-dress:26",
+"venus-double:23",
+"lightbulb-dollar:23"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bars-filter,2,fa-light fa-bars-filter,Bars Filter,Light
-heart,12,fa-jelly fa-regular fa-heart,Heart,Jelly Regular
-tablet-button,22,fa-sharp fa-thin fa-tablet-button,Tablet Button,Sharp Thin
-circle-three-quarters,2,fa-light fa-circle-three-quarters,Circle Three Quarters,Light
-ellipsis-h-alt,19,fa-sharp fa-light fa-ellipsis-h-alt,Ellipsis H Alt,Sharp Light
-tombstone-alt,19,fa-sharp fa-light fa-tombstone-alt,Tombstone Alt,Sharp Light
-forward,29,fa-slab-press fa-regular fa-forward,Forward,Slab Press Regular
-robot-astromech,2,fa-light fa-robot-astromech,Robot Astromech,Light
-code-fork,20,fa-sharp fa-regular fa-code-fork,Code Fork,Sharp Regular
 clock-one,25,fa-sharp-duotone fa-solid fa-clock-one,Clock One,Sharp Duotone Solid
 down-long,26,fa-sharp-duotone fa-thin fa-down-long,Down Long,Sharp Duotone Thin
 heart-half,9,fa-duotone fa-thin fa-heart-half,Heart Half,Duotone Thin

@@ -7532,5 +7532,14 @@ window.FA_PUBLISHED = [
 "blinds:0",
 "banjo:7",
 "drone:2",
-"dialpad:3"
+"dialpad:3",
+"bars-filter:2",
+"heart:12",
+"tablet-button:22",
+"circle-three-quarters:2",
+"ellipsis-h-alt:19",
+"tombstone-alt:19",
+"forward:29",
+"robot-astromech:2",
+"code-fork:20"
 ];

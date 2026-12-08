@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-clock-one,25,fa-sharp-duotone fa-solid fa-clock-one,Clock One,Sharp Duotone Solid
-down-long,26,fa-sharp-duotone fa-thin fa-down-long,Down Long,Sharp Duotone Thin
-heart-half,9,fa-duotone fa-thin fa-heart-half,Heart Half,Duotone Thin
-paper-plane,17,fa-notdog-duo fa-solid fa-paper-plane,Paper Plane,Notdog Duo Solid
-caret-large-right,0,fa-solid fa-caret-large-right,Caret Large Right,Solid
-square-eurozone,24,fa-sharp-duotone fa-regular fa-square-eurozone,Square Eurozone,Sharp Duotone Regular
-peace,6,fa-duotone fa-peace,Peace,Duotone Solid
-360-degrees,7,fa-duotone fa-light fa-360-degrees,360 Degrees,Duotone Light
-truck-bolt,22,fa-sharp fa-thin fa-truck-bolt,Truck Bolt,Sharp Thin
 aeropress,26,fa-sharp-duotone fa-thin fa-aeropress,Aeropress,Sharp Duotone Thin
 mountains,23,fa-sharp-duotone fa-light fa-mountains,Mountains,Sharp Duotone Light
 house-unlock,8,fa-duotone fa-regular fa-house-unlock,House Unlock,Duotone Regular

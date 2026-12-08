@@ -7541,5 +7541,14 @@ window.FA_PUBLISHED = [
 "tombstone-alt:19",
 "forward:29",
 "robot-astromech:2",
-"code-fork:20"
+"code-fork:20",
+"clock-one:25",
+"down-long:26",
+"heart-half:9",
+"paper-plane:17",
+"caret-large-right:0",
+"square-eurozone:24",
+"peace:6",
+"360-degrees:7",
+"truck-bolt:22"
 ];

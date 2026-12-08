@@ -7460,5 +7460,14 @@ window.FA_PUBLISHED = [
 "peanut:19",
 "close:33",
 "gavel:23",
-"grill:19"
+"grill:19",
+"lightbulb-cfl-on:0",
+"tent-arrow-turn-left:9",
+"circle-lira:19",
+"comment-arrow-up-right:2",
+"picture-in-picture:20",
+"tally-3:24",
+"head-side-medical:21",
+"road-spikes:9",
+"qrcode-read:2"
 ];

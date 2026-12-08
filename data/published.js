@@ -7388,5 +7388,14 @@ window.FA_PUBLISHED = [
 "notes-medical:8",
 "d-and-d:4",
 "garage-car:23",
-"phone-alt:20"
+"phone-alt:20",
+"vaadin:4",
+"border-center-v:1",
+"chess-king-alt:1",
+"users-medical:1",
+"balance-scale-left:3",
+"arrows-down-to-people:25",
+"windsock:8",
+"gingerbread-man:19",
+"road-circle-xmark:3"
 ];

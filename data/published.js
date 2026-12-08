@@ -7559,5 +7559,14 @@ window.FA_PUBLISHED = [
 "clock-six:2",
 "head-side-virus:23",
 "arrow-left-long:20",
-"broom:24"
+"broom:24",
+"objects-align-left:3",
+"chart-pie-simple-circle-currency:26",
+"person-dress-fairy:21",
+"file-invoice:21",
+"house-medical-circle-exclamation:8",
+"seedling:19",
+"filters:3",
+"vacuum:0",
+"sheet-plastic:26"
 ];

@@ -7550,5 +7550,14 @@ window.FA_PUBLISHED = [
 "square-eurozone:24",
 "peace:6",
 "360-degrees:7",
-"truck-bolt:22"
+"truck-bolt:22",
+"aeropress:26",
+"mountains:23",
+"house-unlock:8",
+"glass:24",
+"coffee:36",
+"clock-six:2",
+"head-side-virus:23",
+"arrow-left-long:20",
+"broom:24"
 ];

@@ -7415,5 +7415,14 @@ window.FA_PUBLISHED = [
 "pen-square:2",
 "square-star:21",
 "circle-quarter:8",
-"ethernet:1"
+"ethernet:1",
+"code:24",
+"aries:8",
+"arrow-rotate-left-30:19",
+"stethoscope:8",
+"face-weary:1",
+"file-signature:2",
+"flag-alt:1",
+"arrow-alt-square-left:23",
+"mace:26"
 ];

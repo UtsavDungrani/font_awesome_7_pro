@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-code,24,fa-sharp-duotone fa-regular fa-code,Code,Sharp Duotone Regular
-aries,8,fa-duotone fa-regular fa-aries,Aries,Duotone Regular
-arrow-rotate-left-30,19,fa-sharp fa-light fa-arrow-rotate-left-30,Arrow Rotate Left 30,Sharp Light
-stethoscope,8,fa-duotone fa-regular fa-stethoscope,Stethoscope,Duotone Regular
-face-weary,1,fa-regular fa-face-weary,Face Weary,Regular
-file-signature,2,fa-light fa-file-signature,File Signature,Light
-flag-alt,1,fa-regular fa-flag-alt,Flag Alt,Regular
-arrow-alt-square-left,23,fa-sharp-duotone fa-light fa-arrow-alt-square-left,Arrow Alt Square Left,Sharp Duotone Light
-mace,26,fa-sharp-duotone fa-thin fa-mace,Mace,Sharp Duotone Thin
 face-grin-tears,1,fa-regular fa-face-grin-tears,Face Grin Tears,Regular
 cross,19,fa-sharp fa-light fa-cross,Cross,Sharp Light
 butterfly,23,fa-sharp-duotone fa-light fa-butterfly,Butterfly,Sharp Duotone Light

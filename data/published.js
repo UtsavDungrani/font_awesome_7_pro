@@ -7469,5 +7469,14 @@ window.FA_PUBLISHED = [
 "tally-3:24",
 "head-side-medical:21",
 "road-spikes:9",
-"qrcode-read:2"
+"qrcode-read:2",
+"head-side-virus:6",
+"pisces:20",
+"crate-empty:24",
+"stool:2",
+"circle-4:19",
+"clock-eleven:20",
+"lamp-desk:21",
+"file-doc:1",
+"box-fragile:1"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-head-side-virus,6,fa-duotone fa-head-side-virus,Head Side Virus,Duotone Solid
-pisces,20,fa-sharp fa-regular fa-pisces,Pisces,Sharp Regular
-crate-empty,24,fa-sharp-duotone fa-regular fa-crate-empty,Crate Empty,Sharp Duotone Regular
-stool,2,fa-light fa-stool,Stool,Light
-circle-4,19,fa-sharp fa-light fa-circle-4,Circle 4,Sharp Light
-clock-eleven,20,fa-sharp fa-regular fa-clock-eleven,Clock Eleven,Sharp Regular
-lamp-desk,21,fa-sharp fa-solid fa-lamp-desk,Lamp Desk,Sharp Solid
-file-doc,1,fa-regular fa-file-doc,File Doc,Regular
-box-fragile,1,fa-regular fa-box-fragile,Box Fragile,Regular
 face-smiling-hands,21,fa-sharp fa-solid fa-face-smiling-hands,Face Smiling Hands,Sharp Solid
 door-closed,26,fa-sharp-duotone fa-thin fa-door-closed,Door Closed,Sharp Duotone Thin
 pegasus,3,fa-thin fa-pegasus,Pegasus,Thin

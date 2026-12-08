@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-conveyor-belt-arm,0,fa-solid fa-conveyor-belt-arm,Conveyor Belt Arm,Solid
-border-inner,22,fa-sharp fa-thin fa-border-inner,Border Inner,Sharp Thin
-squareapore-dollar,1,fa-regular fa-squareapore-dollar,Squareapore Dollar,Regular
-lock-a,7,fa-duotone fa-light fa-lock-a,Lock A,Duotone Light
-paper-plane-alt,23,fa-sharp-duotone fa-light fa-paper-plane-alt,Paper Plane Alt,Sharp Duotone Light
-notes-medical,8,fa-duotone fa-regular fa-notes-medical,Notes Medical,Duotone Regular
-d-and-d,4,fa-brands fa-d-and-d,D And D,Brands
-garage-car,23,fa-sharp-duotone fa-light fa-garage-car,Garage Car,Sharp Duotone Light
-phone-alt,20,fa-sharp fa-regular fa-phone-alt,Phone Alt,Sharp Regular
 vaadin,4,fa-brands fa-vaadin,Vaadin,Brands
 border-center-v,1,fa-regular fa-border-center-v,Border Center V,Regular
 chess-king-alt,1,fa-regular fa-chess-king-alt,Chess King Alt,Regular

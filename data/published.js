@@ -7379,5 +7379,14 @@ window.FA_PUBLISHED = [
 "pause:13",
 "tree-alt:0",
 "fish:8",
-"podium:7"
+"podium:7",
+"conveyor-belt-arm:0",
+"border-inner:22",
+"squareapore-dollar:1",
+"lock-a:7",
+"paper-plane-alt:23",
+"notes-medical:8",
+"d-and-d:4",
+"garage-car:23",
+"phone-alt:20"
 ];

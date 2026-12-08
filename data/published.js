@@ -7397,5 +7397,14 @@ window.FA_PUBLISHED = [
 "arrows-down-to-people:25",
 "windsock:8",
 "gingerbread-man:19",
-"road-circle-xmark:3"
+"road-circle-xmark:3",
+"shield-dog:24",
+"house-crack:22",
+"gift:17",
+"place-of-worship:25",
+"square-rupiah:6",
+"arrow-up-long:3",
+"arrows-maximize:22",
+"images:29",
+"signal-alt-2:29"
 ];

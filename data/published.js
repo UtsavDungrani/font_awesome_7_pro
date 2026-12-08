@@ -7505,5 +7505,14 @@ window.FA_PUBLISHED = [
 "stair-car:19",
 "head-side-speak:1",
 "circle-6:6",
-"xmark-large:25"
+"xmark-large:25",
+"square-up-left:8",
+"box-dollar:21",
+"cassette-tape:23",
+"snowman:7",
+"arrows-from-dotted-line:19",
+"teletype:9",
+"balance-scale-left:24",
+"computer-mouse-button-left:1",
+"up-from-bracket:21"
 ];

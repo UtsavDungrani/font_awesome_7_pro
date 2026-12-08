@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-up-left,8,fa-duotone fa-regular fa-square-up-left,Square Up Left,Duotone Regular
-box-dollar,21,fa-sharp fa-solid fa-box-dollar,Box Dollar,Sharp Solid
-cassette-tape,23,fa-sharp-duotone fa-light fa-cassette-tape,Cassette Tape,Sharp Duotone Light
-snowman,7,fa-duotone fa-light fa-snowman,Snowman,Duotone Light
-arrows-from-dotted-line,19,fa-sharp fa-light fa-arrows-from-dotted-line,Arrows From Dotted Line,Sharp Light
-teletype,9,fa-duotone fa-thin fa-teletype,Teletype,Duotone Thin
-balance-scale-left,24,fa-sharp-duotone fa-regular fa-balance-scale-left,Balance Scale Left,Sharp Duotone Regular
-computer-mouse-button-left,1,fa-regular fa-computer-mouse-button-left,Computer Mouse Button Left,Regular
-up-from-bracket,21,fa-sharp fa-solid fa-up-from-bracket,Up From Bracket,Sharp Solid
 route,9,fa-duotone fa-thin fa-route,Route,Duotone Thin
 cherries,22,fa-sharp fa-thin fa-cherries,Cherries,Sharp Thin
 wind-turbine,26,fa-sharp-duotone fa-thin fa-wind-turbine,Wind Turbine,Sharp Duotone Thin

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-thumb-tack,31,fa-thumbprint fa-light fa-thumb-tack,Thumb Tack,Thumbprint Light
-file-minus,34,fa-utility-fill fa-semibold fa-file-minus,File Minus,Utility Fill Semibold
-user-vneck,22,fa-sharp fa-thin fa-user-vneck,User Vneck,Sharp Thin
-bitcoin-sign,8,fa-duotone fa-regular fa-bitcoin-sign,Bitcoin Sign,Duotone Regular
-popcorn,24,fa-sharp-duotone fa-regular fa-popcorn,Popcorn,Sharp Duotone Regular
-blinds,0,fa-solid fa-blinds,Blinds,Solid
-banjo,7,fa-duotone fa-light fa-banjo,Banjo,Duotone Light
-drone,2,fa-light fa-drone,Drone,Light
-dialpad,3,fa-thin fa-dialpad,Dialpad,Thin
 bars-filter,2,fa-light fa-bars-filter,Bars Filter,Light
 heart,12,fa-jelly fa-regular fa-heart,Heart,Jelly Regular
 tablet-button,22,fa-sharp fa-thin fa-tablet-button,Tablet Button,Sharp Thin

@@ -7523,5 +7523,14 @@ window.FA_PUBLISHED = [
 "flower-daffodil:7",
 "voicemail:1",
 "compass-drafting:0",
-"bolt-slash:19"
+"bolt-slash:19",
+"thumb-tack:31",
+"file-minus:34",
+"user-vneck:22",
+"bitcoin-sign:8",
+"popcorn:24",
+"blinds:0",
+"banjo:7",
+"drone:2",
+"dialpad:3"
 ];

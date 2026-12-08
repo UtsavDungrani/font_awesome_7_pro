@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-pumpkin,9,fa-duotone fa-thin fa-pumpkin,Pumpkin,Duotone Thin
-banana,2,fa-light fa-banana,Banana,Light
-campground,9,fa-duotone fa-thin fa-campground,Campground,Duotone Thin
-transporter-empty,7,fa-duotone fa-light fa-transporter-empty,Transporter Empty,Duotone Light
-hand-horns,9,fa-duotone fa-thin fa-hand-horns,Hand Horns,Duotone Thin
-peanut,19,fa-sharp fa-light fa-peanut,Peanut,Sharp Light
-close,33,fa-utility-duo fa-semibold fa-close,Close,Utility Duo Semibold
-gavel,23,fa-sharp-duotone fa-light fa-gavel,Gavel,Sharp Duotone Light
-grill,19,fa-sharp fa-light fa-grill,Grill,Sharp Light
 lightbulb-cfl-on,0,fa-solid fa-lightbulb-cfl-on,Lightbulb Cfl On,Solid
 tent-arrow-turn-left,9,fa-duotone fa-thin fa-tent-arrow-turn-left,Tent Arrow Turn Left,Duotone Thin
 circle-lira,19,fa-sharp fa-light fa-circle-lira,Circle Lira,Sharp Light

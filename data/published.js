@@ -7451,5 +7451,14 @@ window.FA_PUBLISHED = [
 "circle-rupiah:19",
 "message-sms:26",
 "rectangle-wide:20",
-"grid-2-plus:8"
+"grid-2-plus:8",
+"pumpkin:9",
+"banana:2",
+"campground:9",
+"transporter-empty:7",
+"hand-horns:9",
+"peanut:19",
+"close:33",
+"gavel:23",
+"grill:19"
 ];

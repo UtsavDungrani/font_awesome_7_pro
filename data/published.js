@@ -7586,5 +7586,14 @@ window.FA_PUBLISHED = [
 "file-dashed-line:9",
 "sensor-on:23",
 "envelope-heart:25",
-"file-vector:24"
+"file-vector:24",
+"people-robbery:22",
+"envelope-circle-user:25",
+"arrows-rotate:5",
+"nigiri:6",
+"palette:15",
+"circle-arrow-down-left:3",
+"square-dashed-circle-plus:2",
+"pen-circle:0",
+"folder-minus:19"
 ];

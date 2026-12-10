@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-people-robbery,22,fa-sharp fa-thin fa-people-robbery,People Robbery,Sharp Thin
-envelope-circle-user,25,fa-sharp-duotone fa-solid fa-envelope-circle-user,Envelope Circle User,Sharp Duotone Solid
-arrows-rotate,5,fa-chisel fa-regular fa-arrows-rotate,Arrows Rotate,Chisel Regular
-nigiri,6,fa-duotone fa-nigiri,Nigiri,Duotone Solid
-palette,15,fa-mosaic fa-solid fa-palette,Palette,Mosaic Solid
-circle-arrow-down-left,3,fa-thin fa-circle-arrow-down-left,Circle Arrow Down Left,Thin
-square-dashed-circle-plus,2,fa-light fa-square-dashed-circle-plus,Square Dashed Circle Plus,Light
-pen-circle,0,fa-solid fa-pen-circle,Pen Circle,Solid
-folder-minus,19,fa-sharp fa-light fa-folder-minus,Folder Minus,Sharp Light
 paper-plane,26,fa-sharp-duotone fa-thin fa-paper-plane,Paper Plane,Sharp Duotone Thin
 circle-small,0,fa-solid fa-circle-small,Circle Small,Solid
 conveyor-belt-empty,2,fa-light fa-conveyor-belt-empty,Conveyor Belt Empty,Light

@@ -7595,5 +7595,14 @@ window.FA_PUBLISHED = [
 "circle-arrow-down-left:3",
 "square-dashed-circle-plus:2",
 "pen-circle:0",
-"folder-minus:19"
+"folder-minus:19",
+"paper-plane:26",
+"circle-small:0",
+"conveyor-belt-empty:2",
+"hockey-mask:9",
+"tree:5",
+"credit-card-front:24",
+"truck-field-un:9",
+"luchador:22",
+"tally-3:1"
 ];

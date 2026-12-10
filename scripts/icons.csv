@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-paper-plane,26,fa-sharp-duotone fa-thin fa-paper-plane,Paper Plane,Sharp Duotone Thin
-circle-small,0,fa-solid fa-circle-small,Circle Small,Solid
-conveyor-belt-empty,2,fa-light fa-conveyor-belt-empty,Conveyor Belt Empty,Light
-hockey-mask,9,fa-duotone fa-thin fa-hockey-mask,Hockey Mask,Duotone Thin
-tree,5,fa-chisel fa-regular fa-tree,Tree,Chisel Regular
-credit-card-front,24,fa-sharp-duotone fa-regular fa-credit-card-front,Credit Card Front,Sharp Duotone Regular
-truck-field-un,9,fa-duotone fa-thin fa-truck-field-un,Truck Field Un,Duotone Thin
-luchador,22,fa-sharp fa-thin fa-luchador,Luchador,Sharp Thin
-tally-3,1,fa-regular fa-tally-3,Tally 3,Regular
 radio,36,fa-whiteboard fa-semibold fa-radio,Radio,Whiteboard Semibold
 car-building,2,fa-light fa-car-building,Car Building,Light
 tree,34,fa-utility-fill fa-semibold fa-tree,Tree,Utility Fill Semibold

@@ -7658,5 +7658,14 @@ window.FA_PUBLISHED = [
 "ticket-airline:7",
 "earth-africa:1",
 "clipboard:29",
-"text-height:20"
+"text-height:20",
+"arrows-to-circle:7",
+"virus-covid-slash:8",
+"trees:23",
+"cloud:9",
+"circle-arrow-up-right:7",
+"behance:4",
+"clover:9",
+"person-rifle:24",
+"floppy-disk-circle-arrow-right:3"
 ];

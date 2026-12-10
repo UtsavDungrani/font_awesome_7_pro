@@ -7631,5 +7631,14 @@ window.FA_PUBLISHED = [
 "fragile:26",
 "comment-alt-arrow-up:24",
 "arrows-rotate:24",
-"browsers:8"
+"browsers:8",
+"fast-forward:26",
+"building-flag:26",
+"hand-love:8",
+"users:8",
+"phone-arrow-up:34",
+"helicopter:2",
+"diagram-lean-canvas:2",
+"info-square:26",
+"smog:26"
 ];

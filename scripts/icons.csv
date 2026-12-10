@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-pause,8,fa-duotone fa-regular fa-circle-pause,Circle Pause,Duotone Regular
-arrow-turn-down-right,23,fa-sharp-duotone fa-light fa-arrow-turn-down-right,Arrow Turn Down Right,Sharp Duotone Light
-bowl-scoops,2,fa-light fa-bowl-scoops,Bowl Scoops,Light
-drumstick,23,fa-sharp-duotone fa-light fa-drumstick,Drumstick,Sharp Duotone Light
-battery-2,23,fa-sharp-duotone fa-light fa-battery-2,Battery 2,Sharp Duotone Light
-face-confounded,1,fa-regular fa-face-confounded,Face Confounded,Regular
-trash-can-plus,0,fa-solid fa-trash-can-plus,Trash Can Plus,Solid
-7,7,fa-duotone fa-light fa-7,7,Duotone Light
-balance-scale,9,fa-duotone fa-thin fa-balance-scale,Balance Scale,Duotone Thin
 caret-circle-down,2,fa-light fa-caret-circle-down,Caret Circle Down,Light
 user-crown,2,fa-light fa-user-crown,User Crown,Light
 triple-chevrons-down,2,fa-light fa-triple-chevrons-down,Triple Chevrons Down,Light

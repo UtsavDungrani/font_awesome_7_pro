@@ -7640,5 +7640,14 @@ window.FA_PUBLISHED = [
 "helicopter:2",
 "diagram-lean-canvas:2",
 "info-square:26",
-"smog:26"
+"smog:26",
+"circle-pause:8",
+"arrow-turn-down-right:23",
+"bowl-scoops:2",
+"drumstick:23",
+"battery-2:23",
+"face-confounded:1",
+"trash-can-plus:0",
+"7:7",
+"balance-scale:9"
 ];

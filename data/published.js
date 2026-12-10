@@ -7577,5 +7577,14 @@ window.FA_PUBLISHED = [
 "expand:18",
 "list-dots:23",
 "file-edit:7",
-"school:0"
+"school:0",
+"circle-user-circle-moon:26",
+"border-outer:2",
+"sign-posts-wrench:24",
+"window-minimize:7",
+"clock-seven:24",
+"file-dashed-line:9",
+"sensor-on:23",
+"envelope-heart:25",
+"file-vector:24"
 ];

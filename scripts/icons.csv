@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-user-circle-moon,26,fa-sharp-duotone fa-thin fa-circle-user-circle-moon,Circle User Circle Moon,Sharp Duotone Thin
-border-outer,2,fa-light fa-border-outer,Border Outer,Light
-sign-posts-wrench,24,fa-sharp-duotone fa-regular fa-sign-posts-wrench,Sign Posts Wrench,Sharp Duotone Regular
-window-minimize,7,fa-duotone fa-light fa-window-minimize,Window Minimize,Duotone Light
-clock-seven,24,fa-sharp-duotone fa-regular fa-clock-seven,Clock Seven,Sharp Duotone Regular
-file-dashed-line,9,fa-duotone fa-thin fa-file-dashed-line,File Dashed Line,Duotone Thin
-sensor-on,23,fa-sharp-duotone fa-light fa-sensor-on,Sensor On,Sharp Duotone Light
-envelope-heart,25,fa-sharp-duotone fa-solid fa-envelope-heart,Envelope Heart,Sharp Duotone Solid
-file-vector,24,fa-sharp-duotone fa-regular fa-file-vector,File Vector,Sharp Duotone Regular
 people-robbery,22,fa-sharp fa-thin fa-people-robbery,People Robbery,Sharp Thin
 envelope-circle-user,25,fa-sharp-duotone fa-solid fa-envelope-circle-user,Envelope Circle User,Sharp Duotone Solid
 arrows-rotate,5,fa-chisel fa-regular fa-arrows-rotate,Arrows Rotate,Chisel Regular

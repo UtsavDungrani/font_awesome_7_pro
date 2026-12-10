@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-caret-circle-down,2,fa-light fa-caret-circle-down,Caret Circle Down,Light
-user-crown,2,fa-light fa-user-crown,User Crown,Light
-triple-chevrons-down,2,fa-light fa-triple-chevrons-down,Triple Chevrons Down,Light
-arrow-down-wide-short,11,fa-graphite fa-thin fa-arrow-down-wide-short,Arrow Down Wide Short,Graphite Thin
-train,30,fa-slab-press-duo fa-regular fa-train,Train,Slab Press Duo Regular
-ticket-airline,7,fa-duotone fa-light fa-ticket-airline,Ticket Airline,Duotone Light
-earth-africa,1,fa-regular fa-earth-africa,Earth Africa,Regular
-clipboard,29,fa-slab-press fa-regular fa-clipboard,Clipboard,Slab Press Regular
-text-height,20,fa-sharp fa-regular fa-text-height,Text Height,Sharp Regular
 arrows-to-circle,7,fa-duotone fa-light fa-arrows-to-circle,Arrows To Circle,Duotone Light
 virus-covid-slash,8,fa-duotone fa-regular fa-virus-covid-slash,Virus Covid Slash,Duotone Regular
 trees,23,fa-sharp-duotone fa-light fa-trees,Trees,Sharp Duotone Light

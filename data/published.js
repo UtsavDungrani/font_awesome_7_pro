@@ -7649,5 +7649,14 @@ window.FA_PUBLISHED = [
 "face-confounded:1",
 "trash-can-plus:0",
 "7:7",
-"balance-scale:9"
+"balance-scale:9",
+"caret-circle-down:2",
+"user-crown:2",
+"triple-chevrons-down:2",
+"arrow-down-wide-short:11",
+"train:30",
+"ticket-airline:7",
+"earth-africa:1",
+"clipboard:29",
+"text-height:20"
 ];

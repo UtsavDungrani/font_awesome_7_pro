@@ -7613,5 +7613,14 @@ window.FA_PUBLISHED = [
 "baguette:3",
 "gauge-max:24",
 "volume:21",
-"tally-1:6"
+"tally-1:6",
+"font:11",
+"fence:22",
+"up-to-dotted-line:26",
+"folder-heart:6",
+"synagogue:21",
+"passport:7",
+"card-club:1",
+"circle-2:20",
+"bridge-circle-xmark:2"
 ];

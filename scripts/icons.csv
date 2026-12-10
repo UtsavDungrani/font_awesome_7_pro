@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-font,11,fa-graphite fa-thin fa-font,Font,Graphite Thin
-fence,22,fa-sharp fa-thin fa-fence,Fence,Sharp Thin
-up-to-dotted-line,26,fa-sharp-duotone fa-thin fa-up-to-dotted-line,Up To Dotted Line,Sharp Duotone Thin
-folder-heart,6,fa-duotone fa-folder-heart,Folder Heart,Duotone Solid
-synagogue,21,fa-sharp fa-solid fa-synagogue,Synagogue,Sharp Solid
-passport,7,fa-duotone fa-light fa-passport,Passport,Duotone Light
-card-club,1,fa-regular fa-card-club,Card Club,Regular
-circle-2,20,fa-sharp fa-regular fa-circle-2,Circle 2,Sharp Regular
-bridge-circle-xmark,2,fa-light fa-bridge-circle-xmark,Bridge Circle Xmark,Light
 sun-haze,19,fa-sharp fa-light fa-sun-haze,Sun Haze,Sharp Light
 allergies,7,fa-duotone fa-light fa-allergies,Allergies,Duotone Light
 circle-norwegian-krone,26,fa-sharp-duotone fa-thin fa-circle-norwegian-krone,Circle Norwegian Krone,Sharp Duotone Thin

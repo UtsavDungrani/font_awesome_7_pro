@@ -7604,5 +7604,14 @@ window.FA_PUBLISHED = [
 "credit-card-front:24",
 "truck-field-un:9",
 "luchador:22",
-"tally-3:1"
+"tally-3:1",
+"radio:36",
+"car-building:2",
+"tree:34",
+"circle-3:6",
+"mountain-city:24",
+"baguette:3",
+"gauge-max:24",
+"volume:21",
+"tally-1:6"
 ];

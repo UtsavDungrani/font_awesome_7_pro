@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-radio,36,fa-whiteboard fa-semibold fa-radio,Radio,Whiteboard Semibold
-car-building,2,fa-light fa-car-building,Car Building,Light
-tree,34,fa-utility-fill fa-semibold fa-tree,Tree,Utility Fill Semibold
-circle-3,6,fa-duotone fa-circle-3,Circle 3,Duotone Solid
-mountain-city,24,fa-sharp-duotone fa-regular fa-mountain-city,Mountain City,Sharp Duotone Regular
-baguette,3,fa-thin fa-baguette,Baguette,Thin
-gauge-max,24,fa-sharp-duotone fa-regular fa-gauge-max,Gauge Max,Sharp Duotone Regular
-volume,21,fa-sharp fa-solid fa-volume,Volume,Sharp Solid
-tally-1,6,fa-duotone fa-tally-1,Tally 1,Duotone Solid
 font,11,fa-graphite fa-thin fa-font,Font,Graphite Thin
 fence,22,fa-sharp fa-thin fa-fence,Fence,Sharp Thin
 up-to-dotted-line,26,fa-sharp-duotone fa-thin fa-up-to-dotted-line,Up To Dotted Line,Sharp Duotone Thin

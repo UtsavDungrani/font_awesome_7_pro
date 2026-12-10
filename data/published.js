@@ -7622,5 +7622,14 @@ window.FA_PUBLISHED = [
 "passport:7",
 "card-club:1",
 "circle-2:20",
-"bridge-circle-xmark:2"
+"bridge-circle-xmark:2",
+"sun-haze:19",
+"allergies:7",
+"circle-norwegian-krone:26",
+"square-4:3",
+"lightbulb-cfl-on:7",
+"fragile:26",
+"comment-alt-arrow-up:24",
+"arrows-rotate:24",
+"browsers:8"
 ];

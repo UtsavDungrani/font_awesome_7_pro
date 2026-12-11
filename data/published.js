@@ -7748,5 +7748,14 @@ window.FA_PUBLISHED = [
 "arrows-repeat-1:20",
 "florin-sign:2",
 "light-ceiling:21",
-"comments-alt-dollar:24"
+"comments-alt-dollar:24",
+"snow-blowing:21",
+"projector:20",
+"goal-net:7",
+"teletype-answer:20",
+"hiking:19",
+"venus:23",
+"dice-d10:22",
+"clouds-sun:1",
+"court-sport:1"
 ];

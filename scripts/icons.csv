@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-snow-blowing,21,fa-sharp fa-solid fa-snow-blowing,Snow Blowing,Sharp Solid
-projector,20,fa-sharp fa-regular fa-projector,Projector,Sharp Regular
-goal-net,7,fa-duotone fa-light fa-goal-net,Goal Net,Duotone Light
-teletype-answer,20,fa-sharp fa-regular fa-teletype-answer,Teletype Answer,Sharp Regular
-hiking,19,fa-sharp fa-light fa-hiking,Hiking,Sharp Light
-venus,23,fa-sharp-duotone fa-light fa-venus,Venus,Sharp Duotone Light
-dice-d10,22,fa-sharp fa-thin fa-dice-d10,Dice D10,Sharp Thin
-clouds-sun,1,fa-regular fa-clouds-sun,Clouds Sun,Regular
-court-sport,1,fa-regular fa-court-sport,Court Sport,Regular
 face-grin-tongue-wink,21,fa-sharp fa-solid fa-face-grin-tongue-wink,Face Grin Tongue Wink,Sharp Solid
 circle-user-circle-user,20,fa-sharp fa-regular fa-circle-user-circle-user,Circle User Circle User,Sharp Regular
 shield-user,6,fa-duotone fa-shield-user,Shield User,Duotone Solid

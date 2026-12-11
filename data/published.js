@@ -7739,5 +7739,14 @@ window.FA_PUBLISHED = [
 "landmark:9",
 "battery-2:3",
 "space-station-moon-alt:2",
-"drone-alt:22"
+"drone-alt:22",
+"square-rupee:21",
+"arrow-alt-from-top:20",
+"truck-pickup:23",
+"floppy-disk:33",
+"ellipsis-v:20",
+"arrows-repeat-1:20",
+"florin-sign:2",
+"light-ceiling:21",
+"comments-alt-dollar:24"
 ];

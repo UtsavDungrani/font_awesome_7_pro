@@ -7676,5 +7676,14 @@ window.FA_PUBLISHED = [
 "snow-blowing:3",
 "earth-asia:0",
 "kiwi-fruit:22",
-"utensils-slash:26"
+"utensils-slash:26",
+"adjust:30",
+"mattress-pillow:0",
+"person-pinball:23",
+"arrow-up-from-square:7",
+"dice-d20:23",
+"scroll-old:2",
+"arrow-u-turn-up-left:24",
+"tent:2",
+"square-renminbi:7"
 ];

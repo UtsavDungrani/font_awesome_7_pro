@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bagel,0,fa-solid fa-bagel,Bagel,Solid
-mask-snorkel,1,fa-regular fa-mask-snorkel,Mask Snorkel,Regular
-comment,35,fa-vellum fa-solid fa-comment,Comment,Vellum Solid
-ski-boot,6,fa-duotone fa-ski-boot,Ski Boot,Duotone Solid
-ice-cream,0,fa-solid fa-ice-cream,Ice Cream,Solid
-dolphin,20,fa-sharp fa-regular fa-dolphin,Dolphin,Sharp Regular
-arrows-turn-to-dots,0,fa-solid fa-arrows-turn-to-dots,Arrows Turn To Dots,Solid
-message-code,9,fa-duotone fa-thin fa-message-code,Message Code,Duotone Thin
-cart-circle-arrow-up,21,fa-sharp fa-solid fa-cart-circle-arrow-up,Cart Circle Arrow Up,Sharp Solid
 less-than,1,fa-regular fa-less-than,Less Than,Regular
 pipe-section,8,fa-duotone fa-regular fa-pipe-section,Pipe Section,Duotone Regular
 ambulance,6,fa-duotone fa-ambulance,Ambulance,Duotone Solid

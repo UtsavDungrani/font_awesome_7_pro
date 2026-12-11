@@ -7766,5 +7766,14 @@ window.FA_PUBLISHED = [
 "building-ngo:9",
 "file-circle-question:8",
 "comment-dots:13",
-"clock-twelve-thirty:9"
+"clock-twelve-thirty:9",
+"bagel:0",
+"mask-snorkel:1",
+"comment:35",
+"ski-boot:6",
+"ice-cream:0",
+"dolphin:20",
+"arrows-turn-to-dots:0",
+"message-code:9",
+"cart-circle-arrow-up:21"
 ];

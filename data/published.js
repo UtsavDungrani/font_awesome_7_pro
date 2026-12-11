@@ -7685,5 +7685,14 @@ window.FA_PUBLISHED = [
 "scroll-old:2",
 "arrow-u-turn-up-left:24",
 "tent:2",
-"square-renminbi:7"
+"square-renminbi:7",
+"square-cruzeiro:3",
+"face-frown-slight:6",
+"camera-rotate:6",
+"dragon:26",
+"file-icns:1",
+"shirt-long-sleeve:2",
+"align-justify:26",
+"worm:23",
+"desktop-medical:24"
 ];

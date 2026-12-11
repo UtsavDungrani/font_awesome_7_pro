@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-cruzeiro,3,fa-thin fa-square-cruzeiro,Square Cruzeiro,Thin
-face-frown-slight,6,fa-duotone fa-face-frown-slight,Face Frown Slight,Duotone Solid
-camera-rotate,6,fa-duotone fa-camera-rotate,Camera Rotate,Duotone Solid
-dragon,26,fa-sharp-duotone fa-thin fa-dragon,Dragon,Sharp Duotone Thin
-file-icns,1,fa-regular fa-file-icns,File Icns,Regular
-shirt-long-sleeve,2,fa-light fa-shirt-long-sleeve,Shirt Long Sleeve,Light
-align-justify,26,fa-sharp-duotone fa-thin fa-align-justify,Align Justify,Sharp Duotone Thin
-worm,23,fa-sharp-duotone fa-light fa-worm,Worm,Sharp Duotone Light
-desktop-medical,24,fa-sharp-duotone fa-regular fa-desktop-medical,Desktop Medical,Sharp Duotone Regular
 external-link-square-alt,8,fa-duotone fa-regular fa-external-link-square-alt,External Link Square Alt,Duotone Regular
 puzzle,2,fa-light fa-puzzle,Puzzle,Light
 file-txt,23,fa-sharp-duotone fa-light fa-file-txt,File Txt,Sharp Duotone Light

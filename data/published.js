@@ -7667,5 +7667,14 @@ window.FA_PUBLISHED = [
 "behance:4",
 "clover:9",
 "person-rifle:24",
-"floppy-disk-circle-arrow-right:3"
+"floppy-disk-circle-arrow-right:3",
+"square-o:26",
+"user-check:7",
+"grid-4:19",
+"hand-holding-hand:7",
+"face-spiral-eyes:24",
+"snow-blowing:3",
+"earth-asia:0",
+"kiwi-fruit:22",
+"utensils-slash:26"
 ];

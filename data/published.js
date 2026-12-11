@@ -7712,5 +7712,14 @@ window.FA_PUBLISHED = [
 "comment-alt-times:3",
 "id-badge:9",
 "pompebled:2",
-"right-to-bracket:19"
+"right-to-bracket:19",
+"power-off:19",
+"table-picnic:3",
+"circle-quarters:19",
+"banjo:25",
+"circle-dollar-to-slot:21",
+"face-smile-upside-down:23",
+"traffic-light:7",
+"person-skating:0",
+"badger-honey:20"
 ];

@@ -7721,5 +7721,14 @@ window.FA_PUBLISHED = [
 "face-smile-upside-down:23",
 "traffic-light:7",
 "person-skating:0",
-"badger-honey:20"
+"badger-honey:20",
+"square-l:23",
+"spider-web:0",
+"kayak:23",
+"square-a:3",
+"award:22",
+"truck-loading:7",
+"ruler-combined:20",
+"send-backward:19",
+"calendar-clock:7"
 ];

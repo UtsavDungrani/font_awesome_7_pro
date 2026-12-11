@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-external-link-square-alt,8,fa-duotone fa-regular fa-external-link-square-alt,External Link Square Alt,Duotone Regular
-puzzle,2,fa-light fa-puzzle,Puzzle,Light
-file-txt,23,fa-sharp-duotone fa-light fa-file-txt,File Txt,Sharp Duotone Light
-atom-alt,3,fa-thin fa-atom-alt,Atom Alt,Thin
-image-user,7,fa-duotone fa-light fa-image-user,Image User,Duotone Light
-circle-waveform-lines,26,fa-sharp-duotone fa-thin fa-circle-waveform-lines,Circle Waveform Lines,Sharp Duotone Thin
-angle-double-up,21,fa-sharp fa-solid fa-angle-double-up,Angle Double Up,Sharp Solid
-plane-arrival,23,fa-sharp-duotone fa-light fa-plane-arrival,Plane Arrival,Sharp Duotone Light
-strikethrough,1,fa-regular fa-strikethrough,Strikethrough,Regular
 b,23,fa-sharp-duotone fa-light fa-b,B,Sharp Duotone Light
 tennis-ball,1,fa-regular fa-tennis-ball,Tennis Ball,Regular
 arrows-up-down,24,fa-sharp-duotone fa-regular fa-arrows-up-down,Arrows Up Down,Sharp Duotone Regular

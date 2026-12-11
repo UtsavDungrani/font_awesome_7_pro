@@ -7694,5 +7694,14 @@ window.FA_PUBLISHED = [
 "shirt-long-sleeve:2",
 "align-justify:26",
 "worm:23",
-"desktop-medical:24"
+"desktop-medical:24",
+"external-link-square-alt:8",
+"puzzle:2",
+"file-txt:23",
+"atom-alt:3",
+"image-user:7",
+"circle-waveform-lines:26",
+"angle-double-up:21",
+"plane-arrival:23",
+"strikethrough:1"
 ];

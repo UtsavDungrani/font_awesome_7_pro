@@ -7703,5 +7703,14 @@ window.FA_PUBLISHED = [
 "circle-waveform-lines:26",
 "angle-double-up:21",
 "plane-arrival:23",
-"strikethrough:1"
+"strikethrough:1",
+"b:23",
+"tennis-ball:1",
+"arrows-up-down:24",
+"hose:7",
+"briefcase-arrow-right:21",
+"comment-alt-times:3",
+"id-badge:9",
+"pompebled:2",
+"right-to-bracket:19"
 ];

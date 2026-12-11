@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-b,23,fa-sharp-duotone fa-light fa-b,B,Sharp Duotone Light
-tennis-ball,1,fa-regular fa-tennis-ball,Tennis Ball,Regular
-arrows-up-down,24,fa-sharp-duotone fa-regular fa-arrows-up-down,Arrows Up Down,Sharp Duotone Regular
-hose,7,fa-duotone fa-light fa-hose,Hose,Duotone Light
-briefcase-arrow-right,21,fa-sharp fa-solid fa-briefcase-arrow-right,Briefcase Arrow Right,Sharp Solid
-comment-alt-times,3,fa-thin fa-comment-alt-times,Comment Alt Times,Thin
-id-badge,9,fa-duotone fa-thin fa-id-badge,Id Badge,Duotone Thin
-pompebled,2,fa-light fa-pompebled,Pompebled,Light
-right-to-bracket,19,fa-sharp fa-light fa-right-to-bracket,Right To Bracket,Sharp Light
 power-off,19,fa-sharp fa-light fa-power-off,Power Off,Sharp Light
 table-picnic,3,fa-thin fa-table-picnic,Table Picnic,Thin
 circle-quarters,19,fa-sharp fa-light fa-circle-quarters,Circle Quarters,Sharp Light

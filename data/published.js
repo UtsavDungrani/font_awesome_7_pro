@@ -7730,5 +7730,14 @@ window.FA_PUBLISHED = [
 "truck-loading:7",
 "ruler-combined:20",
 "send-backward:19",
-"calendar-clock:7"
+"calendar-clock:7",
+"glass-whiskey-rocks:2",
+"face-grin-squint-tears:22",
+"square-chf:0",
+"plug-circle-bolt:7",
+"face-swear:19",
+"landmark:9",
+"battery-2:3",
+"space-station-moon-alt:2",
+"drone-alt:22"
 ];

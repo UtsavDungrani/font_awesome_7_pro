@@ -7757,5 +7757,14 @@ window.FA_PUBLISHED = [
 "venus:23",
 "dice-d10:22",
 "clouds-sun:1",
-"court-sport:1"
+"court-sport:1",
+"face-grin-tongue-wink:21",
+"circle-user-circle-user:20",
+"shield-user:6",
+"globe:29",
+"caret-large-right:8",
+"building-ngo:9",
+"file-circle-question:8",
+"comment-dots:13",
+"clock-twelve-thirty:9"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-grin-tongue-wink,21,fa-sharp fa-solid fa-face-grin-tongue-wink,Face Grin Tongue Wink,Sharp Solid
-circle-user-circle-user,20,fa-sharp fa-regular fa-circle-user-circle-user,Circle User Circle User,Sharp Regular
-shield-user,6,fa-duotone fa-shield-user,Shield User,Duotone Solid
-globe,29,fa-slab-press fa-regular fa-globe,Globe,Slab Press Regular
-caret-large-right,8,fa-duotone fa-regular fa-caret-large-right,Caret Large Right,Duotone Regular
-building-ngo,9,fa-duotone fa-thin fa-building-ngo,Building Ngo,Duotone Thin
-file-circle-question,8,fa-duotone fa-regular fa-file-circle-question,File Circle Question,Duotone Regular
-comment-dots,13,fa-jelly-duo fa-regular fa-comment-dots,Comment Dots,Jelly Duo Regular
-clock-twelve-thirty,9,fa-duotone fa-thin fa-clock-twelve-thirty,Clock Twelve Thirty,Duotone Thin
 bagel,0,fa-solid fa-bagel,Bagel,Solid
 mask-snorkel,1,fa-regular fa-mask-snorkel,Mask Snorkel,Regular
 comment,35,fa-vellum fa-solid fa-comment,Comment,Vellum Solid

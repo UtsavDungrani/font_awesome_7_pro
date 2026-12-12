@@ -7811,5 +7811,14 @@ window.FA_PUBLISHED = [
 "neuter:1",
 "user-alien:8",
 "baseball-bat-ball:1",
-"hand-love:23"
+"hand-love:23",
+"repeat-1:8",
+"dryer:3",
+"camcorder:1",
+"arrow-down-from-bracket:9",
+"washer:22",
+"table-cells-column-unlock:20",
+"location-dot:22",
+"hands:22",
+"globe:8"
 ];

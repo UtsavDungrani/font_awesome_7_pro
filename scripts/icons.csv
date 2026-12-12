@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-repeat-1,8,fa-duotone fa-regular fa-repeat-1,Repeat 1,Duotone Regular
-dryer,3,fa-thin fa-dryer,Dryer,Thin
-camcorder,1,fa-regular fa-camcorder,Camcorder,Regular
-arrow-down-from-bracket,9,fa-duotone fa-thin fa-arrow-down-from-bracket,Arrow Down From Bracket,Duotone Thin
-washer,22,fa-sharp fa-thin fa-washer,Washer,Sharp Thin
-table-cells-column-unlock,20,fa-sharp fa-regular fa-table-cells-column-unlock,Table Cells Column Unlock,Sharp Regular
-location-dot,22,fa-sharp fa-thin fa-location-dot,Location Dot,Sharp Thin
-hands,22,fa-sharp fa-thin fa-hands,Hands,Sharp Thin
-globe,8,fa-duotone fa-regular fa-globe,Globe,Duotone Regular
 pen-circle,20,fa-sharp fa-regular fa-pen-circle,Pen Circle,Sharp Regular
 battery-0,23,fa-sharp-duotone fa-light fa-battery-0,Battery 0,Sharp Duotone Light
 chain,36,fa-whiteboard fa-semibold fa-chain,Chain,Whiteboard Semibold

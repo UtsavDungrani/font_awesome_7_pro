@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-crosshairs,3,fa-thin fa-crosshairs,Crosshairs,Thin
-chart-bullet,1,fa-regular fa-chart-bullet,Chart Bullet,Regular
-shop-slash,3,fa-thin fa-shop-slash,Shop Slash,Thin
-clock-eleven,19,fa-sharp fa-light fa-clock-eleven,Clock Eleven,Sharp Light
-user-group-simple,2,fa-light fa-user-group-simple,User Group Simple,Light
-bag-seedling,25,fa-sharp-duotone fa-solid fa-bag-seedling,Bag Seedling,Sharp Duotone Solid
-face-zipper,2,fa-light fa-face-zipper,Face Zipper,Light
-space-station-moon-alt,9,fa-duotone fa-thin fa-space-station-moon-alt,Space Station Moon Alt,Duotone Thin
-cabin,19,fa-sharp fa-light fa-cabin,Cabin,Sharp Light
 pinball,7,fa-duotone fa-light fa-pinball,Pinball,Duotone Light
 subscript,3,fa-thin fa-subscript,Subscript,Thin
 floppy-disk,0,fa-solid fa-floppy-disk,Floppy Disk,Solid

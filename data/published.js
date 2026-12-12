@@ -7784,5 +7784,14 @@ window.FA_PUBLISHED = [
 "gauge-circle-plus:8",
 "headphones-slash:8",
 "shirt:28",
-"baby:23"
+"baby:23",
+"crosshairs:3",
+"chart-bullet:1",
+"shop-slash:3",
+"clock-eleven:19",
+"user-group-simple:2",
+"bag-seedling:25",
+"face-zipper:2",
+"space-station-moon-alt:9",
+"cabin:19"
 ];

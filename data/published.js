@@ -7802,5 +7802,14 @@ window.FA_PUBLISHED = [
 "hands-holding-dollar:24",
 "bed-bunk:6",
 "clock-ten:7",
-"diagnoses:26"
+"diagnoses:26",
+"message-heart:21",
+"repeat:20",
+"cloud-fog:22",
+"skeleton:23",
+"border-top:20",
+"neuter:1",
+"user-alien:8",
+"baseball-bat-ball:1",
+"hand-love:23"
 ];

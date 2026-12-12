@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-message-heart,21,fa-sharp fa-solid fa-message-heart,Message Heart,Sharp Solid
-repeat,20,fa-sharp fa-regular fa-repeat,Repeat,Sharp Regular
-cloud-fog,22,fa-sharp fa-thin fa-cloud-fog,Cloud Fog,Sharp Thin
-skeleton,23,fa-sharp-duotone fa-light fa-skeleton,Skeleton,Sharp Duotone Light
-border-top,20,fa-sharp fa-regular fa-border-top,Border Top,Sharp Regular
-neuter,1,fa-regular fa-neuter,Neuter,Regular
-user-alien,8,fa-duotone fa-regular fa-user-alien,User Alien,Duotone Regular
-baseball-bat-ball,1,fa-regular fa-baseball-bat-ball,Baseball Bat Ball,Regular
-hand-love,23,fa-sharp-duotone fa-light fa-hand-love,Hand Love,Sharp Duotone Light
 repeat-1,8,fa-duotone fa-regular fa-repeat-1,Repeat 1,Duotone Regular
 dryer,3,fa-thin fa-dryer,Dryer,Thin
 camcorder,1,fa-regular fa-camcorder,Camcorder,Regular

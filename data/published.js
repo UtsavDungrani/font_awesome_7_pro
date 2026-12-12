@@ -7793,5 +7793,14 @@ window.FA_PUBLISHED = [
 "bag-seedling:25",
 "face-zipper:2",
 "space-station-moon-alt:9",
-"cabin:19"
+"cabin:19",
+"pinball:7",
+"subscript:3",
+"floppy-disk:0",
+"lightbulb-exclamation-on:6",
+"gramophone:23",
+"hands-holding-dollar:24",
+"bed-bunk:6",
+"clock-ten:7",
+"diagnoses:26"
 ];

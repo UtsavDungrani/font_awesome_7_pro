@@ -7874,5 +7874,14 @@ window.FA_PUBLISHED = [
 "hourglass-2:7",
 "arrow-turn-left-down:25",
 "leo:0",
-"layer:21"
+"layer:21",
+"toilet-portable:0",
+"lychee:0",
+"vr-cardboard:19",
+"rug:19",
+"wifi:9",
+"piggy-bank:3",
+"truck-field:9",
+"wheelchair-alt:32",
+"crosshairs:6"
 ];

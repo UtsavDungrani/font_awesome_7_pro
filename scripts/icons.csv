@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-toilet-portable,0,fa-solid fa-toilet-portable,Toilet Portable,Solid
-lychee,0,fa-solid fa-lychee,Lychee,Solid
-vr-cardboard,19,fa-sharp fa-light fa-vr-cardboard,Vr Cardboard,Sharp Light
-rug,19,fa-sharp fa-light fa-rug,Rug,Sharp Light
-wifi,9,fa-duotone fa-thin fa-wifi,Wifi,Duotone Thin
-piggy-bank,3,fa-thin fa-piggy-bank,Piggy Bank,Thin
-truck-field,9,fa-duotone fa-thin fa-truck-field,Truck Field,Duotone Thin
-wheelchair-alt,32,fa-utility fa-semibold fa-wheelchair-alt,Wheelchair Alt,Utility Semibold
-crosshairs,6,fa-duotone fa-crosshairs,Crosshairs,Duotone Solid
 cloud-fog,8,fa-duotone fa-regular fa-cloud-fog,Cloud Fog,Duotone Regular
 chemex,21,fa-sharp fa-solid fa-chemex,Chemex,Sharp Solid
 person-sign,21,fa-sharp fa-solid fa-person-sign,Person Sign,Sharp Solid

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-otter,2,fa-light fa-otter,Otter,Light
-arrows-to-dotted-line,22,fa-sharp fa-thin fa-arrows-to-dotted-line,Arrows To Dotted Line,Sharp Thin
-scalpel-line-dashed,19,fa-sharp fa-light fa-scalpel-line-dashed,Scalpel Line Dashed,Sharp Light
-signal-stream,20,fa-sharp fa-regular fa-signal-stream,Signal Stream,Sharp Regular
-arrow-down-9-1,1,fa-regular fa-arrow-down-9-1,Arrow Down 9 1,Regular
-image-circle-arrow-down,9,fa-duotone fa-thin fa-image-circle-arrow-down,Image Circle Arrow Down,Duotone Thin
-city,7,fa-duotone fa-light fa-city,City,Duotone Light
-file-edit,0,fa-solid fa-file-edit,File Edit,Solid
-bell-plus,6,fa-duotone fa-bell-plus,Bell Plus,Duotone Solid
 vial-circle-check,19,fa-sharp fa-light fa-vial-circle-check,Vial Circle Check,Sharp Light
 arrow-down-long,8,fa-duotone fa-regular fa-arrow-down-long,Arrow Down Long,Duotone Regular
 clock-eight-thirty,6,fa-duotone fa-clock-eight-thirty,Clock Eight Thirty,Duotone Solid

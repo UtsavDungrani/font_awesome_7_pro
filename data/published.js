@@ -7838,5 +7838,14 @@ window.FA_PUBLISHED = [
 "brightness-low:23",
 "water-temp:0",
 "siren:25",
-"sparkle:1"
+"sparkle:1",
+"otter:2",
+"arrows-to-dotted-line:22",
+"scalpel-line-dashed:19",
+"signal-stream:20",
+"arrow-down-9-1:1",
+"image-circle-arrow-down:9",
+"city:7",
+"file-edit:0",
+"bell-plus:6"
 ];

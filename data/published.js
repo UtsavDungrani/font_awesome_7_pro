@@ -7820,5 +7820,14 @@ window.FA_PUBLISHED = [
 "table-cells-column-unlock:20",
 "location-dot:22",
 "hands:22",
-"globe:8"
+"globe:8",
+"pen-circle:20",
+"battery-0:23",
+"chain:36",
+"chess-rook-alt:9",
+"location-dot-slash:6",
+"fast-forward:24",
+"champagne-glass:7",
+"grid-2-minus:7",
+"train:6"
 ];

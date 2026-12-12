@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-pen-circle,20,fa-sharp fa-regular fa-pen-circle,Pen Circle,Sharp Regular
-battery-0,23,fa-sharp-duotone fa-light fa-battery-0,Battery 0,Sharp Duotone Light
-chain,36,fa-whiteboard fa-semibold fa-chain,Chain,Whiteboard Semibold
-chess-rook-alt,9,fa-duotone fa-thin fa-chess-rook-alt,Chess Rook Alt,Duotone Thin
-location-dot-slash,6,fa-duotone fa-location-dot-slash,Location Dot Slash,Duotone Solid
-fast-forward,24,fa-sharp-duotone fa-regular fa-fast-forward,Fast Forward,Sharp Duotone Regular
-champagne-glass,7,fa-duotone fa-light fa-champagne-glass,Champagne Glass,Duotone Light
-grid-2-minus,7,fa-duotone fa-light fa-grid-2-minus,Grid 2 Minus,Duotone Light
-train,6,fa-duotone fa-train,Train,Duotone Solid
 saxophone,21,fa-sharp fa-solid fa-saxophone,Saxophone,Sharp Solid
 meerkat,24,fa-sharp-duotone fa-regular fa-meerkat,Meerkat,Sharp Duotone Regular
 burger,20,fa-sharp fa-regular fa-burger,Burger,Sharp Regular

@@ -7865,5 +7865,14 @@ window.FA_PUBLISHED = [
 "broom-ball:3",
 "glass-whiskey:23",
 "circle-user-clock:19",
-"umbrella:18"
+"umbrella:18",
+"clock-eleven-thirty:20",
+"circle-phone-flip:24",
+"list:22",
+"lightbulb-on:7",
+"umbrella:35",
+"hourglass-2:7",
+"arrow-turn-left-down:25",
+"leo:0",
+"layer:21"
 ];

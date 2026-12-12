@@ -7847,5 +7847,14 @@ window.FA_PUBLISHED = [
 "image-circle-arrow-down:9",
 "city:7",
 "file-edit:0",
-"bell-plus:6"
+"bell-plus:6",
+"vial-circle-check:19",
+"arrow-down-long:8",
+"clock-eight-thirty:6",
+"calendar-lines-pen:6",
+"left-long-to-line:26",
+"chevron-right:9",
+"location-pin-lock:25",
+"code:17",
+"bra:3"
 ];

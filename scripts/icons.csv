@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-less-than,1,fa-regular fa-less-than,Less Than,Regular
-pipe-section,8,fa-duotone fa-regular fa-pipe-section,Pipe Section,Duotone Regular
-ambulance,6,fa-duotone fa-ambulance,Ambulance,Duotone Solid
-comment-alt-dollar,21,fa-sharp fa-solid fa-comment-alt-dollar,Comment Alt Dollar,Sharp Solid
-scanner,3,fa-thin fa-scanner,Scanner,Thin
-gauge-circle-plus,8,fa-duotone fa-regular fa-gauge-circle-plus,Gauge Circle Plus,Duotone Regular
-headphones-slash,8,fa-duotone fa-regular fa-headphones-slash,Headphones Slash,Duotone Regular
-shirt,28,fa-slab-duo fa-regular fa-shirt,Shirt,Slab Duo Regular
-baby,23,fa-sharp-duotone fa-light fa-baby,Baby,Sharp Duotone Light
 crosshairs,3,fa-thin fa-crosshairs,Crosshairs,Thin
 chart-bullet,1,fa-regular fa-chart-bullet,Chart Bullet,Regular
 shop-slash,3,fa-thin fa-shop-slash,Shop Slash,Thin

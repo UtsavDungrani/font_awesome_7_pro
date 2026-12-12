@@ -7775,5 +7775,14 @@ window.FA_PUBLISHED = [
 "dolphin:20",
 "arrows-turn-to-dots:0",
 "message-code:9",
-"cart-circle-arrow-up:21"
+"cart-circle-arrow-up:21",
+"less-than:1",
+"pipe-section:8",
+"ambulance:6",
+"comment-alt-dollar:21",
+"scanner:3",
+"gauge-circle-plus:8",
+"headphones-slash:8",
+"shirt:28",
+"baby:23"
 ];

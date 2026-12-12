@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-saxophone,21,fa-sharp fa-solid fa-saxophone,Saxophone,Sharp Solid
-meerkat,24,fa-sharp-duotone fa-regular fa-meerkat,Meerkat,Sharp Duotone Regular
-burger,20,fa-sharp fa-regular fa-burger,Burger,Sharp Regular
-archive,17,fa-notdog-duo fa-solid fa-archive,Archive,Notdog Duo Solid
-hill-rockslide,3,fa-thin fa-hill-rockslide,Hill Rockslide,Thin
-brightness-low,23,fa-sharp-duotone fa-light fa-brightness-low,Brightness Low,Sharp Duotone Light
-water-temp,0,fa-solid fa-water-temp,Water Temp,Solid
-siren,25,fa-sharp-duotone fa-solid fa-siren,Siren,Sharp Duotone Solid
-sparkle,1,fa-regular fa-sparkle,Sparkle,Regular
 otter,2,fa-light fa-otter,Otter,Light
 arrows-to-dotted-line,22,fa-sharp fa-thin fa-arrows-to-dotted-line,Arrows To Dotted Line,Sharp Thin
 scalpel-line-dashed,19,fa-sharp fa-light fa-scalpel-line-dashed,Scalpel Line Dashed,Sharp Light

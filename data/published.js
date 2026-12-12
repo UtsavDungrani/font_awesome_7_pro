@@ -7829,5 +7829,14 @@ window.FA_PUBLISHED = [
 "fast-forward:24",
 "champagne-glass:7",
 "grid-2-minus:7",
-"train:6"
+"train:6",
+"saxophone:21",
+"meerkat:24",
+"burger:20",
+"archive:17",
+"hill-rockslide:3",
+"brightness-low:23",
+"water-temp:0",
+"siren:25",
+"sparkle:1"
 ];

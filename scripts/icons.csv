@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-cloud-fog,8,fa-duotone fa-regular fa-cloud-fog,Cloud Fog,Duotone Regular
-chemex,21,fa-sharp fa-solid fa-chemex,Chemex,Sharp Solid
-person-sign,21,fa-sharp fa-solid fa-person-sign,Person Sign,Sharp Solid
-object-exclude,7,fa-duotone fa-light fa-object-exclude,Object Exclude,Duotone Light
-square-half-stroke-horizontal,26,fa-sharp-duotone fa-thin fa-square-half-stroke-horizontal,Square Half Stroke Horizontal,Sharp Duotone Thin
-arrow-alt-right,1,fa-regular fa-arrow-alt-right,Arrow Alt Right,Regular
-corner,21,fa-sharp fa-solid fa-corner,Corner,Sharp Solid
-octagon-divide,25,fa-sharp-duotone fa-solid fa-octagon-divide,Octagon Divide,Sharp Duotone Solid
-ticket,19,fa-sharp fa-light fa-ticket,Ticket,Sharp Light
 magnifying-glass,21,fa-sharp fa-solid fa-magnifying-glass,Magnifying Glass,Sharp Solid
 hands-holding-child,7,fa-duotone fa-light fa-hands-holding-child,Hands Holding Child,Duotone Light
 paint-brush-alt,8,fa-duotone fa-regular fa-paint-brush-alt,Paint Brush Alt,Duotone Regular

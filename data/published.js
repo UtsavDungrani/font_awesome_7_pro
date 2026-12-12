@@ -7883,5 +7883,14 @@ window.FA_PUBLISHED = [
 "piggy-bank:3",
 "truck-field:9",
 "wheelchair-alt:32",
-"crosshairs:6"
+"crosshairs:6",
+"cloud-fog:8",
+"chemex:21",
+"person-sign:21",
+"object-exclude:7",
+"square-half-stroke-horizontal:26",
+"arrow-alt-right:1",
+"corner:21",
+"octagon-divide:25",
+"ticket:19"
 ];

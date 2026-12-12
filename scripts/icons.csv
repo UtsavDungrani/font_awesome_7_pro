@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-volume,36,fa-whiteboard fa-semibold fa-volume,Volume,Whiteboard Semibold
-crown,24,fa-sharp-duotone fa-regular fa-crown,Crown,Sharp Duotone Regular
-chart-line-up-down,6,fa-duotone fa-chart-line-up-down,Chart Line Up Down,Duotone Solid
-stadium,7,fa-duotone fa-light fa-stadium,Stadium,Duotone Light
-angle-double-down,24,fa-sharp-duotone fa-regular fa-angle-double-down,Angle Double Down,Sharp Duotone Regular
-broom-ball,3,fa-thin fa-broom-ball,Broom Ball,Thin
-glass-whiskey,23,fa-sharp-duotone fa-light fa-glass-whiskey,Glass Whiskey,Sharp Duotone Light
-circle-user-clock,19,fa-sharp fa-light fa-circle-user-clock,Circle User Clock,Sharp Light
-umbrella,18,fa-pixel fa-regular fa-umbrella,Umbrella,Pixel Regular
 clock-eleven-thirty,20,fa-sharp fa-regular fa-clock-eleven-thirty,Clock Eleven Thirty,Sharp Regular
 circle-phone-flip,24,fa-sharp-duotone fa-regular fa-circle-phone-flip,Circle Phone Flip,Sharp Duotone Regular
 list,22,fa-sharp fa-thin fa-list,List,Sharp Thin

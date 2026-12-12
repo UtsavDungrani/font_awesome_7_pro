@@ -7856,5 +7856,14 @@ window.FA_PUBLISHED = [
 "chevron-right:9",
 "location-pin-lock:25",
 "code:17",
-"bra:3"
+"bra:3",
+"volume:36",
+"crown:24",
+"chart-line-up-down:6",
+"stadium:7",
+"angle-double-down:24",
+"broom-ball:3",
+"glass-whiskey:23",
+"circle-user-clock:19",
+"umbrella:18"
 ];

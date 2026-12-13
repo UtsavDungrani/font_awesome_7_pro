@@ -7973,5 +7973,14 @@ window.FA_PUBLISHED = [
 "building-magnifying-glass:21",
 "heart-slash:9",
 "money-simple-from-bracket:3",
-"head-side:6"
+"head-side:6",
+"battery-2:8",
+"toilet-paper-blank-under:26",
+"image-stack:0",
+"cable-car:8",
+"square-florin:20",
+"bracket-square-right:7",
+"monkey:3",
+"popcorn:20",
+"unlock:6"
 ];

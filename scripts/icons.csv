@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-battery-2,8,fa-duotone fa-regular fa-battery-2,Battery 2,Duotone Regular
-toilet-paper-blank-under,26,fa-sharp-duotone fa-thin fa-toilet-paper-blank-under,Toilet Paper Blank Under,Sharp Duotone Thin
-image-stack,0,fa-solid fa-image-stack,Image Stack,Solid
-cable-car,8,fa-duotone fa-regular fa-cable-car,Cable Car,Duotone Regular
-square-florin,20,fa-sharp fa-regular fa-square-florin,Square Florin,Sharp Regular
-bracket-square-right,7,fa-duotone fa-light fa-bracket-square-right,Bracket Square Right,Duotone Light
-monkey,3,fa-thin fa-monkey,Monkey,Thin
-popcorn,20,fa-sharp fa-regular fa-popcorn,Popcorn,Sharp Regular
-unlock,6,fa-duotone fa-unlock,Unlock,Duotone Solid
 triple-chevrons-down,6,fa-duotone fa-triple-chevrons-down,Triple Chevrons Down,Duotone Solid
 nfc-magnifying-glass,21,fa-sharp fa-solid fa-nfc-magnifying-glass,Nfc Magnifying Glass,Sharp Solid
 chart-simple,11,fa-graphite fa-thin fa-chart-simple,Chart Simple,Graphite Thin

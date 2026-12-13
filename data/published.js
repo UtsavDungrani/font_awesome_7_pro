@@ -7901,5 +7901,14 @@ window.FA_PUBLISHED = [
 "shield-slash:20",
 "mobile-arrow-down:9",
 "album-collection-circle-user:22",
-"plane-up-slash:24"
+"plane-up-slash:24",
+"card-diamond:24",
+"map:2",
+"suitcase:32",
+"shapes:24",
+"trash-check:23",
+"meter-bolt:9",
+"clipboard-check:20",
+"chain-horizontal-slash:19",
+"teddy-bear:24"
 ];

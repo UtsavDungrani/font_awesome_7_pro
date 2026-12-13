@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-stop,29,fa-slab-press fa-regular fa-stop,Stop,Slab Press Regular
-align-justify,19,fa-sharp fa-light fa-align-justify,Align Justify,Sharp Light
-user-doctor-message,21,fa-sharp fa-solid fa-user-doctor-message,User Doctor Message,Sharp Solid
-pizza,2,fa-light fa-pizza,Pizza,Light
-sort-asc,0,fa-solid fa-sort-asc,Sort Asc,Solid
-hose,2,fa-light fa-hose,Hose,Light
-omega,3,fa-thin fa-omega,Omega,Thin
-circle-plus,7,fa-duotone fa-light fa-circle-plus,Circle Plus,Duotone Light
-store-lock,3,fa-thin fa-store-lock,Store Lock,Thin
 chevron-square-down,3,fa-thin fa-chevron-square-down,Chevron Square Down,Thin
 arrows-spin,21,fa-sharp fa-solid fa-arrows-spin,Arrows Spin,Sharp Solid
 van,3,fa-thin fa-van,Van,Thin

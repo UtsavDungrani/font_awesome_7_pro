@@ -7928,5 +7928,14 @@ window.FA_PUBLISHED = [
 "drone-alt:21",
 "shop-slash:24",
 "line-height:20",
-"blinds-open:25"
+"blinds-open:25",
+"stop:29",
+"align-justify:19",
+"user-doctor-message:21",
+"pizza:2",
+"sort-asc:0",
+"hose:2",
+"omega:3",
+"circle-plus:7",
+"store-lock:3"
 ];

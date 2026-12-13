@@ -7910,5 +7910,14 @@ window.FA_PUBLISHED = [
 "meter-bolt:9",
 "clipboard-check:20",
 "chain-horizontal-slash:19",
-"teddy-bear:24"
+"teddy-bear:24",
+"right-long-to-line:9",
+"table-rows-add-below:22",
+"folder-plus:2",
+"tag:32",
+"laptop:12",
+"arrow-alt-from-left:8",
+"panties:20",
+"server:32",
+"long-arrow-alt-up:19"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-right-long-to-line,9,fa-duotone fa-thin fa-right-long-to-line,Right Long To Line,Duotone Thin
-table-rows-add-below,22,fa-sharp fa-thin fa-table-rows-add-below,Table Rows Add Below,Sharp Thin
-folder-plus,2,fa-light fa-folder-plus,Folder Plus,Light
-tag,32,fa-utility fa-semibold fa-tag,Tag,Utility Semibold
-laptop,12,fa-jelly fa-regular fa-laptop,Laptop,Jelly Regular
-arrow-alt-from-left,8,fa-duotone fa-regular fa-arrow-alt-from-left,Arrow Alt From Left,Duotone Regular
-panties,20,fa-sharp fa-regular fa-panties,Panties,Sharp Regular
-server,32,fa-utility fa-semibold fa-server,Server,Utility Semibold
-long-arrow-alt-up,19,fa-sharp fa-light fa-long-arrow-alt-up,Long Arrow Alt Up,Sharp Light
 whale,22,fa-sharp fa-thin fa-whale,Whale,Sharp Thin
 diamond-exclamation,19,fa-sharp fa-light fa-diamond-exclamation,Diamond Exclamation,Sharp Light
 square-half-stroke-horizontal,8,fa-duotone fa-regular fa-square-half-stroke-horizontal,Square Half Stroke Horizontal,Duotone Regular

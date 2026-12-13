@@ -7955,5 +7955,14 @@ window.FA_PUBLISHED = [
 "person-dress-fairy:22",
 "roller-coaster:3",
 "flask:1",
-"bomb:8"
+"bomb:8",
+"arrows-minimize:24",
+"signal-alt-2:25",
+"file-times:22",
+"diagram-previous:19",
+"face-frown:14",
+"caret-square-right:26",
+"arrow-alt-circle-down:2",
+"pizza-slice:24",
+"microphone-stand:8"
 ];

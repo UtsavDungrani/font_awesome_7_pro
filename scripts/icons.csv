@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrows-minimize,24,fa-sharp-duotone fa-regular fa-arrows-minimize,Arrows Minimize,Sharp Duotone Regular
-signal-alt-2,25,fa-sharp-duotone fa-solid fa-signal-alt-2,Signal Alt 2,Sharp Duotone Solid
-file-times,22,fa-sharp fa-thin fa-file-times,File Times,Sharp Thin
-diagram-previous,19,fa-sharp fa-light fa-diagram-previous,Diagram Previous,Sharp Light
-face-frown,14,fa-jelly-fill fa-regular fa-face-frown,Face Frown,Jelly Fill Regular
-caret-square-right,26,fa-sharp-duotone fa-thin fa-caret-square-right,Caret Square Right,Sharp Duotone Thin
-arrow-alt-circle-down,2,fa-light fa-arrow-alt-circle-down,Arrow Alt Circle Down,Light
-pizza-slice,24,fa-sharp-duotone fa-regular fa-pizza-slice,Pizza Slice,Sharp Duotone Regular
-microphone-stand,8,fa-duotone fa-regular fa-microphone-stand,Microphone Stand,Duotone Regular
 paperclip,5,fa-chisel fa-regular fa-paperclip,Paperclip,Chisel Regular
 seal-exclamation,24,fa-sharp-duotone fa-regular fa-seal-exclamation,Seal Exclamation,Sharp Duotone Regular
 cruzeiro-sign,0,fa-solid fa-cruzeiro-sign,Cruzeiro Sign,Solid

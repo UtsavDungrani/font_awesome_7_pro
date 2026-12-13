@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-restroom,2,fa-light fa-restroom,Restroom,Light
-user-hoodie,1,fa-regular fa-user-hoodie,User Hoodie,Regular
-square-down-right,21,fa-sharp fa-solid fa-square-down-right,Square Down Right,Sharp Solid
-gauge-simple-min,3,fa-thin fa-gauge-simple-min,Gauge Simple Min,Thin
-car-burst,22,fa-sharp fa-thin fa-car-burst,Car Burst,Sharp Thin
-person-dress-fairy,22,fa-sharp fa-thin fa-person-dress-fairy,Person Dress Fairy,Sharp Thin
-roller-coaster,3,fa-thin fa-roller-coaster,Roller Coaster,Thin
-flask,1,fa-regular fa-flask,Flask,Regular
-bomb,8,fa-duotone fa-regular fa-bomb,Bomb,Duotone Regular
 arrows-minimize,24,fa-sharp-duotone fa-regular fa-arrows-minimize,Arrows Minimize,Sharp Duotone Regular
 signal-alt-2,25,fa-sharp-duotone fa-solid fa-signal-alt-2,Signal Alt 2,Sharp Duotone Solid
 file-times,22,fa-sharp fa-thin fa-file-times,File Times,Sharp Thin

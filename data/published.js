@@ -7946,5 +7946,14 @@ window.FA_PUBLISHED = [
 "arrow-up:26",
 "nfc-pen:3",
 "comment-text:7",
-"code-pull-request:22"
+"code-pull-request:22",
+"restroom:2",
+"user-hoodie:1",
+"square-down-right:21",
+"gauge-simple-min:3",
+"car-burst:22",
+"person-dress-fairy:22",
+"roller-coaster:3",
+"flask:1",
+"bomb:8"
 ];

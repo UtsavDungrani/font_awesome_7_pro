@@ -7919,5 +7919,14 @@ window.FA_PUBLISHED = [
 "arrow-alt-from-left:8",
 "panties:20",
 "server:32",
-"long-arrow-alt-up:19"
+"long-arrow-alt-up:19",
+"whale:22",
+"diamond-exclamation:19",
+"square-half-stroke-horizontal:8",
+"school:3",
+"pickleball:1",
+"drone-alt:21",
+"shop-slash:24",
+"line-height:20",
+"blinds-open:25"
 ];

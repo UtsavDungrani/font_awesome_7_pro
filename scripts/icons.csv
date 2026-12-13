@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-whale,22,fa-sharp fa-thin fa-whale,Whale,Sharp Thin
-diamond-exclamation,19,fa-sharp fa-light fa-diamond-exclamation,Diamond Exclamation,Sharp Light
-square-half-stroke-horizontal,8,fa-duotone fa-regular fa-square-half-stroke-horizontal,Square Half Stroke Horizontal,Duotone Regular
-school,3,fa-thin fa-school,School,Thin
-pickleball,1,fa-regular fa-pickleball,Pickleball,Regular
-drone-alt,21,fa-sharp fa-solid fa-drone-alt,Drone Alt,Sharp Solid
-shop-slash,24,fa-sharp-duotone fa-regular fa-shop-slash,Shop Slash,Sharp Duotone Regular
-line-height,20,fa-sharp fa-regular fa-line-height,Line Height,Sharp Regular
-blinds-open,25,fa-sharp-duotone fa-solid fa-blinds-open,Blinds Open,Sharp Duotone Solid
 stop,29,fa-slab-press fa-regular fa-stop,Stop,Slab Press Regular
 align-justify,19,fa-sharp fa-light fa-align-justify,Align Justify,Sharp Light
 user-doctor-message,21,fa-sharp fa-solid fa-user-doctor-message,User Doctor Message,Sharp Solid

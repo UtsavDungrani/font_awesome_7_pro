@@ -7937,5 +7937,14 @@ window.FA_PUBLISHED = [
 "hose:2",
 "omega:3",
 "circle-plus:7",
-"store-lock:3"
+"store-lock:3",
+"chevron-square-down:3",
+"arrows-spin:21",
+"van:3",
+"cookie-bite:26",
+"circle-lira:0",
+"arrow-up:26",
+"nfc-pen:3",
+"comment-text:7",
+"code-pull-request:22"
 ];

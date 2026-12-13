@@ -7964,5 +7964,14 @@ window.FA_PUBLISHED = [
 "caret-square-right:26",
 "arrow-alt-circle-down:2",
 "pizza-slice:24",
-"microphone-stand:8"
+"microphone-stand:8",
+"paperclip:5",
+"seal-exclamation:24",
+"cruzeiro-sign:0",
+"dewpoint:20",
+"city:16",
+"building-magnifying-glass:21",
+"heart-slash:9",
+"money-simple-from-bracket:3",
+"head-side:6"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-paperclip,5,fa-chisel fa-regular fa-paperclip,Paperclip,Chisel Regular
-seal-exclamation,24,fa-sharp-duotone fa-regular fa-seal-exclamation,Seal Exclamation,Sharp Duotone Regular
-cruzeiro-sign,0,fa-solid fa-cruzeiro-sign,Cruzeiro Sign,Solid
-dewpoint,20,fa-sharp fa-regular fa-dewpoint,Dewpoint,Sharp Regular
-city,16,fa-notdog fa-solid fa-city,City,Notdog Solid
-building-magnifying-glass,21,fa-sharp fa-solid fa-building-magnifying-glass,Building Magnifying Glass,Sharp Solid
-heart-slash,9,fa-duotone fa-thin fa-heart-slash,Heart Slash,Duotone Thin
-money-simple-from-bracket,3,fa-thin fa-money-simple-from-bracket,Money Simple From Bracket,Thin
-head-side,6,fa-duotone fa-head-side,Head Side,Duotone Solid
 battery-2,8,fa-duotone fa-regular fa-battery-2,Battery 2,Duotone Regular
 toilet-paper-blank-under,26,fa-sharp-duotone fa-thin fa-toilet-paper-blank-under,Toilet Paper Blank Under,Sharp Duotone Thin
 image-stack,0,fa-solid fa-image-stack,Image Stack,Solid

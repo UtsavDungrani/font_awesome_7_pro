@@ -7892,5 +7892,14 @@ window.FA_PUBLISHED = [
 "arrow-alt-right:1",
 "corner:21",
 "octagon-divide:25",
-"ticket:19"
+"ticket:19",
+"magnifying-glass:21",
+"hands-holding-child:7",
+"paint-brush-alt:8",
+"pan-food:26",
+"car-siren-on:21",
+"shield-slash:20",
+"mobile-arrow-down:9",
+"album-collection-circle-user:22",
+"plane-up-slash:24"
 ];

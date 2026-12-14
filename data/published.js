@@ -8036,5 +8036,14 @@ window.FA_PUBLISHED = [
 "circle:7",
 "x-ray:26",
 "deer:0",
-"value-absolute:6"
+"value-absolute:6",
+"virus-covid-slash:9",
+"comment-alt-image:1",
+"rectangle-code:1",
+"meter-droplet:25",
+"camera-retro:24",
+"face-thinking:26",
+"trophy:21",
+"angle:2",
+"dashboard:7"
 ];

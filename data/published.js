@@ -7982,5 +7982,14 @@ window.FA_PUBLISHED = [
 "bracket-square-right:7",
 "monkey:3",
 "popcorn:20",
-"unlock:6"
+"unlock:6",
+"triple-chevrons-down:6",
+"nfc-magnifying-glass:21",
+"chart-simple:11",
+"mobile-rotate:0",
+"globe:28",
+"arrow-right-to-bracket:13",
+"cloud-hail-mixed:3",
+"user-police-tie:24",
+"folder-bookmark:2"
 ];

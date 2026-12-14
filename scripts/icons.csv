@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-chalkboard-teacher,22,fa-sharp fa-thin fa-chalkboard-teacher,Chalkboard Teacher,Sharp Thin
-objects-align-right,1,fa-regular fa-objects-align-right,Objects Align Right,Regular
-gauge-min,19,fa-sharp fa-light fa-gauge-min,Gauge Min,Sharp Light
-vault,7,fa-duotone fa-light fa-vault,Vault,Duotone Light
-ice-cream,7,fa-duotone fa-light fa-ice-cream,Ice Cream,Duotone Light
-campground,23,fa-sharp-duotone fa-light fa-campground,Campground,Sharp Duotone Light
-fingerprint,3,fa-thin fa-fingerprint,Fingerprint,Thin
-chess-queen,23,fa-sharp-duotone fa-light fa-chess-queen,Chess Queen,Sharp Duotone Light
-mars-double,0,fa-solid fa-mars-double,Mars Double,Solid
 folder-check,33,fa-utility-duo fa-semibold fa-folder-check,Folder Check,Utility Duo Semibold
 table-cells-columns,7,fa-duotone fa-light fa-table-cells-columns,Table Cells Columns,Duotone Light
 block-quote,20,fa-sharp fa-regular fa-block-quote,Block Quote,Sharp Regular

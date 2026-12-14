@@ -8045,5 +8045,14 @@ window.FA_PUBLISHED = [
 "face-thinking:26",
 "trophy:21",
 "angle:2",
-"dashboard:7"
+"dashboard:7",
+"chalkboard-teacher:22",
+"objects-align-right:1",
+"gauge-min:19",
+"vault:7",
+"ice-cream:7",
+"campground:23",
+"fingerprint:3",
+"chess-queen:23",
+"mars-double:0"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-block-brick,2,fa-light fa-block-brick,Block Brick,Light
-store,0,fa-solid fa-store,Store,Solid
-chess-queen-alt,22,fa-sharp fa-thin fa-chess-queen-alt,Chess Queen Alt,Sharp Thin
-hand-back-point-left,7,fa-duotone fa-light fa-hand-back-point-left,Hand Back Point Left,Duotone Light
-arrow-right-from-arc,24,fa-sharp-duotone fa-regular fa-arrow-right-from-arc,Arrow Right From Arc,Sharp Duotone Regular
-circle,7,fa-duotone fa-light fa-circle,Circle,Duotone Light
-x-ray,26,fa-sharp-duotone fa-thin fa-x-ray,X Ray,Sharp Duotone Thin
-deer,0,fa-solid fa-deer,Deer,Solid
-value-absolute,6,fa-duotone fa-value-absolute,Value Absolute,Duotone Solid
 virus-covid-slash,9,fa-duotone fa-thin fa-virus-covid-slash,Virus Covid Slash,Duotone Thin
 comment-alt-image,1,fa-regular fa-comment-alt-image,Comment Alt Image,Regular
 rectangle-code,1,fa-regular fa-rectangle-code,Rectangle Code,Regular

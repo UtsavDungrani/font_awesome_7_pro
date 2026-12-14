@@ -8027,5 +8027,14 @@ window.FA_PUBLISHED = [
 "sliders:1",
 "clock-eleven-thirty:24",
 "lotus:24",
-"tent-arrows-down:19"
+"tent-arrows-down:19",
+"block-brick:2",
+"store:0",
+"chess-queen-alt:22",
+"hand-back-point-left:7",
+"arrow-right-from-arc:24",
+"circle:7",
+"x-ray:26",
+"deer:0",
+"value-absolute:6"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-dial-med-low,0,fa-solid fa-dial-med-low,Dial Med Low,Solid
-peso-sign,7,fa-duotone fa-light fa-peso-sign,Peso Sign,Duotone Light
-inhaler,3,fa-thin fa-inhaler,Inhaler,Thin
-file-powerpoint,21,fa-sharp fa-solid fa-file-powerpoint,File Powerpoint,Sharp Solid
-clouds,7,fa-duotone fa-light fa-clouds,Clouds,Duotone Light
-album-collection-circle-plus,25,fa-sharp-duotone fa-solid fa-album-collection-circle-plus,Album Collection Circle Plus,Sharp Duotone Solid
-house-medical-flag,1,fa-regular fa-house-medical-flag,House Medical Flag,Regular
-truck-couch,26,fa-sharp-duotone fa-thin fa-truck-couch,Truck Couch,Sharp Duotone Thin
-jeans-straight,2,fa-light fa-jeans-straight,Jeans Straight,Light
 location-exclamation,3,fa-thin fa-location-exclamation,Location Exclamation,Thin
 circle-question,19,fa-sharp fa-light fa-circle-question,Circle Question,Sharp Light
 bus-stop,21,fa-sharp fa-solid fa-bus-stop,Bus Stop,Sharp Solid

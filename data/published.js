@@ -7991,5 +7991,14 @@ window.FA_PUBLISHED = [
 "arrow-right-to-bracket:13",
 "cloud-hail-mixed:3",
 "user-police-tie:24",
-"folder-bookmark:2"
+"folder-bookmark:2",
+"dial-med-low:0",
+"peso-sign:7",
+"inhaler:3",
+"file-powerpoint:21",
+"clouds:7",
+"album-collection-circle-plus:25",
+"house-medical-flag:1",
+"truck-couch:26",
+"jeans-straight:2"
 ];

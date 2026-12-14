@@ -8009,5 +8009,14 @@ window.FA_PUBLISHED = [
 "circle-r:2",
 "arrow-up-to-arc:6",
 "battery-car:9",
-"external-link-square-alt:9"
+"external-link-square-alt:9",
+"almost-equal-to:8",
+"archive:7",
+"face-eyes-xmarks:23",
+"poop:26",
+"radar:8",
+"arrow-right-rotate:34",
+"om:23",
+"map-pin:19",
+"diagram-successor:19"
 ];

@@ -8018,5 +8018,14 @@ window.FA_PUBLISHED = [
 "arrow-right-rotate:34",
 "om:23",
 "map-pin:19",
-"diagram-successor:19"
+"diagram-successor:19",
+"house-laptop:24",
+"person-running:23",
+"narwhal:19",
+"galaxy:24",
+"leaf:29",
+"sliders:1",
+"clock-eleven-thirty:24",
+"lotus:24",
+"tent-arrows-down:19"
 ];

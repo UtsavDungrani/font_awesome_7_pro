@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-house-laptop,24,fa-sharp-duotone fa-regular fa-house-laptop,House Laptop,Sharp Duotone Regular
-person-running,23,fa-sharp-duotone fa-light fa-person-running,Person Running,Sharp Duotone Light
-narwhal,19,fa-sharp fa-light fa-narwhal,Narwhal,Sharp Light
-galaxy,24,fa-sharp-duotone fa-regular fa-galaxy,Galaxy,Sharp Duotone Regular
-leaf,29,fa-slab-press fa-regular fa-leaf,Leaf,Slab Press Regular
-sliders,1,fa-regular fa-sliders,Sliders,Regular
-clock-eleven-thirty,24,fa-sharp-duotone fa-regular fa-clock-eleven-thirty,Clock Eleven Thirty,Sharp Duotone Regular
-lotus,24,fa-sharp-duotone fa-regular fa-lotus,Lotus,Sharp Duotone Regular
-tent-arrows-down,19,fa-sharp fa-light fa-tent-arrows-down,Tent Arrows Down,Sharp Light
 block-brick,2,fa-light fa-block-brick,Block Brick,Light
 store,0,fa-solid fa-store,Store,Solid
 chess-queen-alt,22,fa-sharp fa-thin fa-chess-queen-alt,Chess Queen Alt,Sharp Thin

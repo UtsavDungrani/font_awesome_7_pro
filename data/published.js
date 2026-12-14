@@ -8000,5 +8000,14 @@ window.FA_PUBLISHED = [
 "album-collection-circle-plus:25",
 "house-medical-flag:1",
 "truck-couch:26",
-"jeans-straight:2"
+"jeans-straight:2",
+"location-exclamation:3",
+"circle-question:19",
+"bus-stop:21",
+"square-equals:7",
+"circle-y:20",
+"circle-r:2",
+"arrow-up-to-arc:6",
+"battery-car:9",
+"external-link-square-alt:9"
 ];

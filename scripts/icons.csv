@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-location-exclamation,3,fa-thin fa-location-exclamation,Location Exclamation,Thin
-circle-question,19,fa-sharp fa-light fa-circle-question,Circle Question,Sharp Light
-bus-stop,21,fa-sharp fa-solid fa-bus-stop,Bus Stop,Sharp Solid
-square-equals,7,fa-duotone fa-light fa-square-equals,Square Equals,Duotone Light
-circle-y,20,fa-sharp fa-regular fa-circle-y,Circle Y,Sharp Regular
-circle-r,2,fa-light fa-circle-r,Circle R,Light
-arrow-up-to-arc,6,fa-duotone fa-arrow-up-to-arc,Arrow Up To Arc,Duotone Solid
-battery-car,9,fa-duotone fa-thin fa-battery-car,Battery Car,Duotone Thin
-external-link-square-alt,9,fa-duotone fa-thin fa-external-link-square-alt,External Link Square Alt,Duotone Thin
 almost-equal-to,8,fa-duotone fa-regular fa-almost-equal-to,Almost Equal To,Duotone Regular
 archive,7,fa-duotone fa-light fa-archive,Archive,Duotone Light
 face-eyes-xmarks,23,fa-sharp-duotone fa-light fa-face-eyes-xmarks,Face Eyes Xmarks,Sharp Duotone Light

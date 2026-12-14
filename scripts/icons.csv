@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-folder-check,33,fa-utility-duo fa-semibold fa-folder-check,Folder Check,Utility Duo Semibold
-table-cells-columns,7,fa-duotone fa-light fa-table-cells-columns,Table Cells Columns,Duotone Light
-block-quote,20,fa-sharp fa-regular fa-block-quote,Block Quote,Sharp Regular
-gear-complex,0,fa-solid fa-gear-complex,Gear Complex,Solid
-comment-alt,24,fa-sharp-duotone fa-regular fa-comment-alt,Comment Alt,Sharp Duotone Regular
-bridge-circle-check,25,fa-sharp-duotone fa-solid fa-bridge-circle-check,Bridge Circle Check,Sharp Duotone Solid
-microwave,2,fa-light fa-microwave,Microwave,Light
-bow-arrow,3,fa-thin fa-bow-arrow,Bow Arrow,Thin
-minus-octagon,25,fa-sharp-duotone fa-solid fa-minus-octagon,Minus Octagon,Sharp Duotone Solid
 moon-first-quarter-inverse,22,fa-sharp fa-thin fa-moon-first-quarter-inverse,Moon First Quarter Inverse,Sharp Thin
 truck-moving,19,fa-sharp fa-light fa-truck-moving,Truck Moving,Sharp Light
 hand-back-point-right,26,fa-sharp-duotone fa-thin fa-hand-back-point-right,Hand Back Point Right,Sharp Duotone Thin

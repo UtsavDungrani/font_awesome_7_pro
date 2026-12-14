@@ -8054,5 +8054,14 @@ window.FA_PUBLISHED = [
 "campground:23",
 "fingerprint:3",
 "chess-queen:23",
-"mars-double:0"
+"mars-double:0",
+"folder-check:33",
+"table-cells-columns:7",
+"block-quote:20",
+"gear-complex:0",
+"comment-alt:24",
+"bridge-circle-check:25",
+"microwave:2",
+"bow-arrow:3",
+"minus-octagon:25"
 ];

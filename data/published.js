@@ -8090,5 +8090,14 @@ window.FA_PUBLISHED = [
 "rod-asclepius:24",
 "building-flag:20",
 "hat-cowboy:21",
-"clock-two:24"
+"clock-two:24",
+"films:19",
+"plate-wheat:2",
+"table-rows-add-above:2",
+"backspace:21",
+"flask-potion:24",
+"person-chalkboard:25",
+"border-right:20",
+"arrows-up-down:8",
+"envelope-circle-check:2"
 ];

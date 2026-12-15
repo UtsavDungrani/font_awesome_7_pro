@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-globe,12,fa-jelly fa-regular fa-globe,Globe,Jelly Regular
-diagram-project,19,fa-sharp fa-light fa-diagram-project,Diagram Project,Sharp Light
-check-circle,32,fa-utility fa-semibold fa-check-circle,Check Circle,Utility Semibold
-arrow-down-from-dotted-line,26,fa-sharp-duotone fa-thin fa-arrow-down-from-dotted-line,Arrow Down From Dotted Line,Sharp Duotone Thin
-arrow-up-arrow-down,32,fa-utility fa-semibold fa-arrow-up-arrow-down,Arrow Up Arrow Down,Utility Semibold
-arrow-from-left,26,fa-sharp-duotone fa-thin fa-arrow-from-left,Arrow From Left,Sharp Duotone Thin
-pants,21,fa-sharp fa-solid fa-pants,Pants,Sharp Solid
-font,18,fa-pixel fa-regular fa-font,Font,Pixel Regular
-eye,1,fa-regular fa-eye,Eye,Regular
 hand-lizard,8,fa-duotone fa-regular fa-hand-lizard,Hand Lizard,Duotone Regular
 heart-half,12,fa-jelly fa-regular fa-heart-half,Heart Half,Jelly Regular
 light-ceiling,25,fa-sharp-duotone fa-solid fa-light-ceiling,Light Ceiling,Sharp Duotone Solid

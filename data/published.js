@@ -8072,5 +8072,14 @@ window.FA_PUBLISHED = [
 "explosion:20",
 "info-square:24",
 "circle-nodes:6",
-"broom-ball:19"
+"broom-ball:19",
+"globe:12",
+"diagram-project:19",
+"check-circle:32",
+"arrow-down-from-dotted-line:26",
+"arrow-up-arrow-down:32",
+"arrow-from-left:26",
+"pants:21",
+"font:18",
+"eye:1"
 ];

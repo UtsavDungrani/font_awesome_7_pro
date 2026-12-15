@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-tugrik,8,fa-duotone fa-regular fa-circle-tugrik,Circle Tugrik,Duotone Regular
-superscript,3,fa-thin fa-superscript,Superscript,Thin
-boombox,22,fa-sharp fa-thin fa-boombox,Boombox,Sharp Thin
-angles-up-down,20,fa-sharp fa-regular fa-angles-up-down,Angles Up Down,Sharp Regular
-arrow-down-to-line,23,fa-sharp-duotone fa-light fa-arrow-down-to-line,Arrow Down To Line,Sharp Duotone Light
-backward,34,fa-utility-fill fa-semibold fa-backward,Backward,Utility Fill Semibold
-table-slash,0,fa-solid fa-table-slash,Table Slash,Solid
-arrow-turn-up,25,fa-sharp-duotone fa-solid fa-arrow-turn-up,Arrow Turn Up,Sharp Duotone Solid
-tickets,1,fa-regular fa-tickets,Tickets,Regular
 money-bill-trend-up,22,fa-sharp fa-thin fa-money-bill-trend-up,Money Bill Trend Up,Sharp Thin
 truck-utensils,25,fa-sharp-duotone fa-solid fa-truck-utensils,Truck Utensils,Sharp Duotone Solid
 signal-stream-slash,26,fa-sharp-duotone fa-thin fa-signal-stream-slash,Signal Stream Slash,Sharp Duotone Thin

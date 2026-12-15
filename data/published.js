@@ -8189,5 +8189,14 @@ window.FA_PUBLISHED = [
 "closed-captioning:22",
 "phone-square:9",
 "kaaba:2",
-"circle-exclamation:1"
+"circle-exclamation:1",
+"circle-tugrik:8",
+"superscript:3",
+"boombox:22",
+"angles-up-down:20",
+"arrow-down-to-line:23",
+"backward:34",
+"table-slash:0",
+"arrow-turn-up:25",
+"tickets:1"
 ];

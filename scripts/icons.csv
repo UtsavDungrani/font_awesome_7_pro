@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-peruvian-soles-sign,1,fa-regular fa-peruvian-soles-sign,Peruvian Soles Sign,Regular
-alarm-clock,10,fa-etch fa-solid fa-alarm-clock,Alarm Clock,Etch Solid
-cheese,0,fa-solid fa-cheese,Cheese,Solid
-traffic-light,20,fa-sharp fa-regular fa-traffic-light,Traffic Light,Sharp Regular
-volume-off,21,fa-sharp fa-solid fa-volume-off,Volume Off,Sharp Solid
-closed-captioning,22,fa-sharp fa-thin fa-closed-captioning,Closed Captioning,Sharp Thin
-phone-square,9,fa-duotone fa-thin fa-phone-square,Phone Square,Duotone Thin
-kaaba,2,fa-light fa-kaaba,Kaaba,Light
-circle-exclamation,1,fa-regular fa-circle-exclamation,Circle Exclamation,Regular
 circle-tugrik,8,fa-duotone fa-regular fa-circle-tugrik,Circle Tugrik,Duotone Regular
 superscript,3,fa-thin fa-superscript,Superscript,Thin
 boombox,22,fa-sharp fa-thin fa-boombox,Boombox,Sharp Thin

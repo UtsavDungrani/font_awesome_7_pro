@@ -8180,5 +8180,14 @@ window.FA_PUBLISHED = [
 "kite:22",
 "exclamation:26",
 "triple-chevrons-right:7",
-"home:18"
+"home:18",
+"peruvian-soles-sign:1",
+"alarm-clock:10",
+"cheese:0",
+"traffic-light:20",
+"volume-off:21",
+"closed-captioning:22",
+"phone-square:9",
+"kaaba:2",
+"circle-exclamation:1"
 ];

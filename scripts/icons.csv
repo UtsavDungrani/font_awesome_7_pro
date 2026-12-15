@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-calendar-check,25,fa-sharp-duotone fa-solid fa-calendar-check,Calendar Check,Sharp Duotone Solid
-bracket-round-right,19,fa-sharp fa-light fa-bracket-round-right,Bracket Round Right,Sharp Light
-forward-step,1,fa-regular fa-forward-step,Forward Step,Regular
-snowplow,25,fa-sharp-duotone fa-solid fa-snowplow,Snowplow,Sharp Duotone Solid
-horse-saddle,6,fa-duotone fa-horse-saddle,Horse Saddle,Duotone Solid
-greater-than,2,fa-light fa-greater-than,Greater Than,Light
-rectangle-wide,18,fa-pixel fa-regular fa-rectangle-wide,Rectangle Wide,Pixel Regular
-waveform,26,fa-sharp-duotone fa-thin fa-waveform,Waveform,Sharp Duotone Thin
-circle-plus,1,fa-regular fa-circle-plus,Circle Plus,Regular
 circle-cruzeiro,23,fa-sharp-duotone fa-light fa-circle-cruzeiro,Circle Cruzeiro,Sharp Duotone Light
 horseshoe,3,fa-thin fa-horseshoe,Horseshoe,Thin
 arrow-alt-square-right,1,fa-regular fa-arrow-alt-square-right,Arrow Alt Square Right,Regular

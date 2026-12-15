@@ -8099,5 +8099,14 @@ window.FA_PUBLISHED = [
 "person-chalkboard:25",
 "border-right:20",
 "arrows-up-down:8",
-"envelope-circle-check:2"
+"envelope-circle-check:2",
+"calendar-check:25",
+"bracket-round-right:19",
+"forward-step:1",
+"snowplow:25",
+"horse-saddle:6",
+"greater-than:2",
+"rectangle-wide:18",
+"waveform:26",
+"circle-plus:1"
 ];

@@ -8108,5 +8108,14 @@ window.FA_PUBLISHED = [
 "greater-than:2",
 "rectangle-wide:18",
 "waveform:26",
-"circle-plus:1"
+"circle-plus:1",
+"circle-cruzeiro:23",
+"horseshoe:3",
+"arrow-alt-square-right:1",
+"toilet-paper-check:23",
+"wifi-exclamation:2",
+"angle-up:8",
+"backspace:0",
+"face-lying:20",
+"rectangle-plus:25"
 ];

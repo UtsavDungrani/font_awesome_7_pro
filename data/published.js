@@ -8081,5 +8081,14 @@ window.FA_PUBLISHED = [
 "arrow-from-left:26",
 "pants:21",
 "font:18",
-"eye:1"
+"eye:1",
+"hand-lizard:8",
+"heart-half:12",
+"light-ceiling:25",
+"box-arrow-down:25",
+"highlighter-line:21",
+"rod-asclepius:24",
+"building-flag:20",
+"hat-cowboy:21",
+"clock-two:24"
 ];

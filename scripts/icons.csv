@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-moon-first-quarter-inverse,22,fa-sharp fa-thin fa-moon-first-quarter-inverse,Moon First Quarter Inverse,Sharp Thin
-truck-moving,19,fa-sharp fa-light fa-truck-moving,Truck Moving,Sharp Light
-hand-back-point-right,26,fa-sharp-duotone fa-thin fa-hand-back-point-right,Hand Back Point Right,Sharp Duotone Thin
-user-dashed,6,fa-duotone fa-user-dashed,User Dashed,Duotone Solid
-wizards-of-the-coast,4,fa-brands fa-wizards-of-the-coast,Wizards Of The Coast,Brands
-explosion,20,fa-sharp fa-regular fa-explosion,Explosion,Sharp Regular
-info-square,24,fa-sharp-duotone fa-regular fa-info-square,Info Square,Sharp Duotone Regular
-circle-nodes,6,fa-duotone fa-circle-nodes,Circle Nodes,Duotone Solid
-broom-ball,19,fa-sharp fa-light fa-broom-ball,Broom Ball,Sharp Light
 globe,12,fa-jelly fa-regular fa-globe,Globe,Jelly Regular
 diagram-project,19,fa-sharp fa-light fa-diagram-project,Diagram Project,Sharp Light
 check-circle,32,fa-utility fa-semibold fa-check-circle,Check Circle,Utility Semibold

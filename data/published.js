@@ -8063,5 +8063,14 @@ window.FA_PUBLISHED = [
 "bridge-circle-check:25",
 "microwave:2",
 "bow-arrow:3",
-"minus-octagon:25"
+"minus-octagon:25",
+"moon-first-quarter-inverse:22",
+"truck-moving:19",
+"hand-back-point-right:26",
+"user-dashed:6",
+"wizards-of-the-coast:4",
+"explosion:20",
+"info-square:24",
+"circle-nodes:6",
+"broom-ball:19"
 ];

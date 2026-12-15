@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-h6,25,fa-sharp-duotone fa-solid fa-h6,H6,Sharp Duotone Solid
-triangle,34,fa-utility-fill fa-semibold fa-triangle,Triangle,Utility Fill Semibold
-circle-indian-rupee,26,fa-sharp-duotone fa-thin fa-circle-indian-rupee,Circle Indian Rupee,Sharp Duotone Thin
-caret-large-up,6,fa-duotone fa-caret-large-up,Caret Large Up,Duotone Solid
-film-music,21,fa-sharp fa-solid fa-film-music,Film Music,Sharp Solid
-scalpel,2,fa-light fa-scalpel,Scalpel,Light
-car-bolt,2,fa-light fa-car-bolt,Car Bolt,Light
-truck-ladder,2,fa-light fa-truck-ladder,Truck Ladder,Light
-sign,22,fa-sharp fa-thin fa-sign,Sign,Sharp Thin
 bottle-droplet,2,fa-light fa-bottle-droplet,Bottle Droplet,Light
 school-circle-xmark,3,fa-thin fa-school-circle-xmark,School Circle Xmark,Thin
 down-right,3,fa-thin fa-down-right,Down Right,Thin

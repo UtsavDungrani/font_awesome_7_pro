@@ -8126,5 +8126,14 @@ window.FA_PUBLISHED = [
 "computer-mouse-button-right:26",
 "alarm-minus:25",
 "arrow-down-short-wide:25",
-"pie:26"
+"pie:26",
+"h6:25",
+"triangle:34",
+"circle-indian-rupee:26",
+"caret-large-up:6",
+"film-music:21",
+"scalpel:2",
+"car-bolt:2",
+"truck-ladder:2",
+"sign:22"
 ];

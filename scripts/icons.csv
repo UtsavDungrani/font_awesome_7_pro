@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bottle-droplet,2,fa-light fa-bottle-droplet,Bottle Droplet,Light
-school-circle-xmark,3,fa-thin fa-school-circle-xmark,School Circle Xmark,Thin
-down-right,3,fa-thin fa-down-right,Down Right,Thin
-hand,3,fa-thin fa-hand,Hand,Thin
-display-chart-up-circle-currency,22,fa-sharp fa-thin fa-display-chart-up-circle-currency,Display Chart Up Circle Currency,Sharp Thin
-comment-waveform,3,fa-thin fa-comment-waveform,Comment Waveform,Thin
-clock,23,fa-sharp-duotone fa-light fa-clock,Clock,Sharp Duotone Light
-grate,22,fa-sharp fa-thin fa-grate,Grate,Sharp Thin
-arrow-left-from-bracket,20,fa-sharp fa-regular fa-arrow-left-from-bracket,Arrow Left From Bracket,Sharp Regular
 quote-left,23,fa-sharp-duotone fa-light fa-quote-left,Quote Left,Sharp Duotone Light
 air-conditioner,25,fa-sharp-duotone fa-solid fa-air-conditioner,Air Conditioner,Sharp Duotone Solid
 briefcase-arrow-right,26,fa-sharp-duotone fa-thin fa-briefcase-arrow-right,Briefcase Arrow Right,Sharp Duotone Thin

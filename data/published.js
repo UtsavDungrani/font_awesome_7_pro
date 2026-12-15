@@ -8135,5 +8135,14 @@ window.FA_PUBLISHED = [
 "scalpel:2",
 "car-bolt:2",
 "truck-ladder:2",
-"sign:22"
+"sign:22",
+"bottle-droplet:2",
+"school-circle-xmark:3",
+"down-right:3",
+"hand:3",
+"display-chart-up-circle-currency:22",
+"comment-waveform:3",
+"clock:23",
+"grate:22",
+"arrow-left-from-bracket:20"
 ];

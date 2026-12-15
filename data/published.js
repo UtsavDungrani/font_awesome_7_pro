@@ -8144,5 +8144,14 @@ window.FA_PUBLISHED = [
 "comment-waveform:3",
 "clock:23",
 "grate:22",
-"arrow-left-from-bracket:20"
+"arrow-left-from-bracket:20",
+"quote-left:23",
+"air-conditioner:25",
+"briefcase-arrow-right:26",
+"badge:2",
+"down-left:6",
+"arrow-up-from-dotted-line:20",
+"gas-pump-left:7",
+"f:6",
+"home:13"
 ];

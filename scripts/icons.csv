@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-quote-left,23,fa-sharp-duotone fa-light fa-quote-left,Quote Left,Sharp Duotone Light
-air-conditioner,25,fa-sharp-duotone fa-solid fa-air-conditioner,Air Conditioner,Sharp Duotone Solid
-briefcase-arrow-right,26,fa-sharp-duotone fa-thin fa-briefcase-arrow-right,Briefcase Arrow Right,Sharp Duotone Thin
-badge,2,fa-light fa-badge,Badge,Light
-down-left,6,fa-duotone fa-down-left,Down Left,Duotone Solid
-arrow-up-from-dotted-line,20,fa-sharp fa-regular fa-arrow-up-from-dotted-line,Arrow Up From Dotted Line,Sharp Regular
-gas-pump-left,7,fa-duotone fa-light fa-gas-pump-left,Gas Pump Left,Duotone Light
-f,6,fa-duotone fa-f,F,Duotone Solid
-home,13,fa-jelly-duo fa-regular fa-home,Home,Jelly Duo Regular
 gopuram,20,fa-sharp fa-regular fa-gopuram,Gopuram,Sharp Regular
 person-seat,6,fa-duotone fa-person-seat,Person Seat,Duotone Solid
 wifi,3,fa-thin fa-wifi,Wifi,Thin

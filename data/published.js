@@ -8153,5 +8153,14 @@ window.FA_PUBLISHED = [
 "arrow-up-from-dotted-line:20",
 "gas-pump-left:7",
 "f:6",
-"home:13"
+"home:13",
+"gopuram:20",
+"person-seat:6",
+"wifi:3",
+"align-right:3",
+"scanner:26",
+"user-chef:24",
+"heart-circle-check:6",
+"heart-circle-minus:8",
+"accessible-icon:4"
 ];

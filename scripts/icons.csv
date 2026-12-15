@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-gopuram,20,fa-sharp fa-regular fa-gopuram,Gopuram,Sharp Regular
-person-seat,6,fa-duotone fa-person-seat,Person Seat,Duotone Solid
-wifi,3,fa-thin fa-wifi,Wifi,Thin
-align-right,3,fa-thin fa-align-right,Align Right,Thin
-scanner,26,fa-sharp-duotone fa-thin fa-scanner,Scanner,Sharp Duotone Thin
-user-chef,24,fa-sharp-duotone fa-regular fa-user-chef,User Chef,Sharp Duotone Regular
-heart-circle-check,6,fa-duotone fa-heart-circle-check,Heart Circle Check,Duotone Solid
-heart-circle-minus,8,fa-duotone fa-regular fa-heart-circle-minus,Heart Circle Minus,Duotone Regular
-accessible-icon,4,fa-brands fa-accessible-icon,Accessible Icon,Brands
 dollar-square,20,fa-sharp fa-regular fa-dollar-square,Dollar Square,Sharp Regular
 location-dot-slash,20,fa-sharp fa-regular fa-location-dot-slash,Location Dot Slash,Sharp Regular
 less-than,19,fa-sharp fa-light fa-less-than,Less Than,Sharp Light

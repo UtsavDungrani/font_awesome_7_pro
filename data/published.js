@@ -8117,5 +8117,14 @@ window.FA_PUBLISHED = [
 "angle-up:8",
 "backspace:0",
 "face-lying:20",
-"rectangle-plus:25"
+"rectangle-plus:25",
+"democrat:6",
+"hippo:8",
+"comma:26",
+"face-sad-sweat:3",
+"cart-shopping:0",
+"computer-mouse-button-right:26",
+"alarm-minus:25",
+"arrow-down-short-wide:25",
+"pie:26"
 ];

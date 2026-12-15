@@ -8171,5 +8171,14 @@ window.FA_PUBLISHED = [
 "angle-up:6",
 "square-virus:1",
 "handshake:3",
-"arrow-down-left-and-arrow-up-right-to-center:20"
+"arrow-down-left-and-arrow-up-right-to-center:20",
+"pizza-slice:1",
+"house-leave:0",
+"arrows-down-to-line:26",
+"book-tanakh:26",
+"computer:3",
+"kite:22",
+"exclamation:26",
+"triple-chevrons-right:7",
+"home:18"
 ];

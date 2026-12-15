@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-pizza-slice,1,fa-regular fa-pizza-slice,Pizza Slice,Regular
-house-leave,0,fa-solid fa-house-leave,House Leave,Solid
-arrows-down-to-line,26,fa-sharp-duotone fa-thin fa-arrows-down-to-line,Arrows Down To Line,Sharp Duotone Thin
-book-tanakh,26,fa-sharp-duotone fa-thin fa-book-tanakh,Book Tanakh,Sharp Duotone Thin
-computer,3,fa-thin fa-computer,Computer,Thin
-kite,22,fa-sharp fa-thin fa-kite,Kite,Sharp Thin
-exclamation,26,fa-sharp-duotone fa-thin fa-exclamation,Exclamation,Sharp Duotone Thin
-triple-chevrons-right,7,fa-duotone fa-light fa-triple-chevrons-right,Triple Chevrons Right,Duotone Light
-home,18,fa-pixel fa-regular fa-home,Home,Pixel Regular
 peruvian-soles-sign,1,fa-regular fa-peruvian-soles-sign,Peruvian Soles Sign,Regular
 alarm-clock,10,fa-etch fa-solid fa-alarm-clock,Alarm Clock,Etch Solid
 cheese,0,fa-solid fa-cheese,Cheese,Solid

@@ -8162,5 +8162,14 @@ window.FA_PUBLISHED = [
 "user-chef:24",
 "heart-circle-check:6",
 "heart-circle-minus:8",
-"accessible-icon:4"
+"accessible-icon:4",
+"dollar-square:20",
+"location-dot-slash:20",
+"less-than:19",
+"code-branch:21",
+"tick:20",
+"angle-up:6",
+"square-virus:1",
+"handshake:3",
+"arrow-down-left-and-arrow-up-right-to-center:20"
 ];

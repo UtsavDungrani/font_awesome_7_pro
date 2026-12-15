@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-dollar-square,20,fa-sharp fa-regular fa-dollar-square,Dollar Square,Sharp Regular
-location-dot-slash,20,fa-sharp fa-regular fa-location-dot-slash,Location Dot Slash,Sharp Regular
-less-than,19,fa-sharp fa-light fa-less-than,Less Than,Sharp Light
-code-branch,21,fa-sharp fa-solid fa-code-branch,Code Branch,Sharp Solid
-tick,20,fa-sharp fa-regular fa-tick,Tick,Sharp Regular
-angle-up,6,fa-duotone fa-angle-up,Angle Up,Duotone Solid
-square-virus,1,fa-regular fa-square-virus,Square Virus,Regular
-handshake,3,fa-thin fa-handshake,Handshake,Thin
-arrow-down-left-and-arrow-up-right-to-center,20,fa-sharp fa-regular fa-arrow-down-left-and-arrow-up-right-to-center,Arrow Down Left And Arrow Up Right To Center,Sharp Regular
 pizza-slice,1,fa-regular fa-pizza-slice,Pizza Slice,Regular
 house-leave,0,fa-solid fa-house-leave,House Leave,Solid
 arrows-down-to-line,26,fa-sharp-duotone fa-thin fa-arrows-down-to-line,Arrows Down To Line,Sharp Duotone Thin

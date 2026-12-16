@@ -8198,5 +8198,14 @@ window.FA_PUBLISHED = [
 "backward:34",
 "table-slash:0",
 "arrow-turn-up:25",
-"tickets:1"
+"tickets:1",
+"money-bill-trend-up:22",
+"truck-utensils:25",
+"signal-stream-slash:26",
+"transporter-2:7",
+"person-military-rifle:7",
+"swatchbook:23",
+"expand-alt:25",
+"hand-wave:24",
+"images-user:25"
 ];

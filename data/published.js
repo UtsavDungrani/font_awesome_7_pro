@@ -8297,5 +8297,14 @@ window.FA_PUBLISHED = [
 "tags:2",
 "hand:16",
 "desktop-code:8",
-"flask-potion:6"
+"flask-potion:6",
+"arrows-retweet:22",
+"car-mechanic:0",
+"signal-alt-2:22",
+"file-half-dashed:24",
+"starfighter-alt-advanced:8",
+"pretzel:20",
+"business-front:20",
+"calculator-alt:0",
+"building-shield:24"
 ];

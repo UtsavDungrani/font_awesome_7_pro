@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-0,22,fa-sharp fa-thin fa-square-0,Square 0,Sharp Thin
-ear-muffs,8,fa-duotone fa-regular fa-ear-muffs,Ear Muffs,Duotone Regular
-reply-clock,8,fa-duotone fa-regular fa-reply-clock,Reply Clock,Duotone Regular
-ellipsis-h-alt,21,fa-sharp fa-solid fa-ellipsis-h-alt,Ellipsis H Alt,Sharp Solid
-circle-3,21,fa-sharp fa-solid fa-circle-3,Circle 3,Sharp Solid
-typescript,4,fa-brands fa-typescript,Typescript,Brands
-peapod,25,fa-sharp-duotone fa-solid fa-peapod,Peapod,Sharp Duotone Solid
-person-falling,22,fa-sharp fa-thin fa-person-falling,Person Falling,Sharp Thin
-utensils-slash,19,fa-sharp fa-light fa-utensils-slash,Utensils Slash,Sharp Light
 table-cells-rows,22,fa-sharp fa-thin fa-table-cells-rows,Table Cells Rows,Sharp Thin
 gift,33,fa-utility-duo fa-semibold fa-gift,Gift,Utility Duo Semibold
 book-journal-whills,0,fa-solid fa-book-journal-whills,Book Journal Whills,Solid

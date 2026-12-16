@@ -8324,5 +8324,14 @@ window.FA_PUBLISHED = [
 "suitcase:10",
 "arrow-down-long:23",
 "transgender:1",
-"alarm-minus:21"
+"alarm-minus:21",
+"square-0:22",
+"ear-muffs:8",
+"reply-clock:8",
+"ellipsis-h-alt:21",
+"circle-3:21",
+"typescript:4",
+"peapod:25",
+"person-falling:22",
+"utensils-slash:19"
 ];

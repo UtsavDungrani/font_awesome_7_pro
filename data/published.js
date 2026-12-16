@@ -8342,5 +8342,14 @@ window.FA_PUBLISHED = [
 "superscript:24",
 "plug-circle-plus:9",
 "file-archive:0",
-"comment-alt-check:21"
+"comment-alt-check:21",
+"heart-circle-check:20",
+"circle-envelope:6",
+"fish-bones:20",
+"heart-circle-bolt:7",
+"list:5",
+"headphones:20",
+"compress:29",
+"book-dead:8",
+"squirrel:25"
 ];

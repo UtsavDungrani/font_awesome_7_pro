@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-heart-circle-check,20,fa-sharp fa-regular fa-heart-circle-check,Heart Circle Check,Sharp Regular
-circle-envelope,6,fa-duotone fa-circle-envelope,Circle Envelope,Duotone Solid
-fish-bones,20,fa-sharp fa-regular fa-fish-bones,Fish Bones,Sharp Regular
-heart-circle-bolt,7,fa-duotone fa-light fa-heart-circle-bolt,Heart Circle Bolt,Duotone Light
-list,5,fa-chisel fa-regular fa-list,List,Chisel Regular
-headphones,20,fa-sharp fa-regular fa-headphones,Headphones,Sharp Regular
-compress,29,fa-slab-press fa-regular fa-compress,Compress,Slab Press Regular
-book-dead,8,fa-duotone fa-regular fa-book-dead,Book Dead,Duotone Regular
-squirrel,25,fa-sharp-duotone fa-solid fa-squirrel,Squirrel,Sharp Duotone Solid
 fish-cooked,0,fa-solid fa-fish-cooked,Fish Cooked,Solid
 location-dot-slash,2,fa-light fa-location-dot-slash,Location Dot Slash,Light
 2,20,fa-sharp fa-regular fa-2,2,Sharp Regular

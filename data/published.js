@@ -8207,5 +8207,14 @@ window.FA_PUBLISHED = [
 "swatchbook:23",
 "expand-alt:25",
 "hand-wave:24",
-"images-user:25"
+"images-user:25",
+"splotch:22",
+"shield-keyhole:0",
+"book-open:0",
+"moon-star:7",
+"quote-left:5",
+"truck-monster:3",
+"hand-heart:3",
+"boxing-glove:25",
+"feed:3"
 ];

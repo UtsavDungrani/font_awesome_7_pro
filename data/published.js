@@ -8306,5 +8306,14 @@ window.FA_PUBLISHED = [
 "pretzel:20",
 "business-front:20",
 "calculator-alt:0",
-"building-shield:24"
+"building-shield:24",
+"circle-bolt:22",
+"comment-sms:8",
+"location-arrow:28",
+"face-sad-tear:6",
+"mask-ventilator:7",
+"image:7",
+"screwdriver-wrench:25",
+"radio:34",
+"person-military-pointing:19"
 ];

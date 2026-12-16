@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-bolt,22,fa-sharp fa-thin fa-circle-bolt,Circle Bolt,Sharp Thin
-comment-sms,8,fa-duotone fa-regular fa-comment-sms,Comment Sms,Duotone Regular
-location-arrow,28,fa-slab-duo fa-regular fa-location-arrow,Location Arrow,Slab Duo Regular
-face-sad-tear,6,fa-duotone fa-face-sad-tear,Face Sad Tear,Duotone Solid
-mask-ventilator,7,fa-duotone fa-light fa-mask-ventilator,Mask Ventilator,Duotone Light
-image,7,fa-duotone fa-light fa-image,Image,Duotone Light
-screwdriver-wrench,25,fa-sharp-duotone fa-solid fa-screwdriver-wrench,Screwdriver Wrench,Sharp Duotone Solid
-radio,34,fa-utility-fill fa-semibold fa-radio,Radio,Utility Fill Semibold
-person-military-pointing,19,fa-sharp fa-light fa-person-military-pointing,Person Military Pointing,Sharp Light
 bottle-droplet,19,fa-sharp fa-light fa-bottle-droplet,Bottle Droplet,Sharp Light
 grid-round-2-plus,2,fa-light fa-grid-round-2-plus,Grid Round 2 Plus,Light
 arrows-alt,25,fa-sharp-duotone fa-solid fa-arrows-alt,Arrows Alt,Sharp Duotone Solid

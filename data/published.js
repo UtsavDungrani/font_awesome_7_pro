@@ -8351,5 +8351,14 @@ window.FA_PUBLISHED = [
 "headphones:20",
 "compress:29",
 "book-dead:8",
-"squirrel:25"
+"squirrel:25",
+"fish-cooked:0",
+"location-dot-slash:2",
+"2:20",
+"question-square:26",
+"square-colon:19",
+"chess-king:24",
+"ioxhost:4",
+"ban-parking:6",
+"square-z:22"
 ];

@@ -8360,5 +8360,14 @@ window.FA_PUBLISHED = [
 "chess-king:24",
 "ioxhost:4",
 "ban-parking:6",
-"square-z:22"
+"square-z:22",
+"right-from-dotted-line:8",
+"apple-core:3",
+"circle-arrow-up-left:8",
+"chart-network:20",
+"hat-cowboy:7",
+"chart-pie-simple-circle-dollar:19",
+"check:17",
+"face-glasses:6",
+"circle-turkish-lira:2"
 ];

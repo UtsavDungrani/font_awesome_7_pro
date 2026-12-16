@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-right-from-dotted-line,8,fa-duotone fa-regular fa-right-from-dotted-line,Right From Dotted Line,Duotone Regular
-apple-core,3,fa-thin fa-apple-core,Apple Core,Thin
-circle-arrow-up-left,8,fa-duotone fa-regular fa-circle-arrow-up-left,Circle Arrow Up Left,Duotone Regular
-chart-network,20,fa-sharp fa-regular fa-chart-network,Chart Network,Sharp Regular
-hat-cowboy,7,fa-duotone fa-light fa-hat-cowboy,Hat Cowboy,Duotone Light
-chart-pie-simple-circle-dollar,19,fa-sharp fa-light fa-chart-pie-simple-circle-dollar,Chart Pie Simple Circle Dollar,Sharp Light
-check,17,fa-notdog-duo fa-solid fa-check,Check,Notdog Duo Solid
-face-glasses,6,fa-duotone fa-face-glasses,Face Glasses,Duotone Solid
-circle-turkish-lira,2,fa-light fa-circle-turkish-lira,Circle Turkish Lira,Light
 file-video,0,fa-solid fa-file-video,File Video,Solid
 face-dotted,3,fa-thin fa-face-dotted,Face Dotted,Thin
 non-binary,3,fa-thin fa-non-binary,Non Binary,Thin

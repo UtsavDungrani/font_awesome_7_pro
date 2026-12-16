@@ -8369,5 +8369,14 @@ window.FA_PUBLISHED = [
 "chart-pie-simple-circle-dollar:19",
 "check:17",
 "face-glasses:6",
-"circle-turkish-lira:2"
+"circle-turkish-lira:2",
+"file-video:0",
+"face-dotted:3",
+"non-binary:3",
+"arrow-rotate-left-30:1",
+"arrow-square-down:3",
+"bolt-slash:1",
+"arrow-u-turn-down-left:2",
+"bridge:0",
+"qrcode:22"
 ];

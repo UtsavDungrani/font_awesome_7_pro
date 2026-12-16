@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-file-video,0,fa-solid fa-file-video,File Video,Solid
-face-dotted,3,fa-thin fa-face-dotted,Face Dotted,Thin
-non-binary,3,fa-thin fa-non-binary,Non Binary,Thin
-arrow-rotate-left-30,1,fa-regular fa-arrow-rotate-left-30,Arrow Rotate Left 30,Regular
-arrow-square-down,3,fa-thin fa-arrow-square-down,Arrow Square Down,Thin
-bolt-slash,1,fa-regular fa-bolt-slash,Bolt Slash,Regular
-arrow-u-turn-down-left,2,fa-light fa-arrow-u-turn-down-left,Arrow U Turn Down Left,Light
-bridge,0,fa-solid fa-bridge,Bridge,Solid
-qrcode,22,fa-sharp fa-thin fa-qrcode,Qrcode,Sharp Thin
 face-frown,18,fa-pixel fa-regular fa-face-frown,Face Frown,Pixel Regular
 tag,26,fa-sharp-duotone fa-thin fa-tag,Tag,Sharp Duotone Thin
 person-running-fast,21,fa-sharp fa-solid fa-person-running-fast,Person Running Fast,Sharp Solid

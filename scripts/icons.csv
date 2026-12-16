@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand-spock,3,fa-thin fa-hand-spock,Hand Spock,Thin
-git-alt,4,fa-brands fa-git-alt,Git Alt,Brands
-sliders-up,25,fa-sharp-duotone fa-solid fa-sliders-up,Sliders Up,Sharp Duotone Solid
-drivers-license,19,fa-sharp fa-light fa-drivers-license,Drivers License,Sharp Light
-lightbulb-cfl,7,fa-duotone fa-light fa-lightbulb-cfl,Lightbulb Cfl,Duotone Light
-phone,3,fa-thin fa-phone,Phone,Thin
-tire,6,fa-duotone fa-tire,Tire,Duotone Solid
-shield-alt,26,fa-sharp-duotone fa-thin fa-shield-alt,Shield Alt,Sharp Duotone Thin
-alien-8bit,8,fa-duotone fa-regular fa-alien-8bit,Alien 8Bit,Duotone Regular
 list-1-2,12,fa-jelly fa-regular fa-list-1-2,List 1 2,Jelly Regular
 code-pull-request-draft,0,fa-solid fa-code-pull-request-draft,Code Pull Request Draft,Solid
 filter,1,fa-regular fa-filter,Filter,Regular

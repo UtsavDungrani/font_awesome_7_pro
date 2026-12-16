@@ -8279,5 +8279,14 @@ window.FA_PUBLISHED = [
 "caret-large-left:6",
 "arrow-up-right-dots:9",
 "compact-disc:31",
-"sheet-plastic:8"
+"sheet-plastic:8",
+"hand-spock:3",
+"git-alt:4",
+"sliders-up:25",
+"drivers-license:19",
+"lightbulb-cfl:7",
+"phone:3",
+"tire:6",
+"shield-alt:26",
+"alien-8bit:8"
 ];

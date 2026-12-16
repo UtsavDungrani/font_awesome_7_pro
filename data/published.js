@@ -8243,5 +8243,14 @@ window.FA_PUBLISHED = [
 "egg-fried:20",
 "plug-circle-xmark:22",
 "cheese:26",
-"ruler-horizontal:6"
+"ruler-horizontal:6",
+"slider-circle:8",
+"video-arrow-down-left:26",
+"user-pilot:2",
+"greater-than-equal:0",
+"circle-share-nodes:25",
+"bone-break:19",
+"id-badge:2",
+"space-station-moon:0",
+"tire-rugged:7"
 ];

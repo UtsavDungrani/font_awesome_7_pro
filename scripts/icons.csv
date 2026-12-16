@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-slider-circle,8,fa-duotone fa-regular fa-slider-circle,Slider Circle,Duotone Regular
-video-arrow-down-left,26,fa-sharp-duotone fa-thin fa-video-arrow-down-left,Video Arrow Down Left,Sharp Duotone Thin
-user-pilot,2,fa-light fa-user-pilot,User Pilot,Light
-greater-than-equal,0,fa-solid fa-greater-than-equal,Greater Than Equal,Solid
-circle-share-nodes,25,fa-sharp-duotone fa-solid fa-circle-share-nodes,Circle Share Nodes,Sharp Duotone Solid
-bone-break,19,fa-sharp fa-light fa-bone-break,Bone Break,Sharp Light
-id-badge,2,fa-light fa-id-badge,Id Badge,Light
-space-station-moon,0,fa-solid fa-space-station-moon,Space Station Moon,Solid
-tire-rugged,7,fa-duotone fa-light fa-tire-rugged,Tire Rugged,Duotone Light
 person-circle-plus,25,fa-sharp-duotone fa-solid fa-person-circle-plus,Person Circle Plus,Sharp Duotone Solid
 glass-martini-alt,3,fa-thin fa-glass-martini-alt,Glass Martini Alt,Thin
 circle-phone-hangup,6,fa-duotone fa-circle-phone-hangup,Circle Phone Hangup,Duotone Solid

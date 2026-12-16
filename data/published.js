@@ -8315,5 +8315,14 @@ window.FA_PUBLISHED = [
 "image:7",
 "screwdriver-wrench:25",
 "radio:34",
-"person-military-pointing:19"
+"person-military-pointing:19",
+"bottle-droplet:19",
+"grid-round-2-plus:2",
+"arrows-alt:25",
+"laptop-code:21",
+"transporter-empty:25",
+"suitcase:10",
+"arrow-down-long:23",
+"transgender:1",
+"alarm-minus:21"
 ];

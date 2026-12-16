@@ -8225,5 +8225,14 @@ window.FA_PUBLISHED = [
 "user-chef-hair-long:20",
 "house-chimney-blank:19",
 "credit-card-blank:19",
-"person-circle-question:2"
+"person-circle-question:2",
+"bars:30",
+"comment-alt-dots:7",
+"comment-edit:8",
+"flower:20",
+"polish-zloty-sign:2",
+"circle:20",
+"money-bill:34",
+"square-hryvnia:20",
+"utility-can:1"
 ];

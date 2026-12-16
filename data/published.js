@@ -8387,5 +8387,14 @@ window.FA_PUBLISHED = [
 "file-slash:1",
 "square-eurozone:6",
 "arrow-up-square-triangle:25",
-"circle-question:23"
+"circle-question:23",
+"house-window:24",
+"pentagon:9",
+"mountain-sun:21",
+"ruler-combined:0",
+"superscript:25",
+"lotus:3",
+"text-width:0",
+"lock-keyhole-open:20",
+"volcano:0"
 ];

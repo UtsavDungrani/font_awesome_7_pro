@@ -8378,5 +8378,14 @@ window.FA_PUBLISHED = [
 "bolt-slash:1",
 "arrow-u-turn-down-left:2",
 "bridge:0",
-"qrcode:22"
+"qrcode:22",
+"face-frown:18",
+"tag:26",
+"person-running-fast:21",
+"magnifying-glass-play:20",
+"galactic-republic:4",
+"file-slash:1",
+"square-eurozone:6",
+"arrow-up-square-triangle:25",
+"circle-question:23"
 ];

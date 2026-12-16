@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-frown,18,fa-pixel fa-regular fa-face-frown,Face Frown,Pixel Regular
-tag,26,fa-sharp-duotone fa-thin fa-tag,Tag,Sharp Duotone Thin
-person-running-fast,21,fa-sharp fa-solid fa-person-running-fast,Person Running Fast,Sharp Solid
-magnifying-glass-play,20,fa-sharp fa-regular fa-magnifying-glass-play,Magnifying Glass Play,Sharp Regular
-galactic-republic,4,fa-brands fa-galactic-republic,Galactic Republic,Brands
-file-slash,1,fa-regular fa-file-slash,File Slash,Regular
-square-eurozone,6,fa-duotone fa-square-eurozone,Square Eurozone,Duotone Solid
-arrow-up-square-triangle,25,fa-sharp-duotone fa-solid fa-arrow-up-square-triangle,Arrow Up Square Triangle,Sharp Duotone Solid
-circle-question,23,fa-sharp-duotone fa-light fa-circle-question,Circle Question,Sharp Duotone Light
 house-window,24,fa-sharp-duotone fa-regular fa-house-window,House Window,Sharp Duotone Regular
 pentagon,9,fa-duotone fa-thin fa-pentagon,Pentagon,Duotone Thin
 mountain-sun,21,fa-sharp fa-solid fa-mountain-sun,Mountain Sun,Sharp Solid

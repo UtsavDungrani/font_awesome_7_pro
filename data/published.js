@@ -8252,5 +8252,14 @@ window.FA_PUBLISHED = [
 "bone-break:19",
 "id-badge:2",
 "space-station-moon:0",
-"tire-rugged:7"
+"tire-rugged:7",
+"person-circle-plus:25",
+"glass-martini-alt:3",
+"circle-phone-hangup:6",
+"puzzle-piece:7",
+"face-zany:25",
+"rectangle-code:32",
+"tent-arrows-down:23",
+"square-bitcoin:3",
+"dolphin:0"
 ];

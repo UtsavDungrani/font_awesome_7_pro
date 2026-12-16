@@ -8288,5 +8288,14 @@ window.FA_PUBLISHED = [
 "phone:3",
 "tire:6",
 "shield-alt:26",
-"alien-8bit:8"
+"alien-8bit:8",
+"list-1-2:12",
+"code-pull-request-draft:0",
+"filter:1",
+"sort-desc:9",
+"bomb:24",
+"tags:2",
+"hand:16",
+"desktop-code:8",
+"flask-potion:6"
 ];

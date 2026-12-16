@@ -8333,5 +8333,14 @@ window.FA_PUBLISHED = [
 "typescript:4",
 "peapod:25",
 "person-falling:22",
-"utensils-slash:19"
+"utensils-slash:19",
+"table-cells-rows:22",
+"gift:33",
+"book-journal-whills:0",
+"austral-sign:7",
+"gas-pump-slash:25",
+"superscript:24",
+"plug-circle-plus:9",
+"file-archive:0",
+"comment-alt-check:21"
 ];

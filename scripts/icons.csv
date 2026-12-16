@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-table-cells-rows,22,fa-sharp fa-thin fa-table-cells-rows,Table Cells Rows,Sharp Thin
-gift,33,fa-utility-duo fa-semibold fa-gift,Gift,Utility Duo Semibold
-book-journal-whills,0,fa-solid fa-book-journal-whills,Book Journal Whills,Solid
-austral-sign,7,fa-duotone fa-light fa-austral-sign,Austral Sign,Duotone Light
-gas-pump-slash,25,fa-sharp-duotone fa-solid fa-gas-pump-slash,Gas Pump Slash,Sharp Duotone Solid
-superscript,24,fa-sharp-duotone fa-regular fa-superscript,Superscript,Sharp Duotone Regular
-plug-circle-plus,9,fa-duotone fa-thin fa-plug-circle-plus,Plug Circle Plus,Duotone Thin
-file-archive,0,fa-solid fa-file-archive,File Archive,Solid
-comment-alt-check,21,fa-sharp fa-solid fa-comment-alt-check,Comment Alt Check,Sharp Solid
 heart-circle-check,20,fa-sharp fa-regular fa-heart-circle-check,Heart Circle Check,Sharp Regular
 circle-envelope,6,fa-duotone fa-circle-envelope,Circle Envelope,Duotone Solid
 fish-bones,20,fa-sharp fa-regular fa-fish-bones,Fish Bones,Sharp Regular

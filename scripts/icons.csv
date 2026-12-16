@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-ankh,23,fa-sharp-duotone fa-light fa-ankh,Ankh,Sharp Duotone Light
-align-justify,0,fa-solid fa-align-justify,Align Justify,Solid
-vacuum,9,fa-duotone fa-thin fa-vacuum,Vacuum,Duotone Thin
-dna,7,fa-duotone fa-light fa-dna,Dna,Duotone Light
-file-chart-pie,23,fa-sharp-duotone fa-light fa-file-chart-pie,File Chart Pie,Sharp Duotone Light
-refrigerator,25,fa-sharp-duotone fa-solid fa-refrigerator,Refrigerator,Sharp Duotone Solid
-shop,23,fa-sharp-duotone fa-light fa-shop,Shop,Sharp Duotone Light
-arrow-up,0,fa-solid fa-arrow-up,Arrow Up,Solid
-train,31,fa-thumbprint fa-light fa-train,Train,Thumbprint Light
 signal-1,2,fa-light fa-signal-1,Signal 1,Light
 vest-patches,9,fa-duotone fa-thin fa-vest-patches,Vest Patches,Duotone Thin
 shield-heart,0,fa-solid fa-shield-heart,Shield Heart,Solid

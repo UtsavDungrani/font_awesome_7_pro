@@ -8405,5 +8405,14 @@ window.FA_PUBLISHED = [
 "comment-dots:12",
 "feather:6",
 "arrow-from-left:0",
-"wheelchair-alt:24"
+"wheelchair-alt:24",
+"ankh:23",
+"align-justify:0",
+"vacuum:9",
+"dna:7",
+"file-chart-pie:23",
+"refrigerator:25",
+"shop:23",
+"arrow-up:0",
+"train:31"
 ];

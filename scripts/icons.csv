@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-ils,0,fa-solid fa-ils,Ils,Solid
-square-virus,9,fa-duotone fa-thin fa-square-virus,Square Virus,Duotone Thin
-plane,9,fa-duotone fa-thin fa-plane,Plane,Duotone Thin
-square-x,3,fa-thin fa-square-x,Square X,Thin
-jug-detergent,7,fa-duotone fa-light fa-jug-detergent,Jug Detergent,Duotone Light
-lights-holiday,0,fa-solid fa-lights-holiday,Lights Holiday,Solid
-fan-table,9,fa-duotone fa-thin fa-fan-table,Fan Table,Duotone Thin
-hard-hat,21,fa-sharp fa-solid fa-hard-hat,Hard Hat,Sharp Solid
-nfc-lock,19,fa-sharp fa-light fa-nfc-lock,Nfc Lock,Sharp Light
 square-a-lock,9,fa-duotone fa-thin fa-square-a-lock,Square A Lock,Duotone Thin
 person-arms-raised,23,fa-sharp-duotone fa-light fa-person-arms-raised,Person Arms Raised,Sharp Duotone Light
 tombstone,21,fa-sharp fa-solid fa-tombstone,Tombstone,Sharp Solid

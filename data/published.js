@@ -8261,5 +8261,14 @@ window.FA_PUBLISHED = [
 "rectangle-code:32",
 "tent-arrows-down:23",
 "square-bitcoin:3",
-"dolphin:0"
+"dolphin:0",
+"ils:0",
+"square-virus:9",
+"plane:9",
+"square-x:3",
+"jug-detergent:7",
+"lights-holiday:0",
+"fan-table:9",
+"hard-hat:21",
+"nfc-lock:19"
 ];

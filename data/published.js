@@ -8270,5 +8270,14 @@ window.FA_PUBLISHED = [
 "lights-holiday:0",
 "fan-table:9",
 "hard-hat:21",
-"nfc-lock:19"
+"nfc-lock:19",
+"square-a-lock:9",
+"person-arms-raised:23",
+"tombstone:21",
+"chimney:20",
+"greater-than-equal:24",
+"caret-large-left:6",
+"arrow-up-right-dots:9",
+"compact-disc:31",
+"sheet-plastic:8"
 ];

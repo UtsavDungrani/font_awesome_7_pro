@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-a-lock,9,fa-duotone fa-thin fa-square-a-lock,Square A Lock,Duotone Thin
-person-arms-raised,23,fa-sharp-duotone fa-light fa-person-arms-raised,Person Arms Raised,Sharp Duotone Light
-tombstone,21,fa-sharp fa-solid fa-tombstone,Tombstone,Sharp Solid
-chimney,20,fa-sharp fa-regular fa-chimney,Chimney,Sharp Regular
-greater-than-equal,24,fa-sharp-duotone fa-regular fa-greater-than-equal,Greater Than Equal,Sharp Duotone Regular
-caret-large-left,6,fa-duotone fa-caret-large-left,Caret Large Left,Duotone Solid
-arrow-up-right-dots,9,fa-duotone fa-thin fa-arrow-up-right-dots,Arrow Up Right Dots,Duotone Thin
-compact-disc,31,fa-thumbprint fa-light fa-compact-disc,Compact Disc,Thumbprint Light
-sheet-plastic,8,fa-duotone fa-regular fa-sheet-plastic,Sheet Plastic,Duotone Regular
 hand-spock,3,fa-thin fa-hand-spock,Hand Spock,Thin
 git-alt,4,fa-brands fa-git-alt,Git Alt,Brands
 sliders-up,25,fa-sharp-duotone fa-solid fa-sliders-up,Sliders Up,Sharp Duotone Solid

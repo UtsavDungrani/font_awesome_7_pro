@@ -8414,5 +8414,14 @@ window.FA_PUBLISHED = [
 "refrigerator:25",
 "shop:23",
 "arrow-up:0",
-"train:31"
+"train:31",
+"signal-1:2",
+"vest-patches:9",
+"shield-heart:0",
+"bed:23",
+"waveform:20",
+"temperature-hot:22",
+"cricket:23",
+"face-shaking-horizontal:7",
+"tally-4:21"
 ];

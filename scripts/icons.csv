@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-signal-1,2,fa-light fa-signal-1,Signal 1,Light
-vest-patches,9,fa-duotone fa-thin fa-vest-patches,Vest Patches,Duotone Thin
-shield-heart,0,fa-solid fa-shield-heart,Shield Heart,Solid
-bed,23,fa-sharp-duotone fa-light fa-bed,Bed,Sharp Duotone Light
-waveform,20,fa-sharp fa-regular fa-waveform,Waveform,Sharp Regular
-temperature-hot,22,fa-sharp fa-thin fa-temperature-hot,Temperature Hot,Sharp Thin
-cricket,23,fa-sharp-duotone fa-light fa-cricket,Cricket,Sharp Duotone Light
-face-shaking-horizontal,7,fa-duotone fa-light fa-face-shaking-horizontal,Face Shaking Horizontal,Duotone Light
-tally-4,21,fa-sharp fa-solid fa-tally-4,Tally 4,Sharp Solid
 chart-mixed-up-circle-dollar,20,fa-sharp fa-regular fa-chart-mixed-up-circle-dollar,Chart Mixed Up Circle Dollar,Sharp Regular
 border-none,20,fa-sharp fa-regular fa-border-none,Border None,Sharp Regular
 rug,0,fa-solid fa-rug,Rug,Solid

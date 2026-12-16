@@ -8234,5 +8234,14 @@ window.FA_PUBLISHED = [
 "circle:20",
 "money-bill:34",
 "square-hryvnia:20",
-"utility-can:1"
+"utility-can:1",
+"font-case:34",
+"square-d:24",
+"droplet-plus:23",
+"flower-daffodil:19",
+"french-fries:24",
+"egg-fried:20",
+"plug-circle-xmark:22",
+"cheese:26",
+"ruler-horizontal:6"
 ];

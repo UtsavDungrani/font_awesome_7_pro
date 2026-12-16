@@ -8396,5 +8396,14 @@ window.FA_PUBLISHED = [
 "lotus:3",
 "text-width:0",
 "lock-keyhole-open:20",
-"volcano:0"
+"volcano:0",
+"utility-pole-double:6",
+"layer-group-plus:0",
+"person-circle-xmark:24",
+"star-half:17",
+"book-medical:3",
+"comment-dots:12",
+"feather:6",
+"arrow-from-left:0",
+"wheelchair-alt:24"
 ];

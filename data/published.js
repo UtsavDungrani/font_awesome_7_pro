@@ -8216,5 +8216,14 @@ window.FA_PUBLISHED = [
 "truck-monster:3",
 "hand-heart:3",
 "boxing-glove:25",
-"feed:3"
+"feed:3",
+"4:6",
+"disc-drive:22",
+"clover:21",
+"arrow-from-right:2",
+"manhole:24",
+"user-chef-hair-long:20",
+"house-chimney-blank:19",
+"credit-card-blank:19",
+"person-circle-question:2"
 ];

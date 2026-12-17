@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-trash-can-arrow-up,6,fa-duotone fa-trash-can-arrow-up,Trash Can Arrow Up,Duotone Solid
-rug,3,fa-thin fa-rug,Rug,Thin
-square-cent,22,fa-sharp fa-thin fa-square-cent,Square Cent,Sharp Thin
-power-off,2,fa-light fa-power-off,Power Off,Light
-gauge-min,7,fa-duotone fa-light fa-gauge-min,Gauge Min,Duotone Light
-person-dress-burst,21,fa-sharp fa-solid fa-person-dress-burst,Person Dress Burst,Sharp Solid
-sword,23,fa-sharp-duotone fa-light fa-sword,Sword,Sharp Duotone Light
-filter-list,20,fa-sharp fa-regular fa-filter-list,Filter List,Sharp Regular
-traffic-light-stop,26,fa-sharp-duotone fa-thin fa-traffic-light-stop,Traffic Light Stop,Sharp Duotone Thin
 gauge-circle-minus,19,fa-sharp fa-light fa-gauge-circle-minus,Gauge Circle Minus,Sharp Light
 tents,20,fa-sharp fa-regular fa-tents,Tents,Sharp Regular
 paw-alt,0,fa-solid fa-paw-alt,Paw Alt,Solid

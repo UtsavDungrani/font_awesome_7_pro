@@ -8441,5 +8441,14 @@ window.FA_PUBLISHED = [
 "people-carry:25",
 "dong-sign:2",
 "lacrosse-stick-ball:23",
-"thumb-tack:1"
+"thumb-tack:1",
+"trash-can-arrow-up:6",
+"rug:3",
+"square-cent:22",
+"power-off:2",
+"gauge-min:7",
+"person-dress-burst:21",
+"sword:23",
+"filter-list:20",
+"traffic-light-stop:26"
 ];

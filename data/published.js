@@ -8513,5 +8513,14 @@ window.FA_PUBLISHED = [
 "hammer:26",
 "w:0",
 "chart-bullet:21",
-"shield-heart:3"
+"shield-heart:3",
+"hand-back-point-ribbon:6",
+"cog:3",
+"square-guarani:6",
+"key-skeleton:19",
+"money-bills:26",
+"folder:24",
+"sunset:9",
+"table-picnic:0",
+"microphone-alt-slash:0"
 ];

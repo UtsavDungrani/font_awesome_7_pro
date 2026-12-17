@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-paint-brush-alt,23,fa-sharp-duotone fa-light fa-paint-brush-alt,Paint Brush Alt,Sharp Duotone Light
-coin-front,9,fa-duotone fa-thin fa-coin-front,Coin Front,Duotone Thin
-gamepad,0,fa-solid fa-gamepad,Gamepad,Solid
-face-scream,6,fa-duotone fa-face-scream,Face Scream,Duotone Solid
-down-long,3,fa-thin fa-down-long,Down Long,Thin
-onion,22,fa-sharp fa-thin fa-onion,Onion,Sharp Thin
-cloud-snow,7,fa-duotone fa-light fa-cloud-snow,Cloud Snow,Duotone Light
-video-arrow-down-left,21,fa-sharp fa-solid fa-video-arrow-down-left,Video Arrow Down Left,Sharp Solid
-tomato,1,fa-regular fa-tomato,Tomato,Regular
 flag-checkered,8,fa-duotone fa-regular fa-flag-checkered,Flag Checkered,Duotone Regular
 cloud-showers-heavy,8,fa-duotone fa-regular fa-cloud-showers-heavy,Cloud Showers Heavy,Duotone Regular
 square,18,fa-pixel fa-regular fa-square,Square,Pixel Regular

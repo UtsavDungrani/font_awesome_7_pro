@@ -8459,5 +8459,14 @@ window.FA_PUBLISHED = [
 "signal-stream:23",
 "viruses:8",
 "ice-cream:25",
-"exclamation-square:25"
+"exclamation-square:25",
+"paint-brush-alt:23",
+"coin-front:9",
+"gamepad:0",
+"face-scream:6",
+"down-long:3",
+"onion:22",
+"cloud-snow:7",
+"video-arrow-down-left:21",
+"tomato:1"
 ];

@@ -8486,5 +8486,14 @@ window.FA_PUBLISHED = [
 "hands-bound:2",
 "k:19",
 "user-hoodie:25",
-"filter-circle-xmark:7"
+"filter-circle-xmark:7",
+"nfc-magnifying-glass:25",
+"angle-down:21",
+"forward:36",
+"steering-wheel:7",
+"rss-square:22",
+"table-cells-split:21",
+"rectangle-history-circle-user:6",
+"check-square:9",
+"burrito:26"
 ];

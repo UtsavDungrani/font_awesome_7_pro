@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-nfc-magnifying-glass,25,fa-sharp-duotone fa-solid fa-nfc-magnifying-glass,Nfc Magnifying Glass,Sharp Duotone Solid
-angle-down,21,fa-sharp fa-solid fa-angle-down,Angle Down,Sharp Solid
-forward,36,fa-whiteboard fa-semibold fa-forward,Forward,Whiteboard Semibold
-steering-wheel,7,fa-duotone fa-light fa-steering-wheel,Steering Wheel,Duotone Light
-rss-square,22,fa-sharp fa-thin fa-rss-square,Rss Square,Sharp Thin
-table-cells-split,21,fa-sharp fa-solid fa-table-cells-split,Table Cells Split,Sharp Solid
-rectangle-history-circle-user,6,fa-duotone fa-rectangle-history-circle-user,Rectangle History Circle User,Duotone Solid
-check-square,9,fa-duotone fa-thin fa-check-square,Check Square,Duotone Thin
-burrito,26,fa-sharp-duotone fa-thin fa-burrito,Burrito,Sharp Duotone Thin
 slash-forward,0,fa-solid fa-slash-forward,Slash Forward,Solid
 cowbell-circle-plus,8,fa-duotone fa-regular fa-cowbell-circle-plus,Cowbell Circle Plus,Duotone Regular
 chess-rook-alt,3,fa-thin fa-chess-rook-alt,Chess Rook Alt,Thin

@@ -8423,5 +8423,14 @@ window.FA_PUBLISHED = [
 "temperature-hot:22",
 "cricket:23",
 "face-shaking-horizontal:7",
-"tally-4:21"
+"tally-4:21",
+"chart-mixed-up-circle-dollar:20",
+"border-none:20",
+"rug:0",
+"circle-user-circle-user:24",
+"align-slash:8",
+"hand-love:0",
+"image-circle-xmark:21",
+"school-circle-check:24",
+"lips:19"
 ];

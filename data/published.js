@@ -8477,5 +8477,14 @@ window.FA_PUBLISHED = [
 "crab:23",
 "share-alt:29",
 "signapore-dollar-sign:21",
-"triple-chevrons-down:21"
+"triple-chevrons-down:21",
+"copy:0",
+"laptop-slash:20",
+"computer-mouse-scrollwheel:1",
+"grate-droplet:8",
+"shield-times:7",
+"hands-bound:2",
+"k:19",
+"user-hoodie:25",
+"filter-circle-xmark:7"
 ];

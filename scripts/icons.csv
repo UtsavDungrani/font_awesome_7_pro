@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-copy,0,fa-solid fa-copy,Copy,Solid
-laptop-slash,20,fa-sharp fa-regular fa-laptop-slash,Laptop Slash,Sharp Regular
-computer-mouse-scrollwheel,1,fa-regular fa-computer-mouse-scrollwheel,Computer Mouse Scrollwheel,Regular
-grate-droplet,8,fa-duotone fa-regular fa-grate-droplet,Grate Droplet,Duotone Regular
-shield-times,7,fa-duotone fa-light fa-shield-times,Shield Times,Duotone Light
-hands-bound,2,fa-light fa-hands-bound,Hands Bound,Light
-k,19,fa-sharp fa-light fa-k,K,Sharp Light
-user-hoodie,25,fa-sharp-duotone fa-solid fa-user-hoodie,User Hoodie,Sharp Duotone Solid
-filter-circle-xmark,7,fa-duotone fa-light fa-filter-circle-xmark,Filter Circle Xmark,Duotone Light
 nfc-magnifying-glass,25,fa-sharp-duotone fa-solid fa-nfc-magnifying-glass,Nfc Magnifying Glass,Sharp Duotone Solid
 angle-down,21,fa-sharp fa-solid fa-angle-down,Angle Down,Sharp Solid
 forward,36,fa-whiteboard fa-semibold fa-forward,Forward,Whiteboard Semibold

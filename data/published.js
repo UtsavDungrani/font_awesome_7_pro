@@ -8432,5 +8432,14 @@ window.FA_PUBLISHED = [
 "hand-love:0",
 "image-circle-xmark:21",
 "school-circle-check:24",
-"lips:19"
+"lips:19",
+"interrobang:2",
+"car-bus:24",
+"bridge-circle-xmark:19",
+"folder-check:19",
+"messages-question:1",
+"people-carry:25",
+"dong-sign:2",
+"lacrosse-stick-ball:23",
+"thumb-tack:1"
 ];

@@ -8450,5 +8450,14 @@ window.FA_PUBLISHED = [
 "person-dress-burst:21",
 "sword:23",
 "filter-list:20",
-"traffic-light-stop:26"
+"traffic-light-stop:26",
+"gauge-circle-minus:19",
+"tents:20",
+"paw-alt:0",
+"mobile-vibrate:1",
+"home:24",
+"signal-stream:23",
+"viruses:8",
+"ice-cream:25",
+"exclamation-square:25"
 ];

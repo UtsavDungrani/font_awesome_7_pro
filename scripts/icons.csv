@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-gauge-circle-minus,19,fa-sharp fa-light fa-gauge-circle-minus,Gauge Circle Minus,Sharp Light
-tents,20,fa-sharp fa-regular fa-tents,Tents,Sharp Regular
-paw-alt,0,fa-solid fa-paw-alt,Paw Alt,Solid
-mobile-vibrate,1,fa-regular fa-mobile-vibrate,Mobile Vibrate,Regular
-home,24,fa-sharp-duotone fa-regular fa-home,Home,Sharp Duotone Regular
-signal-stream,23,fa-sharp-duotone fa-light fa-signal-stream,Signal Stream,Sharp Duotone Light
-viruses,8,fa-duotone fa-regular fa-viruses,Viruses,Duotone Regular
-ice-cream,25,fa-sharp-duotone fa-solid fa-ice-cream,Ice Cream,Sharp Duotone Solid
-exclamation-square,25,fa-sharp-duotone fa-solid fa-exclamation-square,Exclamation Square,Sharp Duotone Solid
 paint-brush-alt,23,fa-sharp-duotone fa-light fa-paint-brush-alt,Paint Brush Alt,Sharp Duotone Light
 coin-front,9,fa-duotone fa-thin fa-coin-front,Coin Front,Duotone Thin
 gamepad,0,fa-solid fa-gamepad,Gamepad,Solid

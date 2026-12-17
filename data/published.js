@@ -8504,5 +8504,14 @@ window.FA_PUBLISHED = [
 "arrow-rotate-right-15:9",
 "snowplow:6",
 "excavator:7",
-"floppy-disk-circle-xmark:20"
+"floppy-disk-circle-xmark:20",
+"pager:23",
+"skull:0",
+"basket-shopping-plus:0",
+"road-barrier:1",
+"card-diamond:3",
+"hammer:26",
+"w:0",
+"chart-bullet:21",
+"shield-heart:3"
 ];

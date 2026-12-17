@@ -8495,5 +8495,14 @@ window.FA_PUBLISHED = [
 "table-cells-split:21",
 "rectangle-history-circle-user:6",
 "check-square:9",
-"burrito:26"
+"burrito:26",
+"slash-forward:0",
+"cowbell-circle-plus:8",
+"chess-rook-alt:3",
+"boxes-packing:9",
+"house-medical:8",
+"arrow-rotate-right-15:9",
+"snowplow:6",
+"excavator:7",
+"floppy-disk-circle-xmark:20"
 ];

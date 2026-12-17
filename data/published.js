@@ -8468,5 +8468,14 @@ window.FA_PUBLISHED = [
 "onion:22",
 "cloud-snow:7",
 "video-arrow-down-left:21",
-"tomato:1"
+"tomato:1",
+"flag-checkered:8",
+"cloud-showers-heavy:8",
+"square:18",
+"fan:23",
+"u-turn:8",
+"crab:23",
+"share-alt:29",
+"signapore-dollar-sign:21",
+"triple-chevrons-down:21"
 ];

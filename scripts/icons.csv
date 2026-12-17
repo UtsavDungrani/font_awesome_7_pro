@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-flag-checkered,8,fa-duotone fa-regular fa-flag-checkered,Flag Checkered,Duotone Regular
-cloud-showers-heavy,8,fa-duotone fa-regular fa-cloud-showers-heavy,Cloud Showers Heavy,Duotone Regular
-square,18,fa-pixel fa-regular fa-square,Square,Pixel Regular
-fan,23,fa-sharp-duotone fa-light fa-fan,Fan,Sharp Duotone Light
-u-turn,8,fa-duotone fa-regular fa-u-turn,U Turn,Duotone Regular
-crab,23,fa-sharp-duotone fa-light fa-crab,Crab,Sharp Duotone Light
-share-alt,29,fa-slab-press fa-regular fa-share-alt,Share Alt,Slab Press Regular
-signapore-dollar-sign,21,fa-sharp fa-solid fa-signapore-dollar-sign,Signapore Dollar Sign,Sharp Solid
-triple-chevrons-down,21,fa-sharp fa-solid fa-triple-chevrons-down,Triple Chevrons Down,Sharp Solid
 copy,0,fa-solid fa-copy,Copy,Solid
 laptop-slash,20,fa-sharp fa-regular fa-laptop-slash,Laptop Slash,Sharp Regular
 computer-mouse-scrollwheel,1,fa-regular fa-computer-mouse-scrollwheel,Computer Mouse Scrollwheel,Regular

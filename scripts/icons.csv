@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-down-left,0,fa-solid fa-circle-down-left,Circle Down Left,Solid
-info,26,fa-sharp-duotone fa-thin fa-info,Info,Sharp Duotone Thin
-caret-down,26,fa-sharp-duotone fa-thin fa-caret-down,Caret Down,Sharp Duotone Thin
-poker-chip,6,fa-duotone fa-poker-chip,Poker Chip,Duotone Solid
-dumbbell,19,fa-sharp fa-light fa-dumbbell,Dumbbell,Sharp Light
-table-columns-remove-before,1,fa-regular fa-table-columns-remove-before,Table Columns Remove Before,Regular
-comment-medical,19,fa-sharp fa-light fa-comment-medical,Comment Medical,Sharp Light
-seat,22,fa-sharp fa-thin fa-seat,Seat,Sharp Thin
-gopuram,7,fa-duotone fa-light fa-gopuram,Gopuram,Duotone Light
 home,7,fa-duotone fa-light fa-home,Home,Duotone Light
 cannabis,3,fa-thin fa-cannabis,Cannabis,Thin
 lips,21,fa-sharp fa-solid fa-lips,Lips,Sharp Solid

@@ -8567,5 +8567,14 @@ window.FA_PUBLISHED = [
 "person-basketball:24",
 "user-hat-tie-magnifying-glass:23",
 "hand-holding-dollar:7",
-"avocado:7"
+"avocado:7",
+"circle-down-left:0",
+"info:26",
+"caret-down:26",
+"poker-chip:6",
+"dumbbell:19",
+"table-columns-remove-before:1",
+"comment-medical:19",
+"seat:22",
+"gopuram:7"
 ];

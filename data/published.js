@@ -8540,5 +8540,14 @@ window.FA_PUBLISHED = [
 "closed-captioning-slash:1",
 "analytics:20",
 "draw-circle:3",
-"face-frown:24"
+"face-frown:24",
+"stocking:24",
+"circle-r:7",
+"weight-hanging:8",
+"line-columns:19",
+"tablet-android-alt:22",
+"otter:26",
+"siren-on:1",
+"cabin:20",
+"leaf:33"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-stocking,24,fa-sharp-duotone fa-regular fa-stocking,Stocking,Sharp Duotone Regular
-circle-r,7,fa-duotone fa-light fa-circle-r,Circle R,Duotone Light
-weight-hanging,8,fa-duotone fa-regular fa-weight-hanging,Weight Hanging,Duotone Regular
-line-columns,19,fa-sharp fa-light fa-line-columns,Line Columns,Sharp Light
-tablet-android-alt,22,fa-sharp fa-thin fa-tablet-android-alt,Tablet Android Alt,Sharp Thin
-otter,26,fa-sharp-duotone fa-thin fa-otter,Otter,Sharp Duotone Thin
-siren-on,1,fa-regular fa-siren-on,Siren On,Regular
-cabin,20,fa-sharp fa-regular fa-cabin,Cabin,Sharp Regular
-leaf,33,fa-utility-duo fa-semibold fa-leaf,Leaf,Utility Duo Semibold
 cutlery,5,fa-chisel fa-regular fa-cutlery,Cutlery,Chisel Regular
 scanner,1,fa-regular fa-scanner,Scanner,Regular
 racquet,26,fa-sharp-duotone fa-thin fa-racquet,Racquet,Sharp Duotone Thin

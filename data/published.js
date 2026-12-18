@@ -8558,5 +8558,14 @@ window.FA_PUBLISHED = [
 "message-dot:8",
 "file-plus:24",
 "cash-register:6",
-"heart-circle-check:19"
+"heart-circle-check:19",
+"user-police-tie:2",
+"bell-ring:36",
+"peso-sign:19",
+"candy-corn:7",
+"user-question:8",
+"person-basketball:24",
+"user-hat-tie-magnifying-glass:23",
+"hand-holding-dollar:7",
+"avocado:7"
 ];

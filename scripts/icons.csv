@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-up-small-big,22,fa-sharp fa-thin fa-arrow-up-small-big,Arrow Up Small Big,Sharp Thin
-bahai,26,fa-sharp-duotone fa-thin fa-bahai,Bahai,Sharp Duotone Thin
-pear,23,fa-sharp-duotone fa-light fa-pear,Pear,Sharp Duotone Light
-robot-astromech,19,fa-sharp fa-light fa-robot-astromech,Robot Astromech,Sharp Light
-pro,26,fa-sharp-duotone fa-thin fa-pro,Pro,Sharp Duotone Thin
-signal-stream,3,fa-thin fa-signal-stream,Signal Stream,Thin
-check-circle,3,fa-thin fa-check-circle,Check Circle,Thin
-power-off,1,fa-regular fa-power-off,Power Off,Regular
-code-compare,2,fa-light fa-code-compare,Code Compare,Light
 book-font,19,fa-sharp fa-light fa-book-font,Book Font,Sharp Light
 capsules,0,fa-solid fa-capsules,Capsules,Solid
 truck-arrow-right,21,fa-sharp fa-solid fa-truck-arrow-right,Truck Arrow Right,Sharp Solid

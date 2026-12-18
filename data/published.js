@@ -8585,5 +8585,14 @@ window.FA_PUBLISHED = [
 "layer-group-minus:2",
 "file-code:7",
 "signal-alt-3:25",
-"user-music:1"
+"user-music:1",
+"arrow-up-small-big:22",
+"bahai:26",
+"pear:23",
+"robot-astromech:19",
+"pro:26",
+"signal-stream:3",
+"check-circle:3",
+"power-off:1",
+"code-compare:2"
 ];

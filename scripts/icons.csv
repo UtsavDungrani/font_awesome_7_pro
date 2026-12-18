@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-mace,2,fa-light fa-mace,Mace,Light
-circle-equals,2,fa-light fa-circle-equals,Circle Equals,Light
-tricycle-adult,2,fa-light fa-tricycle-adult,Tricycle Adult,Light
-memo-circle-info,0,fa-solid fa-memo-circle-info,Memo Circle Info,Solid
-circle-trash,24,fa-sharp-duotone fa-regular fa-circle-trash,Circle Trash,Sharp Duotone Regular
-rectangle-tall,25,fa-sharp-duotone fa-solid fa-rectangle-tall,Rectangle Tall,Sharp Duotone Solid
-van,26,fa-sharp-duotone fa-thin fa-van,Van,Sharp Duotone Thin
-squirrel,2,fa-light fa-squirrel,Squirrel,Light
-ideal,4,fa-brands fa-ideal,Ideal,Brands
 betamax,1,fa-regular fa-betamax,Betamax,Regular
 fence,3,fa-thin fa-fence,Fence,Thin
 waves-sine,21,fa-sharp fa-solid fa-waves-sine,Waves Sine,Sharp Solid

@@ -8522,5 +8522,14 @@ window.FA_PUBLISHED = [
 "folder:24",
 "sunset:9",
 "table-picnic:0",
-"microphone-alt-slash:0"
+"microphone-alt-slash:0",
+"mace:2",
+"circle-equals:2",
+"tricycle-adult:2",
+"memo-circle-info:0",
+"circle-trash:24",
+"rectangle-tall:25",
+"van:26",
+"squirrel:2",
+"ideal:4"
 ];

@@ -8549,5 +8549,14 @@ window.FA_PUBLISHED = [
 "otter:26",
 "siren-on:1",
 "cabin:20",
-"leaf:33"
+"leaf:33",
+"cutlery:5",
+"scanner:1",
+"racquet:26",
+"calendar-circle-plus:26",
+"balance-scale:1",
+"message-dot:8",
+"file-plus:24",
+"cash-register:6",
+"heart-circle-check:19"
 ];

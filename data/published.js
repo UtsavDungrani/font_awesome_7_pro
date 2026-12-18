@@ -8531,5 +8531,14 @@ window.FA_PUBLISHED = [
 "rectangle-tall:25",
 "van:26",
 "squirrel:2",
-"ideal:4"
+"ideal:4",
+"betamax:1",
+"fence:3",
+"waves-sine:21",
+"person-falling-burst:2",
+"chopsticks:24",
+"closed-captioning-slash:1",
+"analytics:20",
+"draw-circle:3",
+"face-frown:24"
 ];

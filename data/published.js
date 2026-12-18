@@ -8576,5 +8576,14 @@ window.FA_PUBLISHED = [
 "table-columns-remove-before:1",
 "comment-medical:19",
 "seat:22",
-"gopuram:7"
+"gopuram:7",
+"home:7",
+"cannabis:3",
+"lips:21",
+"angle:20",
+"code-pull-request-closed:24",
+"layer-group-minus:2",
+"file-code:7",
+"signal-alt-3:25",
+"user-music:1"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-home,7,fa-duotone fa-light fa-home,Home,Duotone Light
-cannabis,3,fa-thin fa-cannabis,Cannabis,Thin
-lips,21,fa-sharp fa-solid fa-lips,Lips,Sharp Solid
-angle,20,fa-sharp fa-regular fa-angle,Angle,Sharp Regular
-code-pull-request-closed,24,fa-sharp-duotone fa-regular fa-code-pull-request-closed,Code Pull Request Closed,Sharp Duotone Regular
-layer-group-minus,2,fa-light fa-layer-group-minus,Layer Group Minus,Light
-file-code,7,fa-duotone fa-light fa-file-code,File Code,Duotone Light
-signal-alt-3,25,fa-sharp-duotone fa-solid fa-signal-alt-3,Signal Alt 3,Sharp Duotone Solid
-user-music,1,fa-regular fa-user-music,User Music,Regular
 arrow-up-small-big,22,fa-sharp fa-thin fa-arrow-up-small-big,Arrow Up Small Big,Sharp Thin
 bahai,26,fa-sharp-duotone fa-thin fa-bahai,Bahai,Sharp Duotone Thin
 pear,23,fa-sharp-duotone fa-light fa-pear,Pear,Sharp Duotone Light

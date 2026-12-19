@@ -8639,5 +8639,14 @@ window.FA_PUBLISHED = [
 "wind-circle-exclamation:22",
 "e:23",
 "phone-arrow-up:2",
-"horseshoe:9"
+"horseshoe:9",
+"globe-pointer:25",
+"columns-3:21",
+"square-turkish-lira:2",
+"location-minus:6",
+"file-prescription:9",
+"border-all:24",
+"moon:32",
+"image-circle-xmark:26",
+"face-nauseated:24"
 ];

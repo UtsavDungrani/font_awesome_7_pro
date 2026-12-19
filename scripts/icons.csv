@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-globe-pointer,25,fa-sharp-duotone fa-solid fa-globe-pointer,Globe Pointer,Sharp Duotone Solid
-columns-3,21,fa-sharp fa-solid fa-columns-3,Columns 3,Sharp Solid
-square-turkish-lira,2,fa-light fa-square-turkish-lira,Square Turkish Lira,Light
-location-minus,6,fa-duotone fa-location-minus,Location Minus,Duotone Solid
-file-prescription,9,fa-duotone fa-thin fa-file-prescription,File Prescription,Duotone Thin
-border-all,24,fa-sharp-duotone fa-regular fa-border-all,Border All,Sharp Duotone Regular
-moon,32,fa-utility fa-semibold fa-moon,Moon,Utility Semibold
-image-circle-xmark,26,fa-sharp-duotone fa-thin fa-image-circle-xmark,Image Circle Xmark,Sharp Duotone Thin
-face-nauseated,24,fa-sharp-duotone fa-regular fa-face-nauseated,Face Nauseated,Sharp Duotone Regular
 video-arrow-down-left,24,fa-sharp-duotone fa-regular fa-video-arrow-down-left,Video Arrow Down Left,Sharp Duotone Regular
 brazilian-real-sign,0,fa-solid fa-brazilian-real-sign,Brazilian Real Sign,Solid
 jar,0,fa-solid fa-jar,Jar,Solid

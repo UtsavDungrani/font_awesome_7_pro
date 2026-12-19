@@ -8648,5 +8648,14 @@ window.FA_PUBLISHED = [
 "border-all:24",
 "moon:32",
 "image-circle-xmark:26",
-"face-nauseated:24"
+"face-nauseated:24",
+"video-arrow-down-left:24",
+"brazilian-real-sign:0",
+"jar:0",
+"angle-right:21",
+"comment-quote:3",
+"cedi-sign:9",
+"family-dress:0",
+"gift:8",
+"tooth:21"
 ];

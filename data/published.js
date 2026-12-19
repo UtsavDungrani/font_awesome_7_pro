@@ -8621,5 +8621,14 @@ window.FA_PUBLISHED = [
 "redo-alt:26",
 "sun:36",
 "calendar-minus:8",
-"table-cells-header-unlock:7"
+"table-cells-header-unlock:7",
+"industry-alt:3",
+"clock-two:6",
+"hashtag:8",
+"tags:7",
+"code-compare:23",
+"hands-holding-child:6",
+"snow-blowing:26",
+"carrot:3",
+"grapes:20"
 ];

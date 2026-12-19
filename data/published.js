@@ -8666,5 +8666,14 @@ window.FA_PUBLISHED = [
 "tablet-alt:9",
 "light-switch:1",
 "square-b:22",
-"arrow-up:36"
+"arrow-up:36",
+"bong:22",
+"money-bill-wave:28",
+"user-question:19",
+"hexagon-check:21",
+"comment-alt-times:20",
+"swap-arrows:25",
+"gamepad:23",
+"sort:18",
+"arrow-up-wide-short:13"
 ];

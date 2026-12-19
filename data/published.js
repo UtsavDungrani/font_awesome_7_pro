@@ -8675,5 +8675,14 @@ window.FA_PUBLISHED = [
 "swap-arrows:25",
 "gamepad:23",
 "sort:18",
-"arrow-up-wide-short:13"
+"arrow-up-wide-short:13",
+"minus:20",
+"phone-connection:24",
+"bowl-scoops:0",
+"pause:14",
+"glass-martini:25",
+"inboxes:1",
+"light-switch:23",
+"tent-arrow-down-to-line:1",
+"bowl-chopsticks:3"
 ];

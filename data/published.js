@@ -8702,5 +8702,14 @@ window.FA_PUBLISHED = [
 "remote:6",
 "times-to-slot:0",
 "bolt:28",
-"chart-scatter:0"
+"chart-scatter:0",
+"violin:6",
+"camera:31",
+"lightbulb-gear:26",
+"book-open-alt:7",
+"comments:14",
+"cog:13",
+"memory:21",
+"square-a:6",
+"banana:25"
 ];

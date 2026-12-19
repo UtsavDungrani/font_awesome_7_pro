@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-violin,6,fa-duotone fa-violin,Violin,Duotone Solid
-camera,31,fa-thumbprint fa-light fa-camera,Camera,Thumbprint Light
-lightbulb-gear,26,fa-sharp-duotone fa-thin fa-lightbulb-gear,Lightbulb Gear,Sharp Duotone Thin
-book-open-alt,7,fa-duotone fa-light fa-book-open-alt,Book Open Alt,Duotone Light
-comments,14,fa-jelly-fill fa-regular fa-comments,Comments,Jelly Fill Regular
-cog,13,fa-jelly-duo fa-regular fa-cog,Cog,Jelly Duo Regular
-memory,21,fa-sharp fa-solid fa-memory,Memory,Sharp Solid
-square-a,6,fa-duotone fa-square-a,Square A,Duotone Solid
-banana,25,fa-sharp-duotone fa-solid fa-banana,Banana,Sharp Duotone Solid
 objects-align-right,22,fa-sharp fa-thin fa-objects-align-right,Objects Align Right,Sharp Thin
 table-pivot,2,fa-light fa-table-pivot,Table Pivot,Light
 hand-back-point-left,25,fa-sharp-duotone fa-solid fa-hand-back-point-left,Hand Back Point Left,Sharp Duotone Solid

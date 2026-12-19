@@ -8657,5 +8657,14 @@ window.FA_PUBLISHED = [
 "cedi-sign:9",
 "family-dress:0",
 "gift:8",
-"tooth:21"
+"tooth:21",
+"flag-alt:7",
+"pig:1",
+"archway:26",
+"leaf-oak:8",
+"external-link-square:9",
+"tablet-alt:9",
+"light-switch:1",
+"square-b:22",
+"arrow-up:36"
 ];

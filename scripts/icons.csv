@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-flag-alt,7,fa-duotone fa-light fa-flag-alt,Flag Alt,Duotone Light
-pig,1,fa-regular fa-pig,Pig,Regular
-archway,26,fa-sharp-duotone fa-thin fa-archway,Archway,Sharp Duotone Thin
-leaf-oak,8,fa-duotone fa-regular fa-leaf-oak,Leaf Oak,Duotone Regular
-external-link-square,9,fa-duotone fa-thin fa-external-link-square,External Link Square,Duotone Thin
-tablet-alt,9,fa-duotone fa-thin fa-tablet-alt,Tablet Alt,Duotone Thin
-light-switch,1,fa-regular fa-light-switch,Light Switch,Regular
-square-b,22,fa-sharp fa-thin fa-square-b,Square B,Sharp Thin
-arrow-up,36,fa-whiteboard fa-semibold fa-arrow-up,Arrow Up,Whiteboard Semibold
 bong,22,fa-sharp fa-thin fa-bong,Bong,Sharp Thin
 money-bill-wave,28,fa-slab-duo fa-regular fa-money-bill-wave,Money Bill Wave,Slab Duo Regular
 user-question,19,fa-sharp fa-light fa-user-question,User Question,Sharp Light

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-compress-alt,0,fa-solid fa-compress-alt,Compress Alt,Solid
-cart-flatbed-empty,20,fa-sharp fa-regular fa-cart-flatbed-empty,Cart Flatbed Empty,Sharp Regular
-arrow-alt-right,7,fa-duotone fa-light fa-arrow-alt-right,Arrow Alt Right,Duotone Light
-tree,14,fa-jelly-fill fa-regular fa-tree,Tree,Jelly Fill Regular
-shuttle-space,6,fa-duotone fa-shuttle-space,Shuttle Space,Duotone Solid
-gif,0,fa-solid fa-gif,Gif,Solid
-couch,0,fa-solid fa-couch,Couch,Solid
-file-gif,19,fa-sharp fa-light fa-file-gif,File Gif,Sharp Light
-file-pdf,6,fa-duotone fa-file-pdf,File Pdf,Duotone Solid
 flatbread-stuffed,0,fa-solid fa-flatbread-stuffed,Flatbread Stuffed,Solid
 square,21,fa-sharp fa-solid fa-square,Square,Sharp Solid
 box-heart,21,fa-sharp fa-solid fa-box-heart,Box Heart,Sharp Solid

@@ -8684,5 +8684,14 @@ window.FA_PUBLISHED = [
 "inboxes:1",
 "light-switch:23",
 "tent-arrow-down-to-line:1",
-"bowl-chopsticks:3"
+"bowl-chopsticks:3",
+"compress-alt:0",
+"cart-flatbed-empty:20",
+"arrow-alt-right:7",
+"tree:14",
+"shuttle-space:6",
+"gif:0",
+"couch:0",
+"file-gif:19",
+"file-pdf:6"
 ];

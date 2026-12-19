@@ -8693,5 +8693,14 @@ window.FA_PUBLISHED = [
 "gif:0",
 "couch:0",
 "file-gif:19",
-"file-pdf:6"
+"file-pdf:6",
+"flatbread-stuffed:0",
+"square:21",
+"box-heart:21",
+"square-i:1",
+"file-invoice-dollar:6",
+"remote:6",
+"times-to-slot:0",
+"bolt:28",
+"chart-scatter:0"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-flatbread-stuffed,0,fa-solid fa-flatbread-stuffed,Flatbread Stuffed,Solid
-square,21,fa-sharp fa-solid fa-square,Square,Sharp Solid
-box-heart,21,fa-sharp fa-solid fa-box-heart,Box Heart,Sharp Solid
-square-i,1,fa-regular fa-square-i,Square I,Regular
-file-invoice-dollar,6,fa-duotone fa-file-invoice-dollar,File Invoice Dollar,Duotone Solid
-remote,6,fa-duotone fa-remote,Remote,Duotone Solid
-times-to-slot,0,fa-solid fa-times-to-slot,Times To Slot,Solid
-bolt,28,fa-slab-duo fa-regular fa-bolt,Bolt,Slab Duo Regular
-chart-scatter,0,fa-solid fa-chart-scatter,Chart Scatter,Solid
 violin,6,fa-duotone fa-violin,Violin,Duotone Solid
 camera,31,fa-thumbprint fa-light fa-camera,Camera,Thumbprint Light
 lightbulb-gear,26,fa-sharp-duotone fa-thin fa-lightbulb-gear,Lightbulb Gear,Sharp Duotone Thin

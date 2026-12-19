@@ -8603,5 +8603,14 @@ window.FA_PUBLISHED = [
 "user-doctor-hair-mullet:6",
 "home:35",
 "volume-high:24",
-"paw-claws:21"
+"paw-claws:21",
+"shredder:32",
+"union:9",
+"snowflake:3",
+"random:6",
+"timeline:23",
+"fire:25",
+"clock:31",
+"shield-minus:20",
+"person-dolly-empty:1"
 ];

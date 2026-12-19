@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-shredder,32,fa-utility fa-semibold fa-shredder,Shredder,Utility Semibold
-union,9,fa-duotone fa-thin fa-union,Union,Duotone Thin
-snowflake,3,fa-thin fa-snowflake,Snowflake,Thin
-random,6,fa-duotone fa-random,Random,Duotone Solid
-timeline,23,fa-sharp-duotone fa-light fa-timeline,Timeline,Sharp Duotone Light
-fire,25,fa-sharp-duotone fa-solid fa-fire,Fire,Sharp Duotone Solid
-clock,31,fa-thumbprint fa-light fa-clock,Clock,Thumbprint Light
-shield-minus,20,fa-sharp fa-regular fa-shield-minus,Shield Minus,Sharp Regular
-person-dolly-empty,1,fa-regular fa-person-dolly-empty,Person Dolly Empty,Regular
 calculator-alt,2,fa-light fa-calculator-alt,Calculator Alt,Light
 watermelon-slice,24,fa-sharp-duotone fa-regular fa-watermelon-slice,Watermelon Slice,Sharp Duotone Regular
 window-minimize,25,fa-sharp-duotone fa-solid fa-window-minimize,Window Minimize,Sharp Duotone Solid

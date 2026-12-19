@@ -8594,5 +8594,14 @@ window.FA_PUBLISHED = [
 "signal-stream:3",
 "check-circle:3",
 "power-off:1",
-"code-compare:2"
+"code-compare:2",
+"book-font:19",
+"capsules:0",
+"truck-arrow-right:21",
+"house-night:1",
+"face-anguished:20",
+"user-doctor-hair-mullet:6",
+"home:35",
+"volume-high:24",
+"paw-claws:21"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-book-font,19,fa-sharp fa-light fa-book-font,Book Font,Sharp Light
-capsules,0,fa-solid fa-capsules,Capsules,Solid
-truck-arrow-right,21,fa-sharp fa-solid fa-truck-arrow-right,Truck Arrow Right,Sharp Solid
-house-night,1,fa-regular fa-house-night,House Night,Regular
-face-anguished,20,fa-sharp fa-regular fa-face-anguished,Face Anguished,Sharp Regular
-user-doctor-hair-mullet,6,fa-duotone fa-user-doctor-hair-mullet,User Doctor Hair Mullet,Duotone Solid
-home,35,fa-vellum fa-solid fa-home,Home,Vellum Solid
-volume-high,24,fa-sharp-duotone fa-regular fa-volume-high,Volume High,Sharp Duotone Regular
-paw-claws,21,fa-sharp fa-solid fa-paw-claws,Paw Claws,Sharp Solid
 shredder,32,fa-utility fa-semibold fa-shredder,Shredder,Utility Semibold
 union,9,fa-duotone fa-thin fa-union,Union,Duotone Thin
 snowflake,3,fa-thin fa-snowflake,Snowflake,Thin

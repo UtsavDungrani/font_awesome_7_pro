@@ -8630,5 +8630,14 @@ window.FA_PUBLISHED = [
 "hands-holding-child:6",
 "snow-blowing:26",
 "carrot:3",
-"grapes:20"
+"grapes:20",
+"file-slash:24",
+"tent-arrow-left-right:26",
+"face-disguise:7",
+"cutlery:1",
+"hammer-crash:8",
+"wind-circle-exclamation:22",
+"e:23",
+"phone-arrow-up:2",
+"horseshoe:9"
 ];

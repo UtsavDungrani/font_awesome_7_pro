@@ -8612,5 +8612,14 @@ window.FA_PUBLISHED = [
 "fire:25",
 "clock:31",
 "shield-minus:20",
-"person-dolly-empty:1"
+"person-dolly-empty:1",
+"calculator-alt:2",
+"watermelon-slice:24",
+"window-minimize:25",
+"transporter-empty:3",
+"file-tex:7",
+"redo-alt:26",
+"sun:36",
+"calendar-minus:8",
+"table-cells-header-unlock:7"
 ];

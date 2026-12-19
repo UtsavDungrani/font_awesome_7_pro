@@ -8711,5 +8711,14 @@ window.FA_PUBLISHED = [
 "cog:13",
 "memory:21",
 "square-a:6",
-"banana:25"
+"banana:25",
+"objects-align-right:22",
+"table-pivot:2",
+"hand-back-point-left:25",
+"face-awesome:20",
+"object-ungroup:20",
+"header:24",
+"lightbulb-cfl:25",
+"robot-astromech:3",
+"comments-alt:20"
 ];

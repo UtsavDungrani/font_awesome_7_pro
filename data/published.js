@@ -8738,5 +8738,14 @@ window.FA_PUBLISHED = [
 "burger-glass:1",
 "floppy-disk:19",
 "joint:9",
-"sliders-up:26"
+"sliders-up:26",
+"globe:17",
+"first-aid:24",
+"sun:31",
+"car-tunnel:3",
+"square-dashed:9",
+"stroopwafel:9",
+"tree:22",
+"shrimp:20",
+"bag-shopping:5"
 ];

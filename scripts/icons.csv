@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand-middle-finger,6,fa-duotone fa-hand-middle-finger,Hand Middle Finger,Duotone Solid
-plane-lock,1,fa-regular fa-plane-lock,Plane Lock,Regular
-calendar-arrow-down,6,fa-duotone fa-calendar-arrow-down,Calendar Arrow Down,Duotone Solid
-square-brazilian-real,6,fa-duotone fa-square-brazilian-real,Square Brazilian Real,Duotone Solid
-wand-sparkles,2,fa-light fa-wand-sparkles,Wand Sparkles,Light
-burger-glass,1,fa-regular fa-burger-glass,Burger Glass,Regular
-floppy-disk,19,fa-sharp fa-light fa-floppy-disk,Floppy Disk,Sharp Light
-joint,9,fa-duotone fa-thin fa-joint,Joint,Duotone Thin
-sliders-up,26,fa-sharp-duotone fa-thin fa-sliders-up,Sliders Up,Sharp Duotone Thin
 globe,17,fa-notdog-duo fa-solid fa-globe,Globe,Notdog Duo Solid
 first-aid,24,fa-sharp-duotone fa-regular fa-first-aid,First Aid,Sharp Duotone Regular
 sun,31,fa-thumbprint fa-light fa-sun,Sun,Thumbprint Light

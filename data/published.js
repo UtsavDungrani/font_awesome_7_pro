@@ -8729,5 +8729,14 @@ window.FA_PUBLISHED = [
 "cart-circle-arrow-down:1",
 "face-smiling-hands:22",
 "champagne-glasses:22",
-"cart-minus:8"
+"cart-minus:8",
+"hand-middle-finger:6",
+"plane-lock:1",
+"calendar-arrow-down:6",
+"square-brazilian-real:6",
+"wand-sparkles:2",
+"burger-glass:1",
+"floppy-disk:19",
+"joint:9",
+"sliders-up:26"
 ];

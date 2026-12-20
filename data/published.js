@@ -8756,5 +8756,14 @@ window.FA_PUBLISHED = [
 "signal-1:24",
 "face-laugh:34",
 "fragile:9",
-"face-beam-hand-over-mouth:20"
+"face-beam-hand-over-mouth:20",
+"circle-n:24",
+"engine:1",
+"fill-drip:24",
+"info:23",
+"rocket-vertical:19",
+"boxes-packing:24",
+"user-lock:21",
+"tablet-android-alt:0",
+"circle-wifi-circle-wifi:24"
 ];

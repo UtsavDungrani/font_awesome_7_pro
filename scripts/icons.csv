@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-n,6,fa-duotone fa-n,N,Duotone Solid
-fist-raised,9,fa-duotone fa-thin fa-fist-raised,Fist Raised,Duotone Thin
-chevron-circle-left,22,fa-sharp fa-thin fa-chevron-circle-left,Chevron Circle Left,Sharp Thin
-gamepad,12,fa-jelly fa-regular fa-gamepad,Gamepad,Jelly Regular
-swords-laser,22,fa-sharp fa-thin fa-swords-laser,Swords Laser,Sharp Thin
-car-on,3,fa-thin fa-car-on,Car On,Thin
-gramophone,2,fa-light fa-gramophone,Gramophone,Light
-bell-exclamation,23,fa-sharp-duotone fa-light fa-bell-exclamation,Bell Exclamation,Sharp Duotone Light
-fish,1,fa-regular fa-fish,Fish,Regular
 mask-ventilator,26,fa-sharp-duotone fa-thin fa-mask-ventilator,Mask Ventilator,Sharp Duotone Thin
 hands-heart,22,fa-sharp fa-thin fa-hands-heart,Hands Heart,Sharp Thin
 computer-classic,6,fa-duotone fa-computer-classic,Computer Classic,Duotone Solid

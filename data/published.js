@@ -8810,5 +8810,14 @@ window.FA_PUBLISHED = [
 "chess-bishop:24",
 "rv:3",
 "circle-phone-hangup:8",
-"user-graduate:1"
+"user-graduate:1",
+"n:6",
+"fist-raised:9",
+"chevron-circle-left:22",
+"gamepad:12",
+"swords-laser:22",
+"car-on:3",
+"gramophone:2",
+"bell-exclamation:23",
+"fish:1"
 ];

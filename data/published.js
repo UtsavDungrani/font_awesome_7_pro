@@ -8747,5 +8747,14 @@ window.FA_PUBLISHED = [
 "stroopwafel:9",
 "tree:22",
 "shrimp:20",
-"bag-shopping:5"
+"bag-shopping:5",
+"bell-slash:2",
+"lock-a:2",
+"fire-alt:25",
+"cloud-arrow-up:21",
+"microphone-alt-slash:23",
+"signal-1:24",
+"face-laugh:34",
+"fragile:9",
+"face-beam-hand-over-mouth:20"
 ];

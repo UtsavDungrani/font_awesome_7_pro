@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-album-circle-plus,20,fa-sharp fa-regular fa-album-circle-plus,Album Circle Plus,Sharp Regular
-laptop-binary,8,fa-duotone fa-regular fa-laptop-binary,Laptop Binary,Duotone Regular
-bars-staggered,1,fa-regular fa-bars-staggered,Bars Staggered,Regular
-bee,7,fa-duotone fa-light fa-bee,Bee,Duotone Light
-duolingo,4,fa-brands fa-duolingo,Duolingo,Brands
-chess-bishop,24,fa-sharp-duotone fa-regular fa-chess-bishop,Chess Bishop,Sharp Duotone Regular
-rv,3,fa-thin fa-rv,Rv,Thin
-circle-phone-hangup,8,fa-duotone fa-regular fa-circle-phone-hangup,Circle Phone Hangup,Duotone Regular
-user-graduate,1,fa-regular fa-user-graduate,User Graduate,Regular
 n,6,fa-duotone fa-n,N,Duotone Solid
 fist-raised,9,fa-duotone fa-thin fa-fist-raised,Fist Raised,Duotone Thin
 chevron-circle-left,22,fa-sharp fa-thin fa-chevron-circle-left,Chevron Circle Left,Sharp Thin

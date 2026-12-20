@@ -8801,5 +8801,14 @@ window.FA_PUBLISHED = [
 "down-up:3",
 "link-simple:32",
 "arrows-repeat:21",
-"amp-guitar:0"
+"amp-guitar:0",
+"album-circle-plus:20",
+"laptop-binary:8",
+"bars-staggered:1",
+"bee:7",
+"duolingo:4",
+"chess-bishop:24",
+"rv:3",
+"circle-phone-hangup:8",
+"user-graduate:1"
 ];

@@ -8828,5 +8828,14 @@ window.FA_PUBLISHED = [
 "hand-holding-magic:21",
 "lock-hashtag:21",
 "car-on:24",
-"table-cells-lock:2"
+"table-cells-lock:2",
+"sack-dollar:19",
+"face-raised-eyebrow:20",
+"atlas:1",
+"file-heart:19",
+"circle-half:22",
+"filter-circle-dollar:24",
+"play-pause:36",
+"archive:12",
+"users:33"
 ];

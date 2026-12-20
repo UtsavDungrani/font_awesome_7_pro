@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-sack-dollar,19,fa-sharp fa-light fa-sack-dollar,Sack Dollar,Sharp Light
-face-raised-eyebrow,20,fa-sharp fa-regular fa-face-raised-eyebrow,Face Raised Eyebrow,Sharp Regular
-atlas,1,fa-regular fa-atlas,Atlas,Regular
-file-heart,19,fa-sharp fa-light fa-file-heart,File Heart,Sharp Light
-circle-half,22,fa-sharp fa-thin fa-circle-half,Circle Half,Sharp Thin
-filter-circle-dollar,24,fa-sharp-duotone fa-regular fa-filter-circle-dollar,Filter Circle Dollar,Sharp Duotone Regular
-play-pause,36,fa-whiteboard fa-semibold fa-play-pause,Play Pause,Whiteboard Semibold
-archive,12,fa-jelly fa-regular fa-archive,Archive,Jelly Regular
-users,33,fa-utility-duo fa-semibold fa-users,Users,Utility Duo Semibold
 map,24,fa-sharp-duotone fa-regular fa-map,Map,Sharp Duotone Regular
 note,0,fa-solid fa-note,Note,Solid
 circle-swedish-krona,20,fa-sharp fa-regular fa-circle-swedish-krona,Circle Swedish Krona,Sharp Regular

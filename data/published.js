@@ -8720,5 +8720,14 @@ window.FA_PUBLISHED = [
 "header:24",
 "lightbulb-cfl:25",
 "robot-astromech:3",
-"comments-alt:20"
+"comments-alt:20",
+"face-smile-hearts:3",
+"nfc:6",
+"rod-asclepius:22",
+"arrow-from-right:7",
+"signal-alt-slash:30",
+"cart-circle-arrow-down:1",
+"face-smiling-hands:22",
+"champagne-glasses:22",
+"cart-minus:8"
 ];

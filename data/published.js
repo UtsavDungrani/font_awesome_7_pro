@@ -8783,5 +8783,14 @@ window.FA_PUBLISHED = [
 "clothes-hanger:0",
 "external-link-square:8",
 "arrow-right-long-to-line:21",
-"paintbrush-slash:6"
+"paintbrush-slash:6",
+"circle-a:23",
+"file-caret-up:0",
+"square-ring:8",
+"hat-cowboy-side:9",
+"shower:6",
+"user-chef:7",
+"files:32",
+"square-1:25",
+"11ty:4"
 ];

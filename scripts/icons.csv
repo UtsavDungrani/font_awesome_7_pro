@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-a,23,fa-sharp-duotone fa-light fa-circle-a,Circle A,Sharp Duotone Light
-file-caret-up,0,fa-solid fa-file-caret-up,File Caret Up,Solid
-square-ring,8,fa-duotone fa-regular fa-square-ring,Square Ring,Duotone Regular
-hat-cowboy-side,9,fa-duotone fa-thin fa-hat-cowboy-side,Hat Cowboy Side,Duotone Thin
-shower,6,fa-duotone fa-shower,Shower,Duotone Solid
-user-chef,7,fa-duotone fa-light fa-user-chef,User Chef,Duotone Light
-files,32,fa-utility fa-semibold fa-files,Files,Utility Semibold
-square-1,25,fa-sharp-duotone fa-solid fa-square-1,Square 1,Sharp Duotone Solid
-11ty,4,fa-brands fa-11ty,11Ty,Brands
 square-indian-rupee,24,fa-sharp-duotone fa-regular fa-square-indian-rupee,Square Indian Rupee,Sharp Duotone Regular
 right-left-large,21,fa-sharp fa-solid fa-right-left-large,Right Left Large,Sharp Solid
 building-magnifying-glass,9,fa-duotone fa-thin fa-building-magnifying-glass,Building Magnifying Glass,Duotone Thin

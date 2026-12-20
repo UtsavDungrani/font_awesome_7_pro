@@ -8792,5 +8792,14 @@ window.FA_PUBLISHED = [
 "user-chef:7",
 "files:32",
 "square-1:25",
-"11ty:4"
+"11ty:4",
+"square-indian-rupee:24",
+"right-left-large:21",
+"building-magnifying-glass:9",
+"money-bill:32",
+"window-alt:26",
+"down-up:3",
+"link-simple:32",
+"arrows-repeat:21",
+"amp-guitar:0"
 ];

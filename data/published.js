@@ -8774,5 +8774,14 @@ window.FA_PUBLISHED = [
 "square-swedish-krona:22",
 "ski-boot-ski:2",
 "at:19",
-"face-clouds:9"
+"face-clouds:9",
+"spider:23",
+"circle-exclamation:19",
+"battery:8",
+"chain-horizontal:2",
+"dial-high:23",
+"clothes-hanger:0",
+"external-link-square:8",
+"arrow-right-long-to-line:21",
+"paintbrush-slash:6"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-fire-burner,3,fa-thin fa-fire-burner,Fire Burner,Thin
-code-pull-request-closed,0,fa-solid fa-code-pull-request-closed,Code Pull Request Closed,Solid
-balloons,6,fa-duotone fa-balloons,Balloons,Duotone Solid
-magnifying-glass-play,9,fa-duotone fa-thin fa-magnifying-glass-play,Magnifying Glass Play,Duotone Thin
-hourglass-clock,25,fa-sharp-duotone fa-solid fa-hourglass-clock,Hourglass Clock,Sharp Duotone Solid
-square-swedish-krona,22,fa-sharp fa-thin fa-square-swedish-krona,Square Swedish Krona,Sharp Thin
-ski-boot-ski,2,fa-light fa-ski-boot-ski,Ski Boot Ski,Light
-at,19,fa-sharp fa-light fa-at,At,Sharp Light
-face-clouds,9,fa-duotone fa-thin fa-face-clouds,Face Clouds,Duotone Thin
 spider,23,fa-sharp-duotone fa-light fa-spider,Spider,Sharp Duotone Light
 circle-exclamation,19,fa-sharp fa-light fa-circle-exclamation,Circle Exclamation,Sharp Light
 battery,8,fa-duotone fa-regular fa-battery,Battery,Duotone Regular

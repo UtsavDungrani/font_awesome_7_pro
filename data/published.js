@@ -8765,5 +8765,14 @@ window.FA_PUBLISHED = [
 "boxes-packing:24",
 "user-lock:21",
 "tablet-android-alt:0",
-"circle-wifi-circle-wifi:24"
+"circle-wifi-circle-wifi:24",
+"fire-burner:3",
+"code-pull-request-closed:0",
+"balloons:6",
+"magnifying-glass-play:9",
+"hourglass-clock:25",
+"square-swedish-krona:22",
+"ski-boot-ski:2",
+"at:19",
+"face-clouds:9"
 ];

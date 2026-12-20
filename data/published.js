@@ -8819,5 +8819,14 @@ window.FA_PUBLISHED = [
 "car-on:3",
 "gramophone:2",
 "bell-exclamation:23",
-"fish:1"
+"fish:1",
+"mask-ventilator:26",
+"hands-heart:22",
+"computer-classic:6",
+"bolt:9",
+"file-caret-up:2",
+"hand-holding-magic:21",
+"lock-hashtag:21",
+"car-on:24",
+"table-cells-lock:2"
 ];

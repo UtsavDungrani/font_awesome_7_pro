@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-person-through-window,1,fa-regular fa-person-through-window,Person Through Window,Regular
-file-tex,23,fa-sharp-duotone fa-light fa-file-tex,File Tex,Sharp Duotone Light
-mountain-sun,20,fa-sharp fa-regular fa-mountain-sun,Mountain Sun,Sharp Regular
-vault,1,fa-regular fa-vault,Vault,Regular
-cloud,18,fa-pixel fa-regular fa-cloud,Cloud,Pixel Regular
-person-soccer,22,fa-sharp fa-thin fa-person-soccer,Person Soccer,Sharp Thin
-dewpoint,2,fa-light fa-dewpoint,Dewpoint,Light
-pompebled,26,fa-sharp-duotone fa-thin fa-pompebled,Pompebled,Sharp Duotone Thin
-face-smile-relaxed,24,fa-sharp-duotone fa-regular fa-face-smile-relaxed,Face Smile Relaxed,Sharp Duotone Regular
 alt,1,fa-regular fa-alt,Alt,Regular
 gear-api,26,fa-sharp-duotone fa-thin fa-gear-api,Gear Api,Sharp Duotone Thin
 angle-right,24,fa-sharp-duotone fa-regular fa-angle-right,Angle Right,Sharp Duotone Regular

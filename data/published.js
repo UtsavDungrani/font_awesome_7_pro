@@ -8855,5 +8855,14 @@ window.FA_PUBLISHED = [
 "sliders-h-square:21",
 "cloud-snow:26",
 "square-australian-dollar:2",
-"malaysian-ringgit-sign:9"
+"malaysian-ringgit-sign:9",
+"person-through-window:1",
+"file-tex:23",
+"mountain-sun:20",
+"vault:1",
+"cloud:18",
+"person-soccer:22",
+"dewpoint:2",
+"pompebled:26",
+"face-smile-relaxed:24"
 ];

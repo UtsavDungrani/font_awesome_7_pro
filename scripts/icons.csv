@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-alt,1,fa-regular fa-alt,Alt,Regular
-gear-api,26,fa-sharp-duotone fa-thin fa-gear-api,Gear Api,Sharp Duotone Thin
-angle-right,24,fa-sharp-duotone fa-regular fa-angle-right,Angle Right,Sharp Duotone Regular
-film-stack,26,fa-sharp-duotone fa-thin fa-film-stack,Film Stack,Sharp Duotone Thin
-cut,29,fa-slab-press fa-regular fa-cut,Cut,Slab Press Regular
-face-flushed,3,fa-thin fa-face-flushed,Face Flushed,Thin
-om,24,fa-sharp-duotone fa-regular fa-om,Om,Sharp Duotone Regular
-circle-y,26,fa-sharp-duotone fa-thin fa-circle-y,Circle Y,Sharp Duotone Thin
-person-military-pointing,9,fa-duotone fa-thin fa-person-military-pointing,Person Military Pointing,Duotone Thin
 croissant,3,fa-thin fa-croissant,Croissant,Thin
 chess-rook-alt,0,fa-solid fa-chess-rook-alt,Chess Rook Alt,Solid
 gauge-max,9,fa-duotone fa-thin fa-gauge-max,Gauge Max,Duotone Thin

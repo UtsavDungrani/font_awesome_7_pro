@@ -8864,5 +8864,14 @@ window.FA_PUBLISHED = [
 "person-soccer:22",
 "dewpoint:2",
 "pompebled:26",
-"face-smile-relaxed:24"
+"face-smile-relaxed:24",
+"alt:1",
+"gear-api:26",
+"angle-right:24",
+"film-stack:26",
+"cut:29",
+"face-flushed:3",
+"om:24",
+"circle-y:26",
+"person-military-pointing:9"
 ];

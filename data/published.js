@@ -8909,5 +8909,14 @@ window.FA_PUBLISHED = [
 "conveyor-belt-empty:26",
 "binary-circle-check:24",
 "money-bill-trend-up:9",
-"transporter-1:19"
+"transporter-1:19",
+"square-v:6",
+"lungs:9",
+"square-half:26",
+"egg:19",
+"airplay-audio:8",
+"users-line:0",
+"cubes-stacked:9",
+"hand-holding-seedling:8",
+"battery-1:7"
 ];

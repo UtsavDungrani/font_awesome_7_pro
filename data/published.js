@@ -8900,5 +8900,14 @@ window.FA_PUBLISHED = [
 "arrow-left-long-to-line:20",
 "comment:28",
 "volume-high:19",
-"circle-house:24"
+"circle-house:24",
+"100:20",
+"square-bluesky:4",
+"square-ring:23",
+"video-slash:28",
+"face-meh-blank:20",
+"conveyor-belt-empty:26",
+"binary-circle-check:24",
+"money-bill-trend-up:9",
+"transporter-1:19"
 ];

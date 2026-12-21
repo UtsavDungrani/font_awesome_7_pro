@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-100,20,fa-sharp fa-regular fa-100,100,Sharp Regular
-square-bluesky,4,fa-brands fa-square-bluesky,Square Bluesky,Brands
-square-ring,23,fa-sharp-duotone fa-light fa-square-ring,Square Ring,Sharp Duotone Light
-video-slash,28,fa-slab-duo fa-regular fa-video-slash,Video Slash,Slab Duo Regular
-face-meh-blank,20,fa-sharp fa-regular fa-face-meh-blank,Face Meh Blank,Sharp Regular
-conveyor-belt-empty,26,fa-sharp-duotone fa-thin fa-conveyor-belt-empty,Conveyor Belt Empty,Sharp Duotone Thin
-binary-circle-check,24,fa-sharp-duotone fa-regular fa-binary-circle-check,Binary Circle Check,Sharp Duotone Regular
-money-bill-trend-up,9,fa-duotone fa-thin fa-money-bill-trend-up,Money Bill Trend Up,Duotone Thin
-transporter-1,19,fa-sharp fa-light fa-transporter-1,Transporter 1,Sharp Light
 square-v,6,fa-duotone fa-square-v,Square V,Duotone Solid
 lungs,9,fa-duotone fa-thin fa-lungs,Lungs,Duotone Thin
 square-half,26,fa-sharp-duotone fa-thin fa-square-half,Square Half,Sharp Duotone Thin

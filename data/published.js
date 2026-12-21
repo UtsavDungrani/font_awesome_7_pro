@@ -8846,5 +8846,14 @@ window.FA_PUBLISHED = [
 "ghost:34",
 "hard-drive:1",
 "squirrel:8",
-"file-arrow-down:20"
+"file-arrow-down:20",
+"camera-slash:26",
+"virus:3",
+"keyboard:19",
+"creative-commons-nc-jp:4",
+"tag:10",
+"sliders-h-square:21",
+"cloud-snow:26",
+"square-australian-dollar:2",
+"malaysian-ringgit-sign:9"
 ];

@@ -8873,5 +8873,14 @@ window.FA_PUBLISHED = [
 "face-flushed:3",
 "om:24",
 "circle-y:26",
-"person-military-pointing:9"
+"person-military-pointing:9",
+"croissant:3",
+"chess-rook-alt:0",
+"gauge-max:9",
+"camera-clock:23",
+"circle-baht:2",
+"chevron-square-right:22",
+"pinata:0",
+"wine-bottle:24",
+"phone-slash:7"
 ];

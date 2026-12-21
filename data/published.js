@@ -8882,5 +8882,14 @@ window.FA_PUBLISHED = [
 "chevron-square-right:22",
 "pinata:0",
 "wine-bottle:24",
-"phone-slash:7"
+"phone-slash:7",
+"battery-bolt:32",
+"kazoo:25",
+"head-side-heart:25",
+"block-quote:25",
+"bowl-rice:21",
+"indian-rupee:9",
+"mars-stroke:20",
+"circle-user:7",
+"usb-drive:21"
 ];

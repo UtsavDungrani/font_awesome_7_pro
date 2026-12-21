@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-battery-bolt,32,fa-utility fa-semibold fa-battery-bolt,Battery Bolt,Utility Semibold
-kazoo,25,fa-sharp-duotone fa-solid fa-kazoo,Kazoo,Sharp Duotone Solid
-head-side-heart,25,fa-sharp-duotone fa-solid fa-head-side-heart,Head Side Heart,Sharp Duotone Solid
-block-quote,25,fa-sharp-duotone fa-solid fa-block-quote,Block Quote,Sharp Duotone Solid
-bowl-rice,21,fa-sharp fa-solid fa-bowl-rice,Bowl Rice,Sharp Solid
-indian-rupee,9,fa-duotone fa-thin fa-indian-rupee,Indian Rupee,Duotone Thin
-mars-stroke,20,fa-sharp fa-regular fa-mars-stroke,Mars Stroke,Sharp Regular
-circle-user,7,fa-duotone fa-light fa-circle-user,Circle User,Duotone Light
-usb-drive,21,fa-sharp fa-solid fa-usb-drive,Usb Drive,Sharp Solid
 play-flip,23,fa-sharp-duotone fa-light fa-play-flip,Play Flip,Sharp Duotone Light
 anchor-circle-check,0,fa-solid fa-anchor-circle-check,Anchor Circle Check,Solid
 face-party,9,fa-duotone fa-thin fa-face-party,Face Party,Duotone Thin

@@ -8918,5 +8918,14 @@ window.FA_PUBLISHED = [
 "users-line:0",
 "cubes-stacked:9",
 "hand-holding-seedling:8",
-"battery-1:7"
+"battery-1:7",
+"try:8",
+"arrow-up-wide-short:20",
+"hand-point-up:8",
+"pen-line:32",
+"temperature-3:20",
+"building-circle-xmark:3",
+"globe-stand:26",
+"palette-boxes:0",
+"biking-mountain:3"
 ];

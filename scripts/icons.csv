@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-try,8,fa-duotone fa-regular fa-try,Try,Duotone Regular
-arrow-up-wide-short,20,fa-sharp fa-regular fa-arrow-up-wide-short,Arrow Up Wide Short,Sharp Regular
-hand-point-up,8,fa-duotone fa-regular fa-hand-point-up,Hand Point Up,Duotone Regular
-pen-line,32,fa-utility fa-semibold fa-pen-line,Pen Line,Utility Semibold
-temperature-3,20,fa-sharp fa-regular fa-temperature-3,Temperature 3,Sharp Regular
-building-circle-xmark,3,fa-thin fa-building-circle-xmark,Building Circle Xmark,Thin
-globe-stand,26,fa-sharp-duotone fa-thin fa-globe-stand,Globe Stand,Sharp Duotone Thin
-palette-boxes,0,fa-solid fa-palette-boxes,Palette Boxes,Solid
-biking-mountain,3,fa-thin fa-biking-mountain,Biking Mountain,Thin
 drum,25,fa-sharp-duotone fa-solid fa-drum,Drum,Sharp Duotone Solid
 phone-connection,0,fa-solid fa-phone-connection,Phone Connection,Solid
 clock-eleven-thirty,9,fa-duotone fa-thin fa-clock-eleven-thirty,Clock Eleven Thirty,Duotone Thin

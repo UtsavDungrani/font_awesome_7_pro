@@ -8891,5 +8891,14 @@ window.FA_PUBLISHED = [
 "indian-rupee:9",
 "mars-stroke:20",
 "circle-user:7",
-"usb-drive:21"
+"usb-drive:21",
+"play-flip:23",
+"anchor-circle-check:0",
+"face-party:9",
+"malaysian-ringgit-sign:7",
+"chevron-circle-left:21",
+"arrow-left-long-to-line:20",
+"comment:28",
+"volume-high:19",
+"circle-house:24"
 ];

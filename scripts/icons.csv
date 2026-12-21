@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-map,24,fa-sharp-duotone fa-regular fa-map,Map,Sharp Duotone Regular
-note,0,fa-solid fa-note,Note,Solid
-circle-swedish-krona,20,fa-sharp fa-regular fa-circle-swedish-krona,Circle Swedish Krona,Sharp Regular
-trowel-bricks,19,fa-sharp fa-light fa-trowel-bricks,Trowel Bricks,Sharp Light
-head-side-headphones,3,fa-thin fa-head-side-headphones,Head Side Headphones,Thin
-ghost,34,fa-utility-fill fa-semibold fa-ghost,Ghost,Utility Fill Semibold
-hard-drive,1,fa-regular fa-hard-drive,Hard Drive,Regular
-squirrel,8,fa-duotone fa-regular fa-squirrel,Squirrel,Duotone Regular
-file-arrow-down,20,fa-sharp fa-regular fa-file-arrow-down,File Arrow Down,Sharp Regular
 camera-slash,26,fa-sharp-duotone fa-thin fa-camera-slash,Camera Slash,Sharp Duotone Thin
 virus,3,fa-thin fa-virus,Virus,Thin
 keyboard,19,fa-sharp fa-light fa-keyboard,Keyboard,Sharp Light

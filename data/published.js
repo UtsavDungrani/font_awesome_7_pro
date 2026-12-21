@@ -8837,5 +8837,14 @@ window.FA_PUBLISHED = [
 "filter-circle-dollar:24",
 "play-pause:36",
 "archive:12",
-"users:33"
+"users:33",
+"map:24",
+"note:0",
+"circle-swedish-krona:20",
+"trowel-bricks:19",
+"head-side-headphones:3",
+"ghost:34",
+"hard-drive:1",
+"squirrel:8",
+"file-arrow-down:20"
 ];

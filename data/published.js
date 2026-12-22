@@ -8972,5 +8972,14 @@ window.FA_PUBLISHED = [
 "traffic-cone:19",
 "cloudversify:4",
 "file-mov:6",
-"arrow-down-to-line:27"
+"arrow-down-to-line:27",
+"fill:1",
+"shield-plus:2",
+"bars-progress:19",
+"try:20",
+"pi:9",
+"slider:24",
+"folder-arrow-down:24",
+"file-audio:21",
+"route-interstate:19"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-fill,1,fa-regular fa-fill,Fill,Regular
-shield-plus,2,fa-light fa-shield-plus,Shield Plus,Light
-bars-progress,19,fa-sharp fa-light fa-bars-progress,Bars Progress,Sharp Light
-try,20,fa-sharp fa-regular fa-try,Try,Sharp Regular
-pi,9,fa-duotone fa-thin fa-pi,Pi,Duotone Thin
-slider,24,fa-sharp-duotone fa-regular fa-slider,Slider,Sharp Duotone Regular
-folder-arrow-down,24,fa-sharp-duotone fa-regular fa-folder-arrow-down,Folder Arrow Down,Sharp Duotone Regular
-file-audio,21,fa-sharp fa-solid fa-file-audio,File Audio,Sharp Solid
-route-interstate,19,fa-sharp fa-light fa-route-interstate,Route Interstate,Sharp Light
 face-flushed,6,fa-duotone fa-face-flushed,Face Flushed,Duotone Solid
 qrcode,9,fa-duotone fa-thin fa-qrcode,Qrcode,Duotone Thin
 adjust,32,fa-utility fa-semibold fa-adjust,Adjust,Utility Semibold

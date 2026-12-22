@@ -8990,5 +8990,14 @@ window.FA_PUBLISHED = [
 "circle-cent:9",
 "mars-and-venus:22",
 "user-ninja:21",
-"link-simple:34"
+"link-simple:34",
+"hand:15",
+"integral:26",
+"mitten:23",
+"print-magnifying-glass:23",
+"arrow-trend-down:21",
+"ear-circle-checkmark:20",
+"face-grin:14",
+"square-8:21",
+"paperclip:6"
 ];

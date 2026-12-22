@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand,15,fa-mosaic fa-solid fa-hand,Hand,Mosaic Solid
-integral,26,fa-sharp-duotone fa-thin fa-integral,Integral,Sharp Duotone Thin
-mitten,23,fa-sharp-duotone fa-light fa-mitten,Mitten,Sharp Duotone Light
-print-magnifying-glass,23,fa-sharp-duotone fa-light fa-print-magnifying-glass,Print Magnifying Glass,Sharp Duotone Light
-arrow-trend-down,21,fa-sharp fa-solid fa-arrow-trend-down,Arrow Trend Down,Sharp Solid
-ear-circle-checkmark,20,fa-sharp fa-regular fa-ear-circle-checkmark,Ear Circle Checkmark,Sharp Regular
-face-grin,14,fa-jelly-fill fa-regular fa-face-grin,Face Grin,Jelly Fill Regular
-square-8,21,fa-sharp fa-solid fa-square-8,Square 8,Sharp Solid
-paperclip,6,fa-duotone fa-paperclip,Paperclip,Duotone Solid
 rectangle-tall,15,fa-mosaic fa-solid fa-rectangle-tall,Rectangle Tall,Mosaic Solid
 coffee-bean,23,fa-sharp-duotone fa-light fa-coffee-bean,Coffee Bean,Sharp Duotone Light
 square-lari,6,fa-duotone fa-square-lari,Square Lari,Duotone Solid

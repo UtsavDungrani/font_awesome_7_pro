@@ -8954,5 +8954,14 @@ window.FA_PUBLISHED = [
 "book-bookmark:25",
 "wardrobe:1",
 "folder-heart:22",
-"leo:24"
+"leo:24",
+"signal-4:21",
+"truck-field-un:24",
+"user-chef-hair-long:6",
+"blueberries:26",
+"hourglass:15",
+"building-ngo:19",
+"smoking:6",
+"plane-flying:6",
+"leaf-oak:0"
 ];

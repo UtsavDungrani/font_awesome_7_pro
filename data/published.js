@@ -8963,5 +8963,14 @@ window.FA_PUBLISHED = [
 "building-ngo:19",
 "smoking:6",
 "plane-flying:6",
-"leaf-oak:0"
+"leaf-oak:0",
+"passport:3",
+"arrows-to-dot:8",
+"house-chimney-window:0",
+"popsicle:23",
+"exchange-alt:21",
+"traffic-cone:19",
+"cloudversify:4",
+"file-mov:6",
+"arrow-down-to-line:27"
 ];

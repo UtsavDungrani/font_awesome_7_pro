@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-passport,3,fa-thin fa-passport,Passport,Thin
-arrows-to-dot,8,fa-duotone fa-regular fa-arrows-to-dot,Arrows To Dot,Duotone Regular
-house-chimney-window,0,fa-solid fa-house-chimney-window,House Chimney Window,Solid
-popsicle,23,fa-sharp-duotone fa-light fa-popsicle,Popsicle,Sharp Duotone Light
-exchange-alt,21,fa-sharp fa-solid fa-exchange-alt,Exchange Alt,Sharp Solid
-traffic-cone,19,fa-sharp fa-light fa-traffic-cone,Traffic Cone,Sharp Light
-cloudversify,4,fa-brands fa-cloudversify,Cloudversify,Brands
-file-mov,6,fa-duotone fa-file-mov,File Mov,Duotone Solid
-arrow-down-to-line,27,fa-slab fa-regular fa-arrow-down-to-line,Arrow Down To Line,Slab Regular
 fill,1,fa-regular fa-fill,Fill,Regular
 shield-plus,2,fa-light fa-shield-plus,Shield Plus,Light
 bars-progress,19,fa-sharp fa-light fa-bars-progress,Bars Progress,Sharp Light

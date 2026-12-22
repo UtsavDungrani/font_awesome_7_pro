@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-drum,25,fa-sharp-duotone fa-solid fa-drum,Drum,Sharp Duotone Solid
-phone-connection,0,fa-solid fa-phone-connection,Phone Connection,Solid
-clock-eleven-thirty,9,fa-duotone fa-thin fa-clock-eleven-thirty,Clock Eleven Thirty,Duotone Thin
-compass,1,fa-regular fa-compass,Compass,Regular
-gear-complex-code,25,fa-sharp-duotone fa-solid fa-gear-complex-code,Gear Complex Code,Sharp Duotone Solid
-gun,23,fa-sharp-duotone fa-light fa-gun,Gun,Sharp Duotone Light
-head-side-circuit,22,fa-sharp fa-thin fa-head-side-circuit,Head Side Circuit,Sharp Thin
-stamp,7,fa-duotone fa-light fa-stamp,Stamp,Duotone Light
-calendar-range,22,fa-sharp fa-thin fa-calendar-range,Calendar Range,Sharp Thin
 arrow-up-left-from-circle,19,fa-sharp fa-light fa-arrow-up-left-from-circle,Arrow Up Left From Circle,Sharp Light
 balance-scale-right,6,fa-duotone fa-balance-scale-right,Balance Scale Right,Duotone Solid
 people-pants,6,fa-duotone fa-people-pants,People Pants,Duotone Solid

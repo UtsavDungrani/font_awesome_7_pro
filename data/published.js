@@ -8927,5 +8927,14 @@ window.FA_PUBLISHED = [
 "building-circle-xmark:3",
 "globe-stand:26",
 "palette-boxes:0",
-"biking-mountain:3"
+"biking-mountain:3",
+"drum:25",
+"phone-connection:0",
+"clock-eleven-thirty:9",
+"compass:1",
+"gear-complex-code:25",
+"gun:23",
+"head-side-circuit:22",
+"stamp:7",
+"calendar-range:22"
 ];

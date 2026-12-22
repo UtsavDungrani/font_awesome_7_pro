@@ -8981,5 +8981,14 @@ window.FA_PUBLISHED = [
 "slider:24",
 "folder-arrow-down:24",
 "file-audio:21",
-"route-interstate:19"
+"route-interstate:19",
+"face-flushed:6",
+"qrcode:9",
+"adjust:32",
+"wifi-2:12",
+"arrow-right:1",
+"circle-cent:9",
+"mars-and-venus:22",
+"user-ninja:21",
+"link-simple:34"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-flushed,6,fa-duotone fa-face-flushed,Face Flushed,Duotone Solid
-qrcode,9,fa-duotone fa-thin fa-qrcode,Qrcode,Duotone Thin
-adjust,32,fa-utility fa-semibold fa-adjust,Adjust,Utility Semibold
-wifi-2,12,fa-jelly fa-regular fa-wifi-2,Wifi 2,Jelly Regular
-arrow-right,1,fa-regular fa-arrow-right,Arrow Right,Regular
-circle-cent,9,fa-duotone fa-thin fa-circle-cent,Circle Cent,Duotone Thin
-mars-and-venus,22,fa-sharp fa-thin fa-mars-and-venus,Mars And Venus,Sharp Thin
-user-ninja,21,fa-sharp fa-solid fa-user-ninja,User Ninja,Sharp Solid
-link-simple,34,fa-utility-fill fa-semibold fa-link-simple,Link Simple,Utility Fill Semibold
 hand,15,fa-mosaic fa-solid fa-hand,Hand,Mosaic Solid
 integral,26,fa-sharp-duotone fa-thin fa-integral,Integral,Sharp Duotone Thin
 mitten,23,fa-sharp-duotone fa-light fa-mitten,Mitten,Sharp Duotone Light

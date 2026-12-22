@@ -9008,5 +9008,14 @@ window.FA_PUBLISHED = [
 "pinterest:4",
 "block-brick-fire:26",
 "grid-vertical:0",
-"font:3"
+"font:3",
+"angle-double-left:21",
+"bed:30",
+"utility-pole:6",
+"flying-disc:20",
+"moon-cloud:6",
+"road-circle-exclamation:24",
+"file-png:25",
+"moon-waning-crescent:1",
+"tag:9"
 ];

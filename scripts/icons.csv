@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-angle-double-left,21,fa-sharp fa-solid fa-angle-double-left,Angle Double Left,Sharp Solid
-bed,30,fa-slab-press-duo fa-regular fa-bed,Bed,Slab Press Duo Regular
-utility-pole,6,fa-duotone fa-utility-pole,Utility Pole,Duotone Solid
-flying-disc,20,fa-sharp fa-regular fa-flying-disc,Flying Disc,Sharp Regular
-moon-cloud,6,fa-duotone fa-moon-cloud,Moon Cloud,Duotone Solid
-road-circle-exclamation,24,fa-sharp-duotone fa-regular fa-road-circle-exclamation,Road Circle Exclamation,Sharp Duotone Regular
-file-png,25,fa-sharp-duotone fa-solid fa-file-png,File Png,Sharp Duotone Solid
-moon-waning-crescent,1,fa-regular fa-moon-waning-crescent,Moon Waning Crescent,Regular
-tag,9,fa-duotone fa-thin fa-tag,Tag,Duotone Thin
 crutch,21,fa-sharp fa-solid fa-crutch,Crutch,Sharp Solid
 face-exhaling,22,fa-sharp fa-thin fa-face-exhaling,Face Exhaling,Sharp Thin
 left-to-dotted-line,22,fa-sharp fa-thin fa-left-to-dotted-line,Left To Dotted Line,Sharp Thin

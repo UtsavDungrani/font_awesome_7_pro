@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-rectangle-tall,15,fa-mosaic fa-solid fa-rectangle-tall,Rectangle Tall,Mosaic Solid
-coffee-bean,23,fa-sharp-duotone fa-light fa-coffee-bean,Coffee Bean,Sharp Duotone Light
-square-lari,6,fa-duotone fa-square-lari,Square Lari,Duotone Solid
-shield-quartered,23,fa-sharp-duotone fa-light fa-shield-quartered,Shield Quartered,Sharp Duotone Light
-microwave,19,fa-sharp fa-light fa-microwave,Microwave,Sharp Light
-pinterest,4,fa-brands fa-pinterest,Pinterest,Brands
-block-brick-fire,26,fa-sharp-duotone fa-thin fa-block-brick-fire,Block Brick Fire,Sharp Duotone Thin
-grid-vertical,0,fa-solid fa-grid-vertical,Grid Vertical,Solid
-font,3,fa-thin fa-font,Font,Thin
 angle-double-left,21,fa-sharp fa-solid fa-angle-double-left,Angle Double Left,Sharp Solid
 bed,30,fa-slab-press-duo fa-regular fa-bed,Bed,Slab Press Duo Regular
 utility-pole,6,fa-duotone fa-utility-pole,Utility Pole,Duotone Solid

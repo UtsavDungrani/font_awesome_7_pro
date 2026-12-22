@@ -8999,5 +8999,14 @@ window.FA_PUBLISHED = [
 "ear-circle-checkmark:20",
 "face-grin:14",
 "square-8:21",
-"paperclip:6"
+"paperclip:6",
+"rectangle-tall:15",
+"coffee-bean:23",
+"square-lari:6",
+"shield-quartered:23",
+"microwave:19",
+"pinterest:4",
+"block-brick-fire:26",
+"grid-vertical:0",
+"font:3"
 ];

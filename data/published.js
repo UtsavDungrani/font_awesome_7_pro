@@ -8936,5 +8936,14 @@ window.FA_PUBLISHED = [
 "gun:23",
 "head-side-circuit:22",
 "stamp:7",
-"calendar-range:22"
+"calendar-range:22",
+"arrow-up-left-from-circle:19",
+"balance-scale-right:6",
+"people-pants:6",
+"ghost:8",
+"face-hand-peeking:23",
+"dice-d10:6",
+"shirt:14",
+"circle-mill:0",
+"music:19"
 ];

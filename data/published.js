@@ -8945,5 +8945,14 @@ window.FA_PUBLISHED = [
 "dice-d10:6",
 "shirt:14",
 "circle-mill:0",
-"music:19"
+"music:19",
+"pickleball:3",
+"check-square:6",
+"truck-plane:8",
+"h5:9",
+"percent:12",
+"book-bookmark:25",
+"wardrobe:1",
+"folder-heart:22",
+"leo:24"
 ];

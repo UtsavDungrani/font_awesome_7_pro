@@ -9044,5 +9044,14 @@ window.FA_PUBLISHED = [
 "calendar-users:21",
 "foot-wing:19",
 "brackets-curly:3",
-"clock-rotate-left:19"
+"clock-rotate-left:19",
+"book-bookmark:22",
+"alarm-minus:22",
+"store:33",
+"table-rows-add-below:3",
+"headset:26",
+"hand-holding-dollar:25",
+"wheat:20",
+"arrow-u-turn-up-right:7",
+"libra:2"
 ];

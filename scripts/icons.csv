@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-book-bookmark,22,fa-sharp fa-thin fa-book-bookmark,Book Bookmark,Sharp Thin
-alarm-minus,22,fa-sharp fa-thin fa-alarm-minus,Alarm Minus,Sharp Thin
-store,33,fa-utility-duo fa-semibold fa-store,Store,Utility Duo Semibold
-table-rows-add-below,3,fa-thin fa-table-rows-add-below,Table Rows Add Below,Thin
-headset,26,fa-sharp-duotone fa-thin fa-headset,Headset,Sharp Duotone Thin
-hand-holding-dollar,25,fa-sharp-duotone fa-solid fa-hand-holding-dollar,Hand Holding Dollar,Sharp Duotone Solid
-wheat,20,fa-sharp fa-regular fa-wheat,Wheat,Sharp Regular
-arrow-u-turn-up-right,7,fa-duotone fa-light fa-arrow-u-turn-up-right,Arrow U Turn Up Right,Duotone Light
-libra,2,fa-light fa-libra,Libra,Light
 file-minus,26,fa-sharp-duotone fa-thin fa-file-minus,File Minus,Sharp Duotone Thin
 money-bill-1,19,fa-sharp fa-light fa-money-bill-1,Money Bill 1,Sharp Light
 allergies,24,fa-sharp-duotone fa-regular fa-allergies,Allergies,Sharp Duotone Regular

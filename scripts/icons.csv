@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-crutch,21,fa-sharp fa-solid fa-crutch,Crutch,Sharp Solid
-face-exhaling,22,fa-sharp fa-thin fa-face-exhaling,Face Exhaling,Sharp Thin
-left-to-dotted-line,22,fa-sharp fa-thin fa-left-to-dotted-line,Left To Dotted Line,Sharp Thin
-arrow-left,5,fa-chisel fa-regular fa-arrow-left,Arrow Left,Chisel Regular
-route-highway,3,fa-thin fa-route-highway,Route Highway,Thin
-mobile,20,fa-sharp fa-regular fa-mobile,Mobile,Sharp Regular
-star-half,9,fa-duotone fa-thin fa-star-half,Star Half,Duotone Thin
-chess-king,2,fa-light fa-chess-king,Chess King,Light
-circle-bolt,20,fa-sharp fa-regular fa-circle-bolt,Circle Bolt,Sharp Regular
 arrow-alt-circle-right,22,fa-sharp fa-thin fa-arrow-alt-circle-right,Arrow Alt Circle Right,Sharp Thin
 folders,25,fa-sharp-duotone fa-solid fa-folders,Folders,Sharp Duotone Solid
 compress-wide,9,fa-duotone fa-thin fa-compress-wide,Compress Wide,Duotone Thin

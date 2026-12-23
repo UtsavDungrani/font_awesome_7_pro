@@ -9017,5 +9017,14 @@ window.FA_PUBLISHED = [
 "road-circle-exclamation:24",
 "file-png:25",
 "moon-waning-crescent:1",
-"tag:9"
+"tag:9",
+"crutch:21",
+"face-exhaling:22",
+"left-to-dotted-line:22",
+"arrow-left:5",
+"route-highway:3",
+"mobile:20",
+"star-half:9",
+"chess-king:2",
+"circle-bolt:20"
 ];

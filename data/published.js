@@ -9026,5 +9026,14 @@ window.FA_PUBLISHED = [
 "mobile:20",
 "star-half:9",
 "chess-king:2",
-"circle-bolt:20"
+"circle-bolt:20",
+"arrow-alt-circle-right:22",
+"folders:25",
+"compress-wide:9",
+"filter:10",
+"file-plus-minus:8",
+"arrow-turn-left-down:21",
+"pear:24",
+"cloud:15",
+"bowl-rice:2"
 ];

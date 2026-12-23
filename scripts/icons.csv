@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-sack-xmark,26,fa-sharp-duotone fa-thin fa-sack-xmark,Sack Xmark,Sharp Duotone Thin
-a,3,fa-thin fa-a,A,Thin
-arrows-rotate,0,fa-solid fa-arrows-rotate,Arrows Rotate,Solid
-teletype-answer,25,fa-sharp-duotone fa-solid fa-teletype-answer,Teletype Answer,Sharp Duotone Solid
-comments-question-check,1,fa-regular fa-comments-question-check,Comments Question Check,Regular
-person-waving,2,fa-light fa-person-waving,Person Waving,Light
-face-frown,10,fa-etch fa-solid fa-face-frown,Face Frown,Etch Solid
-circle-phone,21,fa-sharp fa-solid fa-circle-phone,Circle Phone,Sharp Solid
-mountains,22,fa-sharp fa-thin fa-mountains,Mountains,Sharp Thin
 star-of-david,20,fa-sharp fa-regular fa-star-of-david,Star Of David,Sharp Regular
 vial,0,fa-solid fa-vial,Vial,Solid
 cat,21,fa-sharp fa-solid fa-cat,Cat,Sharp Solid

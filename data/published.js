@@ -9071,5 +9071,14 @@ window.FA_PUBLISHED = [
 "album:6",
 "globe:27",
 "circle-m:6",
-"terminal:19"
+"terminal:19",
+"sack-xmark:26",
+"a:3",
+"arrows-rotate:0",
+"teletype-answer:25",
+"comments-question-check:1",
+"person-waving:2",
+"face-frown:10",
+"circle-phone:21",
+"mountains:22"
 ];

@@ -9053,5 +9053,14 @@ window.FA_PUBLISHED = [
 "hand-holding-dollar:25",
 "wheat:20",
 "arrow-u-turn-up-right:7",
-"libra:2"
+"libra:2",
+"file-minus:26",
+"money-bill-1:19",
+"allergies:24",
+"user-doctor-message:20",
+"file-xml:6",
+"binary-slash:26",
+"cheese:23",
+"arrow-from-left:34",
+"superscript:8"
 ];

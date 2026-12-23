@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-file-minus,26,fa-sharp-duotone fa-thin fa-file-minus,File Minus,Sharp Duotone Thin
-money-bill-1,19,fa-sharp fa-light fa-money-bill-1,Money Bill 1,Sharp Light
-allergies,24,fa-sharp-duotone fa-regular fa-allergies,Allergies,Sharp Duotone Regular
-user-doctor-message,20,fa-sharp fa-regular fa-user-doctor-message,User Doctor Message,Sharp Regular
-file-xml,6,fa-duotone fa-file-xml,File Xml,Duotone Solid
-binary-slash,26,fa-sharp-duotone fa-thin fa-binary-slash,Binary Slash,Sharp Duotone Thin
-cheese,23,fa-sharp-duotone fa-light fa-cheese,Cheese,Sharp Duotone Light
-arrow-from-left,34,fa-utility-fill fa-semibold fa-arrow-from-left,Arrow From Left,Utility Fill Semibold
-superscript,8,fa-duotone fa-regular fa-superscript,Superscript,Duotone Regular
 diagram-previous,26,fa-sharp-duotone fa-thin fa-diagram-previous,Diagram Previous,Sharp Duotone Thin
 square-user,19,fa-sharp fa-light fa-square-user,Square User,Sharp Light
 face-laugh-wink,1,fa-regular fa-face-laugh-wink,Face Laugh Wink,Regular

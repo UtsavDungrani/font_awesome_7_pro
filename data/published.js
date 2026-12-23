@@ -9035,5 +9035,14 @@ window.FA_PUBLISHED = [
 "arrow-turn-left-down:21",
 "pear:24",
 "cloud:15",
-"bowl-rice:2"
+"bowl-rice:2",
+"house-flood-water-circle-arrow-right:26",
+"bullseye:20",
+"square-half-horizontal:6",
+"square-half:9",
+"face-party:2",
+"calendar-users:21",
+"foot-wing:19",
+"brackets-curly:3",
+"clock-rotate-left:19"
 ];

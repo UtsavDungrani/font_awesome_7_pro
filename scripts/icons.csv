@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-trash-can-xmark,9,fa-duotone fa-thin fa-trash-can-xmark,Trash Can Xmark,Duotone Thin
-puzzle,7,fa-duotone fa-light fa-puzzle,Puzzle,Duotone Light
-bin-recycle,6,fa-duotone fa-bin-recycle,Bin Recycle,Duotone Solid
-phone-slash,3,fa-thin fa-phone-slash,Phone Slash,Thin
-book-open-alt,26,fa-sharp-duotone fa-thin fa-book-open-alt,Book Open Alt,Sharp Duotone Thin
-circle-mill,7,fa-duotone fa-light fa-circle-mill,Circle Mill,Duotone Light
-garage,7,fa-duotone fa-light fa-garage,Garage,Duotone Light
-analytics,19,fa-sharp fa-light fa-analytics,Analytics,Sharp Light
-signal-slash,8,fa-duotone fa-regular fa-signal-slash,Signal Slash,Duotone Regular
 arrow-alt-from-bottom,2,fa-light fa-arrow-alt-from-bottom,Arrow Alt From Bottom,Light
 comment-alt-edit,0,fa-solid fa-comment-alt-edit,Comment Alt Edit,Solid
 ticket-alt,21,fa-sharp fa-solid fa-ticket-alt,Ticket Alt,Sharp Solid

@@ -9098,5 +9098,14 @@ window.FA_PUBLISHED = [
 "skull:21",
 "popcorn:22",
 "arrows-turn-right:19",
-"scanner-keyboard:23"
+"scanner-keyboard:23",
+"trash-can-xmark:9",
+"puzzle:7",
+"bin-recycle:6",
+"phone-slash:3",
+"book-open-alt:26",
+"circle-mill:7",
+"garage:7",
+"analytics:19",
+"signal-slash:8"
 ];

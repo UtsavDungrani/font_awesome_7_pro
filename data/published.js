@@ -9062,5 +9062,14 @@ window.FA_PUBLISHED = [
 "binary-slash:26",
 "cheese:23",
 "arrow-from-left:34",
-"superscript:8"
+"superscript:8",
+"diagram-previous:26",
+"square-user:19",
+"face-laugh-wink:1",
+"citrus-slice:3",
+"gas-pump:3",
+"album:6",
+"globe:27",
+"circle-m:6",
+"terminal:19"
 ];

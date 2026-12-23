@@ -9080,5 +9080,14 @@ window.FA_PUBLISHED = [
 "person-waving:2",
 "face-frown:10",
 "circle-phone:21",
-"mountains:22"
+"mountains:22",
+"star-of-david:20",
+"vial:0",
+"cat:21",
+"arrow-down-long:6",
+"arrow-circle-up:6",
+"file:7",
+"camera-clock:6",
+"plus-minus:19",
+"gem:6"
 ];

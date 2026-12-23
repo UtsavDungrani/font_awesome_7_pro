@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-star-of-david,20,fa-sharp fa-regular fa-star-of-david,Star Of David,Sharp Regular
-vial,0,fa-solid fa-vial,Vial,Solid
-cat,21,fa-sharp fa-solid fa-cat,Cat,Sharp Solid
-arrow-down-long,6,fa-duotone fa-arrow-down-long,Arrow Down Long,Duotone Solid
-arrow-circle-up,6,fa-duotone fa-arrow-circle-up,Arrow Circle Up,Duotone Solid
-file,7,fa-duotone fa-light fa-file,File,Duotone Light
-camera-clock,6,fa-duotone fa-camera-clock,Camera Clock,Duotone Solid
-plus-minus,19,fa-sharp fa-light fa-plus-minus,Plus Minus,Sharp Light
-gem,6,fa-duotone fa-gem,Gem,Duotone Solid
 square-6,20,fa-sharp fa-regular fa-square-6,Square 6,Sharp Regular
 badge-check,23,fa-sharp-duotone fa-light fa-badge-check,Badge Check,Sharp Duotone Light
 seal,0,fa-solid fa-seal,Seal,Solid

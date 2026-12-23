@@ -9107,5 +9107,14 @@ window.FA_PUBLISHED = [
 "circle-mill:7",
 "garage:7",
 "analytics:19",
-"signal-slash:8"
+"signal-slash:8",
+"arrow-alt-from-bottom:2",
+"comment-alt-edit:0",
+"ticket-alt:21",
+"arrow-down-from-arc:23",
+"grid-round:19",
+"house-flood:23",
+"id-card-alt:21",
+"cards:22",
+"volume-down:20"
 ];

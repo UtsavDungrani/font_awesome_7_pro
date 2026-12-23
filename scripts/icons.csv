@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-alt-from-bottom,2,fa-light fa-arrow-alt-from-bottom,Arrow Alt From Bottom,Light
-comment-alt-edit,0,fa-solid fa-comment-alt-edit,Comment Alt Edit,Solid
-ticket-alt,21,fa-sharp fa-solid fa-ticket-alt,Ticket Alt,Sharp Solid
-arrow-down-from-arc,23,fa-sharp-duotone fa-light fa-arrow-down-from-arc,Arrow Down From Arc,Sharp Duotone Light
-grid-round,19,fa-sharp fa-light fa-grid-round,Grid Round,Sharp Light
-house-flood,23,fa-sharp-duotone fa-light fa-house-flood,House Flood,Sharp Duotone Light
-id-card-alt,21,fa-sharp fa-solid fa-id-card-alt,Id Card Alt,Sharp Solid
-cards,22,fa-sharp fa-thin fa-cards,Cards,Sharp Thin
-volume-down,20,fa-sharp fa-regular fa-volume-down,Volume Down,Sharp Regular
 angle-double-right,22,fa-sharp fa-thin fa-angle-double-right,Angle Double Right,Sharp Thin
 tower-receive,19,fa-sharp fa-light fa-tower-receive,Tower Receive,Sharp Light
 table-cells-column-unlock,21,fa-sharp fa-solid fa-table-cells-column-unlock,Table Cells Column Unlock,Sharp Solid

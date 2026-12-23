@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-6,20,fa-sharp fa-regular fa-square-6,Square 6,Sharp Regular
-badge-check,23,fa-sharp-duotone fa-light fa-badge-check,Badge Check,Sharp Duotone Light
-seal,0,fa-solid fa-seal,Seal,Solid
-external-link-square-alt,7,fa-duotone fa-light fa-external-link-square-alt,External Link Square Alt,Duotone Light
-blinds-open,24,fa-sharp-duotone fa-regular fa-blinds-open,Blinds Open,Sharp Duotone Regular
-skull,21,fa-sharp fa-solid fa-skull,Skull,Sharp Solid
-popcorn,22,fa-sharp fa-thin fa-popcorn,Popcorn,Sharp Thin
-arrows-turn-right,19,fa-sharp fa-light fa-arrows-turn-right,Arrows Turn Right,Sharp Light
-scanner-keyboard,23,fa-sharp-duotone fa-light fa-scanner-keyboard,Scanner Keyboard,Sharp Duotone Light
 trash-can-xmark,9,fa-duotone fa-thin fa-trash-can-xmark,Trash Can Xmark,Duotone Thin
 puzzle,7,fa-duotone fa-light fa-puzzle,Puzzle,Duotone Light
 bin-recycle,6,fa-duotone fa-bin-recycle,Bin Recycle,Duotone Solid

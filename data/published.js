@@ -9089,5 +9089,14 @@ window.FA_PUBLISHED = [
 "file:7",
 "camera-clock:6",
 "plus-minus:19",
-"gem:6"
+"gem:6",
+"square-6:20",
+"badge-check:23",
+"seal:0",
+"external-link-square-alt:7",
+"blinds-open:24",
+"skull:21",
+"popcorn:22",
+"arrows-turn-right:19",
+"scanner-keyboard:23"
 ];

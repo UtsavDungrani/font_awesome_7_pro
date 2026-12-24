@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-person-military-rifle,26,fa-sharp-duotone fa-thin fa-person-military-rifle,Person Military Rifle,Sharp Duotone Thin
-cheese-swiss,20,fa-sharp fa-regular fa-cheese-swiss,Cheese Swiss,Sharp Regular
-court-sport,0,fa-solid fa-court-sport,Court Sport,Solid
-align-slash,1,fa-regular fa-align-slash,Align Slash,Regular
-random,21,fa-sharp fa-solid fa-random,Random,Sharp Solid
-cutlery,2,fa-light fa-cutlery,Cutlery,Light
-caret-circle-up,19,fa-sharp fa-light fa-caret-circle-up,Caret Circle Up,Sharp Light
-4,9,fa-duotone fa-thin fa-4,4,Duotone Thin
-chart-pie-simple-circle-dollar,24,fa-sharp-duotone fa-regular fa-chart-pie-simple-circle-dollar,Chart Pie Simple Circle Dollar,Sharp Duotone Regular
 try,23,fa-sharp-duotone fa-light fa-try,Try,Sharp Duotone Light
 at,13,fa-jelly-duo fa-regular fa-at,At,Jelly Duo Regular
 wheat-awn-slash,0,fa-solid fa-wheat-awn-slash,Wheat Awn Slash,Solid

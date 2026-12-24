@@ -9152,5 +9152,14 @@ window.FA_PUBLISHED = [
 "newspaper:28",
 "objects-align-top:7",
 "location-dot-slash:0",
-"square-up-left:0"
+"square-up-left:0",
+"person-military-rifle:26",
+"cheese-swiss:20",
+"court-sport:0",
+"align-slash:1",
+"random:21",
+"cutlery:2",
+"caret-circle-up:19",
+"4:9",
+"chart-pie-simple-circle-dollar:24"
 ];

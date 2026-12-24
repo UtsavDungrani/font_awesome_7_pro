@@ -9197,5 +9197,14 @@ window.FA_PUBLISHED = [
 "square-austral:3",
 "trash-can-arrow-turn-left:9",
 "coin:3",
-"bacon:2"
+"bacon:2",
+"flower-tulip:23",
+"home:15",
+"face-grin-squint:8",
+"circle-down-right:9",
+"diamond:8",
+"cactus:2",
+"chimney:0",
+"objects-align-top:25",
+"person-basketball:23"
 ];

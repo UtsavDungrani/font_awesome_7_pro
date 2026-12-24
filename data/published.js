@@ -9116,5 +9116,14 @@ window.FA_PUBLISHED = [
 "house-flood:23",
 "id-card-alt:21",
 "cards:22",
-"volume-down:20"
+"volume-down:20",
+"angle-double-right:22",
+"tower-receive:19",
+"table-cells-column-unlock:21",
+"shield-slash:25",
+"droplet-plus:24",
+"skull:26",
+"bahai:2",
+"earth:19",
+"cloud-exclamation:25"
 ];

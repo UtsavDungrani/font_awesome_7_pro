@@ -9179,5 +9179,14 @@ window.FA_PUBLISHED = [
 "sd-cards:8",
 "arrow-up-right-and-arrow-down-left-from-center:0",
 "ping-pong-paddle-ball:9",
-"starship-freighter:0"
+"starship-freighter:0",
+"arrows-to-dotted-line:24",
+"folder-times:26",
+"table-tree:0",
+"file-circle-info:7",
+"truck-container:25",
+"bag-shopping-minus:9",
+"person-dolly:26",
+"square-6:24",
+"glass-whiskey:19"
 ];

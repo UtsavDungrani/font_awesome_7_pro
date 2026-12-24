@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-cloud-sleet,21,fa-sharp fa-solid fa-cloud-sleet,Cloud Sleet,Sharp Solid
-mail-reply-all,6,fa-duotone fa-mail-reply-all,Mail Reply All,Duotone Solid
-y,3,fa-thin fa-y,Y,Thin
-user-robot-xmarks,26,fa-sharp-duotone fa-thin fa-user-robot-xmarks,User Robot Xmarks,Sharp Duotone Thin
-face-smile-beam,21,fa-sharp fa-solid fa-face-smile-beam,Face Smile Beam,Sharp Solid
-coconut,6,fa-duotone fa-coconut,Coconut,Duotone Solid
-battery-3,19,fa-sharp fa-light fa-battery-3,Battery 3,Sharp Light
-square-renminbi,8,fa-duotone fa-regular fa-square-renminbi,Square Renminbi,Duotone Regular
-alarm-clock,31,fa-thumbprint fa-light fa-alarm-clock,Alarm Clock,Thumbprint Light
 landmark-flag,6,fa-duotone fa-landmark-flag,Landmark Flag,Duotone Solid
 arrow-u-turn-up-left,6,fa-duotone fa-arrow-u-turn-up-left,Arrow U Turn Up Left,Duotone Solid
 trash,36,fa-whiteboard fa-semibold fa-trash,Trash,Whiteboard Semibold

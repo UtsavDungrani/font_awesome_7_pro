@@ -9134,5 +9134,14 @@ window.FA_PUBLISHED = [
 "hands-praying:20",
 "female:9",
 "comment-alt-arrow-up:1",
-"clock-nine:19"
+"clock-nine:19",
+"cloud-sleet:21",
+"mail-reply-all:6",
+"y:3",
+"user-robot-xmarks:26",
+"face-smile-beam:21",
+"coconut:6",
+"battery-3:19",
+"square-renminbi:8",
+"alarm-clock:31"
 ];

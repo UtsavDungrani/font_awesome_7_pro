@@ -9188,5 +9188,14 @@ window.FA_PUBLISHED = [
 "bag-shopping-minus:9",
 "person-dolly:26",
 "square-6:24",
-"glass-whiskey:19"
+"glass-whiskey:19",
+"flag-checkered:6",
+"jar-wheat:22",
+"flux-capacitor:9",
+"circle-malaysian-ringgit:26",
+"hearts:6",
+"square-austral:3",
+"trash-can-arrow-turn-left:9",
+"coin:3",
+"bacon:2"
 ];

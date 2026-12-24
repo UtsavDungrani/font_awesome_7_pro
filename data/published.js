@@ -9143,5 +9143,14 @@ window.FA_PUBLISHED = [
 "coconut:6",
 "battery-3:19",
 "square-renminbi:8",
-"alarm-clock:31"
+"alarm-clock:31",
+"landmark-flag:6",
+"arrow-u-turn-up-left:6",
+"trash:36",
+"lock-a:25",
+"pen-field:3",
+"newspaper:28",
+"objects-align-top:7",
+"location-dot-slash:0",
+"square-up-left:0"
 ];

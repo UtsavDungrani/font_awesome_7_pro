@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-landmark-flag,6,fa-duotone fa-landmark-flag,Landmark Flag,Duotone Solid
-arrow-u-turn-up-left,6,fa-duotone fa-arrow-u-turn-up-left,Arrow U Turn Up Left,Duotone Solid
-trash,36,fa-whiteboard fa-semibold fa-trash,Trash,Whiteboard Semibold
-lock-a,25,fa-sharp-duotone fa-solid fa-lock-a,Lock A,Sharp Duotone Solid
-pen-field,3,fa-thin fa-pen-field,Pen Field,Thin
-newspaper,28,fa-slab-duo fa-regular fa-newspaper,Newspaper,Slab Duo Regular
-objects-align-top,7,fa-duotone fa-light fa-objects-align-top,Objects Align Top,Duotone Light
-location-dot-slash,0,fa-solid fa-location-dot-slash,Location Dot Slash,Solid
-square-up-left,0,fa-solid fa-square-up-left,Square Up Left,Solid
 person-military-rifle,26,fa-sharp-duotone fa-thin fa-person-military-rifle,Person Military Rifle,Sharp Duotone Thin
 cheese-swiss,20,fa-sharp fa-regular fa-cheese-swiss,Cheese Swiss,Sharp Regular
 court-sport,0,fa-solid fa-court-sport,Court Sport,Solid

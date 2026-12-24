@@ -9161,5 +9161,14 @@ window.FA_PUBLISHED = [
 "cutlery:2",
 "caret-circle-up:19",
 "4:9",
-"chart-pie-simple-circle-dollar:24"
+"chart-pie-simple-circle-dollar:24",
+"try:23",
+"at:13",
+"wheat-awn-slash:0",
+"trees:1",
+"transporter-2:19",
+"dedent:25",
+"house-flag:25",
+"folder-grid:20",
+"lamp-street:8"
 ];

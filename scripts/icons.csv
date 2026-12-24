@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-try,23,fa-sharp-duotone fa-light fa-try,Try,Sharp Duotone Light
-at,13,fa-jelly-duo fa-regular fa-at,At,Jelly Duo Regular
-wheat-awn-slash,0,fa-solid fa-wheat-awn-slash,Wheat Awn Slash,Solid
-trees,1,fa-regular fa-trees,Trees,Regular
-transporter-2,19,fa-sharp fa-light fa-transporter-2,Transporter 2,Sharp Light
-dedent,25,fa-sharp-duotone fa-solid fa-dedent,Dedent,Sharp Duotone Solid
-house-flag,25,fa-sharp-duotone fa-solid fa-house-flag,House Flag,Sharp Duotone Solid
-folder-grid,20,fa-sharp fa-regular fa-folder-grid,Folder Grid,Sharp Regular
-lamp-street,8,fa-duotone fa-regular fa-lamp-street,Lamp Street,Duotone Regular
 clone,10,fa-etch fa-solid fa-clone,Clone,Etch Solid
 circle-b,8,fa-duotone fa-regular fa-circle-b,Circle B,Duotone Regular
 sparkle,26,fa-sharp-duotone fa-thin fa-sparkle,Sparkle,Sharp Duotone Thin

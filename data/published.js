@@ -9125,5 +9125,14 @@ window.FA_PUBLISHED = [
 "skull:26",
 "bahai:2",
 "earth:19",
-"cloud-exclamation:25"
+"cloud-exclamation:25",
+"grid-2-plus:3",
+"plane-up:24",
+"bed-bunk:0",
+"spell-check:9",
+"gulp:4",
+"hands-praying:20",
+"female:9",
+"comment-alt-arrow-up:1",
+"clock-nine:19"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-clone,10,fa-etch fa-solid fa-clone,Clone,Etch Solid
-circle-b,8,fa-duotone fa-regular fa-circle-b,Circle B,Duotone Regular
-sparkle,26,fa-sharp-duotone fa-thin fa-sparkle,Sparkle,Sharp Duotone Thin
-person-swimming-water,20,fa-sharp fa-regular fa-person-swimming-water,Person Swimming Water,Sharp Regular
-square-indian-rupee,3,fa-thin fa-square-indian-rupee,Square Indian Rupee,Thin
-sd-cards,8,fa-duotone fa-regular fa-sd-cards,Sd Cards,Duotone Regular
-arrow-up-right-and-arrow-down-left-from-center,0,fa-solid fa-arrow-up-right-and-arrow-down-left-from-center,Arrow Up Right And Arrow Down Left From Center,Solid
-ping-pong-paddle-ball,9,fa-duotone fa-thin fa-ping-pong-paddle-ball,Ping Pong Paddle Ball,Duotone Thin
-starship-freighter,0,fa-solid fa-starship-freighter,Starship Freighter,Solid
 arrows-to-dotted-line,24,fa-sharp-duotone fa-regular fa-arrows-to-dotted-line,Arrows To Dotted Line,Sharp Duotone Regular
 folder-times,26,fa-sharp-duotone fa-thin fa-folder-times,Folder Times,Sharp Duotone Thin
 table-tree,0,fa-solid fa-table-tree,Table Tree,Solid

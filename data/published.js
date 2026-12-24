@@ -9170,5 +9170,14 @@ window.FA_PUBLISHED = [
 "dedent:25",
 "house-flag:25",
 "folder-grid:20",
-"lamp-street:8"
+"lamp-street:8",
+"clone:10",
+"circle-b:8",
+"sparkle:26",
+"person-swimming-water:20",
+"square-indian-rupee:3",
+"sd-cards:8",
+"arrow-up-right-and-arrow-down-left-from-center:0",
+"ping-pong-paddle-ball:9",
+"starship-freighter:0"
 ];

@@ -9206,5 +9206,14 @@ window.FA_PUBLISHED = [
 "cactus:2",
 "chimney:0",
 "objects-align-top:25",
-"person-basketball:23"
+"person-basketball:23",
+"triple-chevrons-up:7",
+"moon-waning-crescent-inverse:8",
+"chart-simple:33",
+"icicles:21",
+"ship:26",
+"road-bridge:6",
+"wave-sine:1",
+"pumpkin:0",
+"arrow-up-to-arc:19"
 ];

@@ -9260,5 +9260,14 @@ window.FA_PUBLISHED = [
 "arrow-up-big-small:20",
 "tarp:2",
 "plane-up-slash:7",
-"face-icicles:8"
+"face-icicles:8",
+"hockey-stick-puck:0",
+"image-circle-xmark:1",
+"subway:3",
+"qrcode-read:24",
+"lighthouse:6",
+"aperture:34",
+"notdef:26",
+"omega:7",
+"diagram-previous:3"
 ];

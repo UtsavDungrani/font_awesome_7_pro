@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-down-arrow-up,9,fa-duotone fa-thin fa-arrow-down-arrow-up,Arrow Down Arrow Up,Duotone Thin
-light-ceiling,8,fa-duotone fa-regular fa-light-ceiling,Light Ceiling,Duotone Regular
-qrcode-read,21,fa-sharp fa-solid fa-qrcode-read,Qrcode Read,Sharp Solid
-comments-alt,1,fa-regular fa-comments-alt,Comments Alt,Regular
-square-norwegian-krone,8,fa-duotone fa-regular fa-square-norwegian-krone,Square Norwegian Krone,Duotone Regular
-mailbox-flag-up,26,fa-sharp-duotone fa-thin fa-mailbox-flag-up,Mailbox Flag Up,Sharp Duotone Thin
-prescription,23,fa-sharp-duotone fa-light fa-prescription,Prescription,Sharp Duotone Light
-diagram-nested,26,fa-sharp-duotone fa-thin fa-diagram-nested,Diagram Nested,Sharp Duotone Thin
-comments,35,fa-vellum fa-solid fa-comments,Comments,Vellum Solid
 arrow-circle-up,20,fa-sharp fa-regular fa-arrow-circle-up,Arrow Circle Up,Sharp Regular
 edit,23,fa-sharp-duotone fa-light fa-edit,Edit,Sharp Duotone Light
 hand-scissors,21,fa-sharp fa-solid fa-hand-scissors,Hand Scissors,Sharp Solid

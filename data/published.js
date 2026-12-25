@@ -9269,5 +9269,14 @@ window.FA_PUBLISHED = [
 "aperture:34",
 "notdef:26",
 "omega:7",
-"diagram-previous:3"
+"diagram-previous:3",
+"arrow-down-arrow-up:9",
+"light-ceiling:8",
+"qrcode-read:21",
+"comments-alt:1",
+"square-norwegian-krone:8",
+"mailbox-flag-up:26",
+"prescription:23",
+"diagram-nested:26",
+"comments:35"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-block-question,1,fa-regular fa-block-question,Block Question,Regular
-cup-straw-swoosh,1,fa-regular fa-cup-straw-swoosh,Cup Straw Swoosh,Regular
-universal-access,2,fa-light fa-universal-access,Universal Access,Light
-ethernet,23,fa-sharp-duotone fa-light fa-ethernet,Ethernet,Sharp Duotone Light
-sliders,5,fa-chisel fa-regular fa-sliders,Sliders,Chisel Regular
-arrow-up-big-small,20,fa-sharp fa-regular fa-arrow-up-big-small,Arrow Up Big Small,Sharp Regular
-tarp,2,fa-light fa-tarp,Tarp,Light
-plane-up-slash,7,fa-duotone fa-light fa-plane-up-slash,Plane Up Slash,Duotone Light
-face-icicles,8,fa-duotone fa-regular fa-face-icicles,Face Icicles,Duotone Regular
 hockey-stick-puck,0,fa-solid fa-hockey-stick-puck,Hockey Stick Puck,Solid
 image-circle-xmark,1,fa-regular fa-image-circle-xmark,Image Circle Xmark,Regular
 subway,3,fa-thin fa-subway,Subway,Thin

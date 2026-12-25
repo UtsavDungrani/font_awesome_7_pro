@@ -9251,5 +9251,14 @@ window.FA_PUBLISHED = [
 "house-leave:7",
 "pizza:7",
 "franc-sign:19",
-"square-half:22"
+"square-half:22",
+"block-question:1",
+"cup-straw-swoosh:1",
+"universal-access:2",
+"ethernet:23",
+"sliders:5",
+"arrow-up-big-small:20",
+"tarp:2",
+"plane-up-slash:7",
+"face-icicles:8"
 ];

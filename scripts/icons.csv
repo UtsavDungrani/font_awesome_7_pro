@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-clouds,20,fa-sharp fa-regular fa-clouds,Clouds,Sharp Regular
-landmark-alt,0,fa-solid fa-landmark-alt,Landmark Alt,Solid
-code-commit,20,fa-sharp fa-regular fa-code-commit,Code Commit,Sharp Regular
-ant,3,fa-thin fa-ant,Ant,Thin
-sheet-plastic,19,fa-sharp fa-light fa-sheet-plastic,Sheet Plastic,Sharp Light
-house-leave,7,fa-duotone fa-light fa-house-leave,House Leave,Duotone Light
-pizza,7,fa-duotone fa-light fa-pizza,Pizza,Duotone Light
-franc-sign,19,fa-sharp fa-light fa-franc-sign,Franc Sign,Sharp Light
-square-half,22,fa-sharp fa-thin fa-square-half,Square Half,Sharp Thin
 block-question,1,fa-regular fa-block-question,Block Question,Regular
 cup-straw-swoosh,1,fa-regular fa-cup-straw-swoosh,Cup Straw Swoosh,Regular
 universal-access,2,fa-light fa-universal-access,Universal Access,Light

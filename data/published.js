@@ -9242,5 +9242,14 @@ window.FA_PUBLISHED = [
 "square-r:3",
 "volume-mute:0",
 "people-simple:19",
-"cookie-bite:19"
+"cookie-bite:19",
+"clouds:20",
+"landmark-alt:0",
+"code-commit:20",
+"ant:3",
+"sheet-plastic:19",
+"house-leave:7",
+"pizza:7",
+"franc-sign:19",
+"square-half:22"
 ];

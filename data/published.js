@@ -9287,5 +9287,14 @@ window.FA_PUBLISHED = [
 "grid-4:21",
 "biking:23",
 "print:8",
-"snowflake-droplets:9"
+"snowflake-droplets:9",
+"jeans:3",
+"coffee-bean:22",
+"sliders:3",
+"bar-progress-empty:0",
+"thumb-tack:21",
+"bar-progress:3",
+"burger:32",
+"exclamation-triangle:16",
+"bells:6"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-jeans,3,fa-thin fa-jeans,Jeans,Thin
-coffee-bean,22,fa-sharp fa-thin fa-coffee-bean,Coffee Bean,Sharp Thin
-sliders,3,fa-thin fa-sliders,Sliders,Thin
-bar-progress-empty,0,fa-solid fa-bar-progress-empty,Bar Progress Empty,Solid
-thumb-tack,21,fa-sharp fa-solid fa-thumb-tack,Thumb Tack,Sharp Solid
-bar-progress,3,fa-thin fa-bar-progress,Bar Progress,Thin
-burger,32,fa-utility fa-semibold fa-burger,Burger,Utility Semibold
-exclamation-triangle,16,fa-notdog fa-solid fa-exclamation-triangle,Exclamation Triangle,Notdog Solid
-bells,6,fa-duotone fa-bells,Bells,Duotone Solid
 circle-stop,7,fa-duotone fa-light fa-circle-stop,Circle Stop,Duotone Light
 bell-ring,7,fa-duotone fa-light fa-bell-ring,Bell Ring,Duotone Light
 long-arrow-alt-right,25,fa-sharp-duotone fa-solid fa-long-arrow-alt-right,Long Arrow Alt Right,Sharp Duotone Solid

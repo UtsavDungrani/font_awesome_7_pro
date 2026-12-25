@@ -9278,5 +9278,14 @@ window.FA_PUBLISHED = [
 "mailbox-flag-up:26",
 "prescription:23",
 "diagram-nested:26",
-"comments:35"
+"comments:35",
+"arrow-circle-up:20",
+"edit:23",
+"hand-scissors:21",
+"kitchen-set:24",
+"caret-large-left:2",
+"grid-4:21",
+"biking:23",
+"print:8",
+"snowflake-droplets:9"
 ];

@@ -9233,5 +9233,14 @@ window.FA_PUBLISHED = [
 "raindrops:7",
 "pumpkin:2",
 "face-laugh:25",
-"forward-step:14"
+"forward-step:14",
+"palette-boxes:8",
+"arrow-right-to-arc:9",
+"fan-table:21",
+"arrow-from-right:3",
+"face-smile-tongue:21",
+"square-r:3",
+"volume-mute:0",
+"people-simple:19",
+"cookie-bite:19"
 ];

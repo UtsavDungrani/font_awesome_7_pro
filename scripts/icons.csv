@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-palette-boxes,8,fa-duotone fa-regular fa-palette-boxes,Palette Boxes,Duotone Regular
-arrow-right-to-arc,9,fa-duotone fa-thin fa-arrow-right-to-arc,Arrow Right To Arc,Duotone Thin
-fan-table,21,fa-sharp fa-solid fa-fan-table,Fan Table,Sharp Solid
-arrow-from-right,3,fa-thin fa-arrow-from-right,Arrow From Right,Thin
-face-smile-tongue,21,fa-sharp fa-solid fa-face-smile-tongue,Face Smile Tongue,Sharp Solid
-square-r,3,fa-thin fa-square-r,Square R,Thin
-volume-mute,0,fa-solid fa-volume-mute,Volume Mute,Solid
-people-simple,19,fa-sharp fa-light fa-people-simple,People Simple,Sharp Light
-cookie-bite,19,fa-sharp fa-light fa-cookie-bite,Cookie Bite,Sharp Light
 clouds,20,fa-sharp fa-regular fa-clouds,Clouds,Sharp Regular
 landmark-alt,0,fa-solid fa-landmark-alt,Landmark Alt,Solid
 code-commit,20,fa-sharp fa-regular fa-code-commit,Code Commit,Sharp Regular

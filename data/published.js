@@ -9224,5 +9224,14 @@ window.FA_PUBLISHED = [
 "nfc-signal:7",
 "circle-l:19",
 "desktop-slash:0",
-"alt:3"
+"alt:3",
+"umbrella-beach:21",
+"virus-slash:0",
+"user-doctor-hair:1",
+"arrow-alt-square-right:26",
+"kip-sign:7",
+"raindrops:7",
+"pumpkin:2",
+"face-laugh:25",
+"forward-step:14"
 ];

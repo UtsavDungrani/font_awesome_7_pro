@@ -9215,5 +9215,14 @@ window.FA_PUBLISHED = [
 "road-bridge:6",
 "wave-sine:1",
 "pumpkin:0",
-"arrow-up-to-arc:19"
+"arrow-up-to-arc:19",
+"toilet:24",
+"ankh:20",
+"table-picnic:1",
+"hashtag-lock:25",
+"arrow-u-turn-left-up:6",
+"nfc-signal:7",
+"circle-l:19",
+"desktop-slash:0",
+"alt:3"
 ];

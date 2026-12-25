@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-toilet,24,fa-sharp-duotone fa-regular fa-toilet,Toilet,Sharp Duotone Regular
-ankh,20,fa-sharp fa-regular fa-ankh,Ankh,Sharp Regular
-table-picnic,1,fa-regular fa-table-picnic,Table Picnic,Regular
-hashtag-lock,25,fa-sharp-duotone fa-solid fa-hashtag-lock,Hashtag Lock,Sharp Duotone Solid
-arrow-u-turn-left-up,6,fa-duotone fa-arrow-u-turn-left-up,Arrow U Turn Left Up,Duotone Solid
-nfc-signal,7,fa-duotone fa-light fa-nfc-signal,Nfc Signal,Duotone Light
-circle-l,19,fa-sharp fa-light fa-circle-l,Circle L,Sharp Light
-desktop-slash,0,fa-solid fa-desktop-slash,Desktop Slash,Solid
-alt,3,fa-thin fa-alt,Alt,Thin
 umbrella-beach,21,fa-sharp fa-solid fa-umbrella-beach,Umbrella Beach,Sharp Solid
 virus-slash,0,fa-solid fa-virus-slash,Virus Slash,Solid
 user-doctor-hair,1,fa-regular fa-user-doctor-hair,User Doctor Hair,Regular

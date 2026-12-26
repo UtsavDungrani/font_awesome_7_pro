@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bed,33,fa-utility-duo fa-semibold fa-bed,Bed,Utility Duo Semibold
-lira-sign,21,fa-sharp fa-solid fa-lira-sign,Lira Sign,Sharp Solid
-tally-2,21,fa-sharp fa-solid fa-tally-2,Tally 2,Sharp Solid
-ufo-beam,22,fa-sharp fa-thin fa-ufo-beam,Ufo Beam,Sharp Thin
-microphone-signal-meter,22,fa-sharp fa-thin fa-microphone-signal-meter,Microphone Signal Meter,Sharp Thin
-peace,9,fa-duotone fa-thin fa-peace,Peace,Duotone Thin
-hand-receiving,24,fa-sharp-duotone fa-regular fa-hand-receiving,Hand Receiving,Sharp Duotone Regular
-headphones,10,fa-etch fa-solid fa-headphones,Headphones,Etch Solid
-nfc-magnifying-glass,8,fa-duotone fa-regular fa-nfc-magnifying-glass,Nfc Magnifying Glass,Duotone Regular
 traffic-light-stop,2,fa-light fa-traffic-light-stop,Traffic Light Stop,Light
 asterisk,20,fa-sharp fa-regular fa-asterisk,Asterisk,Sharp Regular
 baseball-bat-ball,3,fa-thin fa-baseball-bat-ball,Baseball Bat Ball,Thin

@@ -9323,5 +9323,14 @@ window.FA_PUBLISHED = [
 "user-vneck-hair:8",
 "person-seat-reclined:8",
 "file-gif:23",
-"hockey-stick:3"
+"hockey-stick:3",
+"bed:33",
+"lira-sign:21",
+"tally-2:21",
+"ufo-beam:22",
+"microphone-signal-meter:22",
+"peace:9",
+"hand-receiving:24",
+"headphones:10",
+"nfc-magnifying-glass:8"
 ];

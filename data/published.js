@@ -9305,5 +9305,14 @@ window.FA_PUBLISHED = [
 "credit-card-blank:1",
 "arrow-left-arrow-right:7",
 "user-tie-hair-mullet:6",
-"bug:17"
+"bug:17",
+"pisces:9",
+"square-small:7",
+"cucumber:22",
+"arrow-up-big-small:1",
+"kakao-talk:4",
+"plane-slash:0",
+"candy:24",
+"bus:3",
+"book-circle:24"
 ];

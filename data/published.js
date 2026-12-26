@@ -9377,5 +9377,14 @@ window.FA_PUBLISHED = [
 "alarm-clock:24",
 "grapes:24",
 "mountain-city:22",
-"triple-chevrons-up:3"
+"triple-chevrons-up:3",
+"bridge-lock:7",
+"globe:6",
+"arrow-up-right-from-square:26",
+"arrow-up-short-wide:24",
+"moon-full-inverse:1",
+"pallet-box:9",
+"phone-square-alt:0",
+"anchor-circle-exclamation:8",
+"snooze:7"
 ];

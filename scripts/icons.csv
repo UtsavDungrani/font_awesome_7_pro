@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-camera-web,6,fa-duotone fa-camera-web,Camera Web,Duotone Solid
-magnet,21,fa-sharp fa-solid fa-magnet,Magnet,Sharp Solid
-circle-equals,23,fa-sharp-duotone fa-light fa-circle-equals,Circle Equals,Sharp Duotone Light
-refrigerator,1,fa-regular fa-refrigerator,Refrigerator,Regular
-mercury,9,fa-duotone fa-thin fa-mercury,Mercury,Duotone Thin
-magnifying-glass-minus,23,fa-sharp-duotone fa-light fa-magnifying-glass-minus,Magnifying Glass Minus,Sharp Duotone Light
-flask-vial,1,fa-regular fa-flask-vial,Flask Vial,Regular
-circle-user,25,fa-sharp-duotone fa-solid fa-circle-user,Circle User,Sharp Duotone Solid
-diamond-half,0,fa-solid fa-diamond-half,Diamond Half,Solid
 tickets-perforated,20,fa-sharp fa-regular fa-tickets-perforated,Tickets Perforated,Sharp Regular
 swap,3,fa-thin fa-swap,Swap,Thin
 comment-smile,6,fa-duotone fa-comment-smile,Comment Smile,Duotone Solid

@@ -9350,5 +9350,14 @@ window.FA_PUBLISHED = [
 "user-times:0",
 "face-pleading:22",
 "arrow-down-z-a:6",
-"comment-exclamation:0"
+"comment-exclamation:0",
+"camera-web:6",
+"magnet:21",
+"circle-equals:23",
+"refrigerator:1",
+"mercury:9",
+"magnifying-glass-minus:23",
+"flask-vial:1",
+"circle-user:25",
+"diamond-half:0"
 ];

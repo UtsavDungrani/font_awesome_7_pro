@@ -9368,5 +9368,14 @@ window.FA_PUBLISHED = [
 "square:23",
 "arrow-up-triangle-square:23",
 "folder-medical:0",
-"signature:23"
+"signature:23",
+"calendar:16",
+"signal-stream:9",
+"circle-brazilian-real:6",
+"blackboard:3",
+"signal-alt-2:3",
+"alarm-clock:24",
+"grapes:24",
+"mountain-city:22",
+"triple-chevrons-up:3"
 ];

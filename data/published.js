@@ -9314,5 +9314,14 @@ window.FA_PUBLISHED = [
 "plane-slash:0",
 "candy:24",
 "bus:3",
-"book-circle:24"
+"book-circle:24",
+"building:3",
+"file-exclamation:19",
+"compact-disc:8",
+"trademark:24",
+"folder-image:23",
+"user-vneck-hair:8",
+"person-seat-reclined:8",
+"file-gif:23",
+"hockey-stick:3"
 ];

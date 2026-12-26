@@ -9296,5 +9296,14 @@ window.FA_PUBLISHED = [
 "bar-progress:3",
 "burger:32",
 "exclamation-triangle:16",
-"bells:6"
+"bells:6",
+"circle-stop:7",
+"bell-ring:7",
+"long-arrow-alt-right:25",
+"file-clipboard:21",
+"stocking:20",
+"credit-card-blank:1",
+"arrow-left-arrow-right:7",
+"user-tie-hair-mullet:6",
+"bug:17"
 ];

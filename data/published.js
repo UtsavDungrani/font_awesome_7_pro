@@ -9341,5 +9341,14 @@ window.FA_PUBLISHED = [
 "square-w:0",
 "record-vinyl:21",
 "circle-cent:3",
-"parking:6"
+"parking:6",
+"rupiah-sign:3",
+"grill-fire:24",
+"paper-plane:6",
+"dedent:3",
+"arrows-repeat-1:9",
+"user-times:0",
+"face-pleading:22",
+"arrow-down-z-a:6",
+"comment-exclamation:0"
 ];

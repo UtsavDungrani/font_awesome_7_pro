@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-rupiah-sign,3,fa-thin fa-rupiah-sign,Rupiah Sign,Thin
-grill-fire,24,fa-sharp-duotone fa-regular fa-grill-fire,Grill Fire,Sharp Duotone Regular
-paper-plane,6,fa-duotone fa-paper-plane,Paper Plane,Duotone Solid
-dedent,3,fa-thin fa-dedent,Dedent,Thin
-arrows-repeat-1,9,fa-duotone fa-thin fa-arrows-repeat-1,Arrows Repeat 1,Duotone Thin
-user-times,0,fa-solid fa-user-times,User Times,Solid
-face-pleading,22,fa-sharp fa-thin fa-face-pleading,Face Pleading,Sharp Thin
-arrow-down-z-a,6,fa-duotone fa-arrow-down-z-a,Arrow Down Z A,Duotone Solid
-comment-exclamation,0,fa-solid fa-comment-exclamation,Comment Exclamation,Solid
 camera-web,6,fa-duotone fa-camera-web,Camera Web,Duotone Solid
 magnet,21,fa-sharp fa-solid fa-magnet,Magnet,Sharp Solid
 circle-equals,23,fa-sharp-duotone fa-light fa-circle-equals,Circle Equals,Sharp Duotone Light

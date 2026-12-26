@@ -9359,5 +9359,14 @@ window.FA_PUBLISHED = [
 "magnifying-glass-minus:23",
 "flask-vial:1",
 "circle-user:25",
-"diamond-half:0"
+"diamond-half:0",
+"tickets-perforated:20",
+"swap:3",
+"comment-smile:6",
+"heat:23",
+"balance-scale:8",
+"square:23",
+"arrow-up-triangle-square:23",
+"folder-medical:0",
+"signature:23"
 ];

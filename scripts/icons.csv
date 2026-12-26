@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-tickets-perforated,20,fa-sharp fa-regular fa-tickets-perforated,Tickets Perforated,Sharp Regular
-swap,3,fa-thin fa-swap,Swap,Thin
-comment-smile,6,fa-duotone fa-comment-smile,Comment Smile,Duotone Solid
-heat,23,fa-sharp-duotone fa-light fa-heat,Heat,Sharp Duotone Light
-balance-scale,8,fa-duotone fa-regular fa-balance-scale,Balance Scale,Duotone Regular
-square,23,fa-sharp-duotone fa-light fa-square,Square,Sharp Duotone Light
-arrow-up-triangle-square,23,fa-sharp-duotone fa-light fa-arrow-up-triangle-square,Arrow Up Triangle Square,Sharp Duotone Light
-folder-medical,0,fa-solid fa-folder-medical,Folder Medical,Solid
-signature,23,fa-sharp-duotone fa-light fa-signature,Signature,Sharp Duotone Light
 calendar,16,fa-notdog fa-solid fa-calendar,Calendar,Notdog Solid
 signal-stream,9,fa-duotone fa-thin fa-signal-stream,Signal Stream,Duotone Thin
 circle-brazilian-real,6,fa-duotone fa-circle-brazilian-real,Circle Brazilian Real,Duotone Solid

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-traffic-light-stop,2,fa-light fa-traffic-light-stop,Traffic Light Stop,Light
-asterisk,20,fa-sharp fa-regular fa-asterisk,Asterisk,Sharp Regular
-baseball-bat-ball,3,fa-thin fa-baseball-bat-ball,Baseball Bat Ball,Thin
-lock-alt,25,fa-sharp-duotone fa-solid fa-lock-alt,Lock Alt,Sharp Duotone Solid
-circle-small,3,fa-thin fa-circle-small,Circle Small,Thin
-square-w,0,fa-solid fa-square-w,Square W,Solid
-record-vinyl,21,fa-sharp fa-solid fa-record-vinyl,Record Vinyl,Sharp Solid
-circle-cent,3,fa-thin fa-circle-cent,Circle Cent,Thin
-parking,6,fa-duotone fa-parking,Parking,Duotone Solid
 rupiah-sign,3,fa-thin fa-rupiah-sign,Rupiah Sign,Thin
 grill-fire,24,fa-sharp-duotone fa-regular fa-grill-fire,Grill Fire,Sharp Duotone Regular
 paper-plane,6,fa-duotone fa-paper-plane,Paper Plane,Duotone Solid

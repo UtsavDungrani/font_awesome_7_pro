@@ -9332,5 +9332,14 @@ window.FA_PUBLISHED = [
 "peace:9",
 "hand-receiving:24",
 "headphones:10",
-"nfc-magnifying-glass:8"
+"nfc-magnifying-glass:8",
+"traffic-light-stop:2",
+"asterisk:20",
+"baseball-bat-ball:3",
+"lock-alt:25",
+"circle-small:3",
+"square-w:0",
+"record-vinyl:21",
+"circle-cent:3",
+"parking:6"
 ];

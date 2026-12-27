@@ -9431,5 +9431,14 @@ window.FA_PUBLISHED = [
 "circles-overlap-3:3",
 "mailbox-open-empty:2",
 "bell-school:1",
-"monument:3"
+"monument:3",
+"edit:3",
+"heart-music-camera-bolt:23",
+"thermometer:23",
+"hashtag:0",
+"sack-xmark:6",
+"clone-plus:6",
+"360-degrees:24",
+"circle-play:25",
+"oil-well:21"
 ];

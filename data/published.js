@@ -9476,5 +9476,14 @@ window.FA_PUBLISHED = [
 "backward:29",
 "down-long:25",
 "mail-reply:0",
-"arrow-circle-down:20"
+"arrow-circle-down:20",
+"arrow-down-from-bracket:24",
+"pen-paintbrush:21",
+"comment-alt-text:25",
+"left-from-bracket:6",
+"tugrik-sign:24",
+"cloud-meatball:24",
+"grid-round-4:3",
+"barn-silo:0",
+"person-golfing:22"
 ];

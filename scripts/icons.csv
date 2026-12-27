@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-ampersand,9,fa-duotone fa-thin fa-square-ampersand,Square Ampersand,Duotone Thin
-rss-square,8,fa-duotone fa-regular fa-rss-square,Rss Square,Duotone Regular
-comment-waveform,25,fa-sharp-duotone fa-solid fa-comment-waveform,Comment Waveform,Sharp Duotone Solid
-bed-alt,6,fa-duotone fa-bed-alt,Bed Alt,Duotone Solid
-poll,26,fa-sharp-duotone fa-thin fa-poll,Poll,Sharp Duotone Thin
-circles-overlap-3,3,fa-thin fa-circles-overlap-3,Circles Overlap 3,Thin
-mailbox-open-empty,2,fa-light fa-mailbox-open-empty,Mailbox Open Empty,Light
-bell-school,1,fa-regular fa-bell-school,Bell School,Regular
-monument,3,fa-thin fa-monument,Monument,Thin
 edit,3,fa-thin fa-edit,Edit,Thin
 heart-music-camera-bolt,23,fa-sharp-duotone fa-light fa-heart-music-camera-bolt,Heart Music Camera Bolt,Sharp Duotone Light
 thermometer,23,fa-sharp-duotone fa-light fa-thermometer,Thermometer,Sharp Duotone Light

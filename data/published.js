@@ -9422,5 +9422,14 @@ window.FA_PUBLISHED = [
 "user-tag:8",
 "face-lying:6",
 "mobile:9",
-"layer-group-minus:3"
+"layer-group-minus:3",
+"square-ampersand:9",
+"rss-square:8",
+"comment-waveform:25",
+"bed-alt:6",
+"poll:26",
+"circles-overlap-3:3",
+"mailbox-open-empty:2",
+"bell-school:1",
+"monument:3"
 ];

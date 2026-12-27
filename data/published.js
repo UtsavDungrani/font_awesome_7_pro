@@ -9458,5 +9458,14 @@ window.FA_PUBLISHED = [
 "basket-shopping-simple:8",
 "face-viewfinder:3",
 "cruzeiro-sign:2",
-"glass-empty:22"
+"glass-empty:22",
+"compact-disc:15",
+"arrow-up-right-and-arrow-down-left-from-center:26",
+"ant:1",
+"file-excel:1",
+"nose:6",
+"apple-alt:3",
+"watch-fitness:1",
+"peace:23",
+"circle-phone-hangup:22"
 ];

@@ -9467,5 +9467,14 @@ window.FA_PUBLISHED = [
 "apple-alt:3",
 "watch-fitness:1",
 "peace:23",
-"circle-phone-hangup:22"
+"circle-phone-hangup:22",
+"briefcase-arrow-right:25",
+"palette-boxes:23",
+"bag-shopping:6",
+"arrows-repeat:7",
+"bring-forward:25",
+"backward:29",
+"down-long:25",
+"mail-reply:0",
+"arrow-circle-down:20"
 ];

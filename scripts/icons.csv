@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-message-arrow-up-right,7,fa-duotone fa-light fa-message-arrow-up-right,Message Arrow Up Right,Duotone Light
-book-tanakh,24,fa-sharp-duotone fa-regular fa-book-tanakh,Book Tanakh,Sharp Duotone Regular
-dashboard,11,fa-graphite fa-thin fa-dashboard,Dashboard,Graphite Thin
-envelope,24,fa-sharp-duotone fa-regular fa-envelope,Envelope,Sharp Duotone Regular
-hat-wizard,0,fa-solid fa-hat-wizard,Hat Wizard,Solid
-square-xmark,19,fa-sharp fa-light fa-square-xmark,Square Xmark,Sharp Light
-circle-ampersand,0,fa-solid fa-circle-ampersand,Circle Ampersand,Solid
-chart-network,24,fa-sharp-duotone fa-regular fa-chart-network,Chart Network,Sharp Duotone Regular
-arrow-right-to-bracket,25,fa-sharp-duotone fa-solid fa-arrow-right-to-bracket,Arrow Right To Bracket,Sharp Duotone Solid
 file-contract,23,fa-sharp-duotone fa-light fa-file-contract,File Contract,Sharp Duotone Light
 arrow-to-top,26,fa-sharp-duotone fa-thin fa-arrow-to-top,Arrow To Top,Sharp Duotone Thin
 crop-alt,9,fa-duotone fa-thin fa-crop-alt,Crop Alt,Duotone Thin

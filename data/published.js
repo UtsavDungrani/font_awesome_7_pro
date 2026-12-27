@@ -9440,5 +9440,14 @@ window.FA_PUBLISHED = [
 "clone-plus:6",
 "360-degrees:24",
 "circle-play:25",
-"oil-well:21"
+"oil-well:21",
+"message-arrow-up-right:7",
+"book-tanakh:24",
+"dashboard:11",
+"envelope:24",
+"hat-wizard:0",
+"square-xmark:19",
+"circle-ampersand:0",
+"chart-network:24",
+"arrow-right-to-bracket:25"
 ];

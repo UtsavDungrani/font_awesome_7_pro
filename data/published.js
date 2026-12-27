@@ -9386,5 +9386,14 @@ window.FA_PUBLISHED = [
 "pallet-box:9",
 "phone-square-alt:0",
 "anchor-circle-exclamation:8",
-"snooze:7"
+"snooze:7",
+"sun-plant-wilt:7",
+"dinosaur:6",
+"up-to-bracket:22",
+"arrow-up-wide-short:6",
+"shop-slash:7",
+"vent-damper:0",
+"square-list:21",
+"transmission:8",
+"rectangle-new:2"
 ];

@@ -9395,5 +9395,14 @@ window.FA_PUBLISHED = [
 "vent-damper:0",
 "square-list:21",
 "transmission:8",
-"rectangle-new:2"
+"rectangle-new:2",
+"phone-slash:18",
+"face-party:26",
+"square-peso:23",
+"circle-turkish-lira:1",
+"radio-alt:1",
+"face-pensive:26",
+"poker-chip:2",
+"octagon:22",
+"volume-high:21"
 ];

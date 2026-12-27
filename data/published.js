@@ -9413,5 +9413,14 @@ window.FA_PUBLISHED = [
 "fish-bones:6",
 "scroll:3",
 "envelope-open-dollar:24",
-"grid-2:25"
+"grid-2:25",
+"square-kip:7",
+"clock-four-thirty:3",
+"rotate-back:22",
+"pen-nib:19",
+"location-arrow:0",
+"user-tag:8",
+"face-lying:6",
+"mobile:9",
+"layer-group-minus:3"
 ];

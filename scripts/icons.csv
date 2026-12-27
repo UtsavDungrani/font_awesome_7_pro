@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-kip,7,fa-duotone fa-light fa-square-kip,Square Kip,Duotone Light
-clock-four-thirty,3,fa-thin fa-clock-four-thirty,Clock Four Thirty,Thin
-rotate-back,22,fa-sharp fa-thin fa-rotate-back,Rotate Back,Sharp Thin
-pen-nib,19,fa-sharp fa-light fa-pen-nib,Pen Nib,Sharp Light
-location-arrow,0,fa-solid fa-location-arrow,Location Arrow,Solid
-user-tag,8,fa-duotone fa-regular fa-user-tag,User Tag,Duotone Regular
-face-lying,6,fa-duotone fa-face-lying,Face Lying,Duotone Solid
-mobile,9,fa-duotone fa-thin fa-mobile,Mobile,Duotone Thin
-layer-group-minus,3,fa-thin fa-layer-group-minus,Layer Group Minus,Thin
 square-ampersand,9,fa-duotone fa-thin fa-square-ampersand,Square Ampersand,Duotone Thin
 rss-square,8,fa-duotone fa-regular fa-rss-square,Rss Square,Duotone Regular
 comment-waveform,25,fa-sharp-duotone fa-solid fa-comment-waveform,Comment Waveform,Sharp Duotone Solid

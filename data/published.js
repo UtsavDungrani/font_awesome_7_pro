@@ -9449,5 +9449,14 @@ window.FA_PUBLISHED = [
 "square-xmark:19",
 "circle-ampersand:0",
 "chart-network:24",
-"arrow-right-to-bracket:25"
+"arrow-right-to-bracket:25",
+"file-contract:23",
+"arrow-to-top:26",
+"crop-alt:9",
+"seat-airline-window:19",
+"watch-calculator:0",
+"basket-shopping-simple:8",
+"face-viewfinder:3",
+"cruzeiro-sign:2",
+"glass-empty:22"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-heart-circle-minus,21,fa-sharp fa-solid fa-heart-circle-minus,Heart Circle Minus,Sharp Solid
-at,36,fa-whiteboard fa-semibold fa-at,At,Whiteboard Semibold
-inbox-arrow-up,23,fa-sharp-duotone fa-light fa-inbox-arrow-up,Inbox Arrow Up,Sharp Duotone Light
-turn-left-down,2,fa-light fa-turn-left-down,Turn Left Down,Light
-temperature-4,3,fa-thin fa-temperature-4,Temperature 4,Thin
-fish-bones,6,fa-duotone fa-fish-bones,Fish Bones,Duotone Solid
-scroll,3,fa-thin fa-scroll,Scroll,Thin
-envelope-open-dollar,24,fa-sharp-duotone fa-regular fa-envelope-open-dollar,Envelope Open Dollar,Sharp Duotone Regular
-grid-2,25,fa-sharp-duotone fa-solid fa-grid-2,Grid 2,Sharp Duotone Solid
 square-kip,7,fa-duotone fa-light fa-square-kip,Square Kip,Duotone Light
 clock-four-thirty,3,fa-thin fa-clock-four-thirty,Clock Four Thirty,Thin
 rotate-back,22,fa-sharp fa-thin fa-rotate-back,Rotate Back,Sharp Thin

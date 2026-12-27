@@ -9404,5 +9404,14 @@ window.FA_PUBLISHED = [
 "face-pensive:26",
 "poker-chip:2",
 "octagon:22",
-"volume-high:21"
+"volume-high:21",
+"heart-circle-minus:21",
+"at:36",
+"inbox-arrow-up:23",
+"turn-left-down:2",
+"temperature-4:3",
+"fish-bones:6",
+"scroll:3",
+"envelope-open-dollar:24",
+"grid-2:25"
 ];

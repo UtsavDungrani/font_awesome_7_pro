@@ -9512,5 +9512,14 @@ window.FA_PUBLISHED = [
 "guitar:6",
 "chevron-double-right:21",
 "helicopter:9",
-"rocket-vertical:9"
+"rocket-vertical:9",
+"folder-bookmark:1",
+"objects-align-top:20",
+"calendar-star:3",
+"hose-reel:24",
+"arrow-right-from-arc:25",
+"chevron-square-up:0",
+"map-location-dot:0",
+"comment-alt:25",
+"bolt-slash:2"
 ];

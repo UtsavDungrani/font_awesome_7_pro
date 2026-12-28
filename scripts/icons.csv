@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-folder-bookmark,1,fa-regular fa-folder-bookmark,Folder Bookmark,Regular
-objects-align-top,20,fa-sharp fa-regular fa-objects-align-top,Objects Align Top,Sharp Regular
-calendar-star,3,fa-thin fa-calendar-star,Calendar Star,Thin
-hose-reel,24,fa-sharp-duotone fa-regular fa-hose-reel,Hose Reel,Sharp Duotone Regular
-arrow-right-from-arc,25,fa-sharp-duotone fa-solid fa-arrow-right-from-arc,Arrow Right From Arc,Sharp Duotone Solid
-chevron-square-up,0,fa-solid fa-chevron-square-up,Chevron Square Up,Solid
-map-location-dot,0,fa-solid fa-map-location-dot,Map Location Dot,Solid
-comment-alt,25,fa-sharp-duotone fa-solid fa-comment-alt,Comment Alt,Sharp Duotone Solid
-bolt-slash,2,fa-light fa-bolt-slash,Bolt Slash,Light
 sneaker-running,26,fa-sharp-duotone fa-thin fa-sneaker-running,Sneaker Running,Sharp Duotone Thin
 ellipsis,14,fa-jelly-fill fa-regular fa-ellipsis,Ellipsis,Jelly Fill Regular
 sensor,8,fa-duotone fa-regular fa-sensor,Sensor,Duotone Regular

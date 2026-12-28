@@ -9539,5 +9539,14 @@ window.FA_PUBLISHED = [
 "plant-wilt:9",
 "wifi-2:3",
 "melon-slice:24",
-"arrow-u-turn-right-up:26"
+"arrow-u-turn-right-up:26",
+"comment-edit:0",
+"slash:21",
+"swap:25",
+"sagittarius:21",
+"satellite:9",
+"face-shaking-vertical:9",
+"circle-a:8",
+"male:0",
+"person-walking-dashed-line-arrow-right:22"
 ];

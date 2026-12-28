@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-comment-edit,0,fa-solid fa-comment-edit,Comment Edit,Solid
-slash,21,fa-sharp fa-solid fa-slash,Slash,Sharp Solid
-swap,25,fa-sharp-duotone fa-solid fa-swap,Swap,Sharp Duotone Solid
-sagittarius,21,fa-sharp fa-solid fa-sagittarius,Sagittarius,Sharp Solid
-satellite,9,fa-duotone fa-thin fa-satellite,Satellite,Duotone Thin
-face-shaking-vertical,9,fa-duotone fa-thin fa-face-shaking-vertical,Face Shaking Vertical,Duotone Thin
-circle-a,8,fa-duotone fa-regular fa-circle-a,Circle A,Duotone Regular
-male,0,fa-solid fa-male,Male,Solid
-person-walking-dashed-line-arrow-right,22,fa-sharp fa-thin fa-person-walking-dashed-line-arrow-right,Person Walking Dashed Line Arrow Right,Sharp Thin
 moon-first-quarter-inverse,24,fa-sharp-duotone fa-regular fa-moon-first-quarter-inverse,Moon First Quarter Inverse,Sharp Duotone Regular
 file-slash,0,fa-solid fa-file-slash,File Slash,Solid
 toilets-portable,8,fa-duotone fa-regular fa-toilets-portable,Toilets Portable,Duotone Regular

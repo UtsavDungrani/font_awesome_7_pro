@@ -9485,5 +9485,14 @@ window.FA_PUBLISHED = [
 "cloud-meatball:24",
 "grid-round-4:3",
 "barn-silo:0",
-"person-golfing:22"
+"person-golfing:22",
+"arrow-up-right-from-square:12",
+"lambda:6",
+"temperature-2:8",
+"dinosaur:1",
+"cart-xmark:3",
+"face-smile-relaxed:21",
+"face-astonished:7",
+"cassette-tape:26",
+"memo:6"
 ];

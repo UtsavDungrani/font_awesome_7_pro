@@ -9494,5 +9494,14 @@ window.FA_PUBLISHED = [
 "face-smile-relaxed:21",
 "face-astonished:7",
 "cassette-tape:26",
-"memo:6"
+"memo:6",
+"car-tilt:9",
+"screwdriver:8",
+"gauge-max:19",
+"sunset:3",
+"expand:22",
+"camera-cctv:20",
+"melon-slice:23",
+"circle-half-horizontal:8",
+"user-injured:0"
 ];

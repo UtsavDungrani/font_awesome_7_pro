@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-car-tilt,9,fa-duotone fa-thin fa-car-tilt,Car Tilt,Duotone Thin
-screwdriver,8,fa-duotone fa-regular fa-screwdriver,Screwdriver,Duotone Regular
-gauge-max,19,fa-sharp fa-light fa-gauge-max,Gauge Max,Sharp Light
-sunset,3,fa-thin fa-sunset,Sunset,Thin
-expand,22,fa-sharp fa-thin fa-expand,Expand,Sharp Thin
-camera-cctv,20,fa-sharp fa-regular fa-camera-cctv,Camera Cctv,Sharp Regular
-melon-slice,23,fa-sharp-duotone fa-light fa-melon-slice,Melon Slice,Sharp Duotone Light
-circle-half-horizontal,8,fa-duotone fa-regular fa-circle-half-horizontal,Circle Half Horizontal,Duotone Regular
-user-injured,0,fa-solid fa-user-injured,User Injured,Solid
 turn-down-left,0,fa-solid fa-turn-down-left,Turn Down Left,Solid
 ethernet,2,fa-light fa-ethernet,Ethernet,Light
 layer-group,27,fa-slab fa-regular fa-layer-group,Layer Group,Slab Regular

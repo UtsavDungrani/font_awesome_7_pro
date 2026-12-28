@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-book-alt,19,fa-sharp fa-light fa-book-alt,Book Alt,Sharp Light
-trash-check,25,fa-sharp-duotone fa-solid fa-trash-check,Trash Check,Sharp Duotone Solid
-image-landscape,6,fa-duotone fa-image-landscape,Image Landscape,Duotone Solid
-money-bill-wave,6,fa-duotone fa-money-bill-wave,Money Bill Wave,Duotone Solid
-apple-crate,6,fa-duotone fa-apple-crate,Apple Crate,Duotone Solid
-hiking,2,fa-light fa-hiking,Hiking,Light
-plane-arrival,6,fa-duotone fa-plane-arrival,Plane Arrival,Duotone Solid
-gauge-min,6,fa-duotone fa-gauge-min,Gauge Min,Duotone Solid
-globe-pointer,22,fa-sharp fa-thin fa-globe-pointer,Globe Pointer,Sharp Thin
 cookie,3,fa-thin fa-cookie,Cookie,Thin
 norwegian-krone-sign,26,fa-sharp-duotone fa-thin fa-norwegian-krone-sign,Norwegian Krone Sign,Sharp Duotone Thin
 music-alt-slash,21,fa-sharp fa-solid fa-music-alt-slash,Music Alt Slash,Sharp Solid

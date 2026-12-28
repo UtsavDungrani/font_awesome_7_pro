@@ -9566,5 +9566,14 @@ window.FA_PUBLISHED = [
 "store:26",
 "arrow-right-long:3",
 "light-emergency-on:20",
-"face-shaking-horizontal:19"
+"face-shaking-horizontal:19",
+"book-alt:19",
+"trash-check:25",
+"image-landscape:6",
+"money-bill-wave:6",
+"apple-crate:6",
+"hiking:2",
+"plane-arrival:6",
+"gauge-min:6",
+"globe-pointer:22"
 ];

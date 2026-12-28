@@ -9521,5 +9521,14 @@ window.FA_PUBLISHED = [
 "chevron-square-up:0",
 "map-location-dot:0",
 "comment-alt:25",
-"bolt-slash:2"
+"bolt-slash:2",
+"sneaker-running:26",
+"ellipsis:14",
+"sensor:8",
+"tractor:9",
+"sun-haze:23",
+"phone-alt:1",
+"arrow-u-turn-up-left:23",
+"person-snowboarding:21",
+"file-jpg:8"
 ];

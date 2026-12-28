@@ -9557,5 +9557,14 @@ window.FA_PUBLISHED = [
 "gift:22",
 "bolt-slash:26",
 "arrow-turn-down-left:20",
-"building-lock:9"
+"building-lock:9",
+"tv-retro:35",
+"bags-shopping:7",
+"sportsball:20",
+"garage:26",
+"hand-point-down:6",
+"store:26",
+"arrow-right-long:3",
+"light-emergency-on:20",
+"face-shaking-horizontal:19"
 ];

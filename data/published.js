@@ -9530,5 +9530,14 @@ window.FA_PUBLISHED = [
 "phone-alt:1",
 "arrow-u-turn-up-left:23",
 "person-snowboarding:21",
-"file-jpg:8"
+"file-jpg:8",
+"user-beard:26",
+"family-dress:9",
+"carrot:21",
+"rectangle-code:7",
+"square-florin:21",
+"plant-wilt:9",
+"wifi-2:3",
+"melon-slice:24",
+"arrow-u-turn-right-up:26"
 ];

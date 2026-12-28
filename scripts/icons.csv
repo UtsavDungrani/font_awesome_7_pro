@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-user-beard,26,fa-sharp-duotone fa-thin fa-user-beard,User Beard,Sharp Duotone Thin
-family-dress,9,fa-duotone fa-thin fa-family-dress,Family Dress,Duotone Thin
-carrot,21,fa-sharp fa-solid fa-carrot,Carrot,Sharp Solid
-rectangle-code,7,fa-duotone fa-light fa-rectangle-code,Rectangle Code,Duotone Light
-square-florin,21,fa-sharp fa-solid fa-square-florin,Square Florin,Sharp Solid
-plant-wilt,9,fa-duotone fa-thin fa-plant-wilt,Plant Wilt,Duotone Thin
-wifi-2,3,fa-thin fa-wifi-2,Wifi 2,Thin
-melon-slice,24,fa-sharp-duotone fa-regular fa-melon-slice,Melon Slice,Sharp Duotone Regular
-arrow-u-turn-right-up,26,fa-sharp-duotone fa-thin fa-arrow-u-turn-right-up,Arrow U Turn Right Up,Sharp Duotone Thin
 comment-edit,0,fa-solid fa-comment-edit,Comment Edit,Solid
 slash,21,fa-sharp fa-solid fa-slash,Slash,Sharp Solid
 swap,25,fa-sharp-duotone fa-solid fa-swap,Swap,Sharp Duotone Solid

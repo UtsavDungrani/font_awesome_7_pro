@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-turn-down-left,0,fa-solid fa-turn-down-left,Turn Down Left,Solid
-ethernet,2,fa-light fa-ethernet,Ethernet,Light
-layer-group,27,fa-slab fa-regular fa-layer-group,Layer Group,Slab Regular
-brush,1,fa-regular fa-brush,Brush,Regular
-sign-posts-wrench,3,fa-thin fa-sign-posts-wrench,Sign Posts Wrench,Thin
-guitar,6,fa-duotone fa-guitar,Guitar,Duotone Solid
-chevron-double-right,21,fa-sharp fa-solid fa-chevron-double-right,Chevron Double Right,Sharp Solid
-helicopter,9,fa-duotone fa-thin fa-helicopter,Helicopter,Duotone Thin
-rocket-vertical,9,fa-duotone fa-thin fa-rocket-vertical,Rocket Vertical,Duotone Thin
 folder-bookmark,1,fa-regular fa-folder-bookmark,Folder Bookmark,Regular
 objects-align-top,20,fa-sharp fa-regular fa-objects-align-top,Objects Align Top,Sharp Regular
 calendar-star,3,fa-thin fa-calendar-star,Calendar Star,Thin

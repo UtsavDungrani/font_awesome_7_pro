@@ -9503,5 +9503,14 @@ window.FA_PUBLISHED = [
 "camera-cctv:20",
 "melon-slice:23",
 "circle-half-horizontal:8",
-"user-injured:0"
+"user-injured:0",
+"turn-down-left:0",
+"ethernet:2",
+"layer-group:27",
+"brush:1",
+"sign-posts-wrench:3",
+"guitar:6",
+"chevron-double-right:21",
+"helicopter:9",
+"rocket-vertical:9"
 ];

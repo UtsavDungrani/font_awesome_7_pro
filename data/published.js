@@ -9575,5 +9575,14 @@ window.FA_PUBLISHED = [
 "hiking:2",
 "plane-arrival:6",
 "gauge-min:6",
-"globe-pointer:22"
+"globe-pointer:22",
+"cookie:3",
+"norwegian-krone-sign:26",
+"music-alt-slash:21",
+"trash-check:21",
+"temperature-low:23",
+"8:25",
+"grid-horizontal:22",
+"head-side-speak:23",
+"pepper-hot:8"
 ];

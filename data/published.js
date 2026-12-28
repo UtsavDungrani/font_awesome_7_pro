@@ -9602,5 +9602,14 @@ window.FA_PUBLISHED = [
 "clock-one-thirty:22",
 "apple-crate:23",
 "user-secret:7",
-"tree-christmas:9"
+"tree-christmas:9",
+"arrow-circle-up:0",
+"chess-queen:2",
+"suitcase-rolling:3",
+"trash-can-xmark:7",
+"battery-exclamation:20",
+"transporter:24",
+"square-brazilian-real:1",
+"down-long-to-line:21",
+"dinosaur:8"
 ];

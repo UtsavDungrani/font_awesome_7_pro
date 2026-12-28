@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-circle-up,0,fa-solid fa-arrow-circle-up,Arrow Circle Up,Solid
-chess-queen,2,fa-light fa-chess-queen,Chess Queen,Light
-suitcase-rolling,3,fa-thin fa-suitcase-rolling,Suitcase Rolling,Thin
-trash-can-xmark,7,fa-duotone fa-light fa-trash-can-xmark,Trash Can Xmark,Duotone Light
-battery-exclamation,20,fa-sharp fa-regular fa-battery-exclamation,Battery Exclamation,Sharp Regular
-transporter,24,fa-sharp-duotone fa-regular fa-transporter,Transporter,Sharp Duotone Regular
-square-brazilian-real,1,fa-regular fa-square-brazilian-real,Square Brazilian Real,Regular
-down-long-to-line,21,fa-sharp fa-solid fa-down-long-to-line,Down Long To Line,Sharp Solid
-dinosaur,8,fa-duotone fa-regular fa-dinosaur,Dinosaur,Duotone Regular
 tire-rugged,24,fa-sharp-duotone fa-regular fa-tire-rugged,Tire Rugged,Sharp Duotone Regular
 chain,31,fa-thumbprint fa-light fa-chain,Chain,Thumbprint Light
 file-xls,23,fa-sharp-duotone fa-light fa-file-xls,File Xls,Sharp Duotone Light

@@ -9584,5 +9584,14 @@ window.FA_PUBLISHED = [
 "8:25",
 "grid-horizontal:22",
 "head-side-speak:23",
-"pepper-hot:8"
+"pepper-hot:8",
+"user-alt-slash:22",
+"expand-arrows-alt:19",
+"temperature-2:3",
+"user-police-hair-long:1",
+"image-broken:26",
+"bowl-food:1",
+"wrench-simple:0",
+"briefcase-blank:1",
+"sim-cards:9"
 ];

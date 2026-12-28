@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-baseball,9,fa-duotone fa-thin fa-baseball,Baseball,Duotone Thin
-hiking,25,fa-sharp-duotone fa-solid fa-hiking,Hiking,Sharp Duotone Solid
-republican,2,fa-light fa-republican,Republican,Light
-screen-users,21,fa-sharp fa-solid fa-screen-users,Screen Users,Sharp Solid
-folder-grid,2,fa-light fa-folder-grid,Folder Grid,Light
-clock-one-thirty,22,fa-sharp fa-thin fa-clock-one-thirty,Clock One Thirty,Sharp Thin
-apple-crate,23,fa-sharp-duotone fa-light fa-apple-crate,Apple Crate,Sharp Duotone Light
-user-secret,7,fa-duotone fa-light fa-user-secret,User Secret,Duotone Light
-tree-christmas,9,fa-duotone fa-thin fa-tree-christmas,Tree Christmas,Duotone Thin
 arrow-circle-up,0,fa-solid fa-arrow-circle-up,Arrow Circle Up,Solid
 chess-queen,2,fa-light fa-chess-queen,Chess Queen,Light
 suitcase-rolling,3,fa-thin fa-suitcase-rolling,Suitcase Rolling,Thin

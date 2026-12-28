@@ -9593,5 +9593,14 @@ window.FA_PUBLISHED = [
 "bowl-food:1",
 "wrench-simple:0",
 "briefcase-blank:1",
-"sim-cards:9"
+"sim-cards:9",
+"baseball:9",
+"hiking:25",
+"republican:2",
+"screen-users:21",
+"folder-grid:2",
+"clock-one-thirty:22",
+"apple-crate:23",
+"user-secret:7",
+"tree-christmas:9"
 ];

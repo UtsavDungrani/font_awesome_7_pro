@@ -9548,5 +9548,14 @@ window.FA_PUBLISHED = [
 "face-shaking-vertical:9",
 "circle-a:8",
 "male:0",
-"person-walking-dashed-line-arrow-right:22"
+"person-walking-dashed-line-arrow-right:22",
+"moon-first-quarter-inverse:24",
+"file-slash:0",
+"toilets-portable:8",
+"helmet-battle:6",
+"candy:22",
+"gift:22",
+"bolt-slash:26",
+"arrow-turn-down-left:20",
+"building-lock:9"
 ];

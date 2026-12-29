@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-tire-rugged,24,fa-sharp-duotone fa-regular fa-tire-rugged,Tire Rugged,Sharp Duotone Regular
-chain,31,fa-thumbprint fa-light fa-chain,Chain,Thumbprint Light
-file-xls,23,fa-sharp-duotone fa-light fa-file-xls,File Xls,Sharp Duotone Light
-non-binary,22,fa-sharp fa-thin fa-non-binary,Non Binary,Sharp Thin
-envelope-heart,19,fa-sharp fa-light fa-envelope-heart,Envelope Heart,Sharp Light
-dice,2,fa-light fa-dice,Dice,Light
-plus-square,0,fa-solid fa-plus-square,Plus Square,Solid
-robot-astromech,21,fa-sharp fa-solid fa-robot-astromech,Robot Astromech,Sharp Solid
-shield,11,fa-graphite fa-thin fa-shield,Shield,Graphite Thin
 cloud-moon,1,fa-regular fa-cloud-moon,Cloud Moon,Regular
 bold,13,fa-jelly-duo fa-regular fa-bold,Bold,Jelly Duo Regular
 projector,25,fa-sharp-duotone fa-solid fa-projector,Projector,Sharp Duotone Solid

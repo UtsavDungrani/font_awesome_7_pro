@@ -9611,5 +9611,14 @@ window.FA_PUBLISHED = [
 "transporter:24",
 "square-brazilian-real:1",
 "down-long-to-line:21",
-"dinosaur:8"
+"dinosaur:8",
+"tire-rugged:24",
+"chain:31",
+"file-xls:23",
+"non-binary:22",
+"envelope-heart:19",
+"dice:2",
+"plus-square:0",
+"robot-astromech:21",
+"shield:11"
 ];

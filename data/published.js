@@ -9683,5 +9683,14 @@ window.FA_PUBLISHED = [
 "clipboard-user:2",
 "circle-9:24",
 "display-arrow-down:7",
-"bring-forward:0"
+"bring-forward:0",
+"paperclip:27",
+"deer:2",
+"aries:19",
+"face-hushed:19",
+"industry-alt:21",
+"gifts:26",
+"toggle-off:21",
+"chevron-circle-down:21",
+"circle-tugrik:0"
 ];

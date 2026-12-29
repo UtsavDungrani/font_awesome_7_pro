@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-paperclip,27,fa-slab fa-regular fa-paperclip,Paperclip,Slab Regular
-deer,2,fa-light fa-deer,Deer,Light
-aries,19,fa-sharp fa-light fa-aries,Aries,Sharp Light
-face-hushed,19,fa-sharp fa-light fa-face-hushed,Face Hushed,Sharp Light
-industry-alt,21,fa-sharp fa-solid fa-industry-alt,Industry Alt,Sharp Solid
-gifts,26,fa-sharp-duotone fa-thin fa-gifts,Gifts,Sharp Duotone Thin
-toggle-off,21,fa-sharp fa-solid fa-toggle-off,Toggle Off,Sharp Solid
-chevron-circle-down,21,fa-sharp fa-solid fa-chevron-circle-down,Chevron Circle Down,Sharp Solid
-circle-tugrik,0,fa-solid fa-circle-tugrik,Circle Tugrik,Solid
 wheelchair,32,fa-utility fa-semibold fa-wheelchair,Wheelchair,Utility Semibold
 camcorder,2,fa-light fa-camcorder,Camcorder,Light
 down-from-bracket,9,fa-duotone fa-thin fa-down-from-bracket,Down From Bracket,Duotone Thin

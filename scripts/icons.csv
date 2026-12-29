@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-wheelchair,32,fa-utility fa-semibold fa-wheelchair,Wheelchair,Utility Semibold
-camcorder,2,fa-light fa-camcorder,Camcorder,Light
-down-from-bracket,9,fa-duotone fa-thin fa-down-from-bracket,Down From Bracket,Duotone Thin
-comment-arrow-up-right,3,fa-thin fa-comment-arrow-up-right,Comment Arrow Up Right,Thin
-lychee,25,fa-sharp-duotone fa-solid fa-lychee,Lychee,Sharp Duotone Solid
-align-center,21,fa-sharp fa-solid fa-align-center,Align Center,Sharp Solid
-tally-2,0,fa-solid fa-tally-2,Tally 2,Solid
-arrow-up,28,fa-slab-duo fa-regular fa-arrow-up,Arrow Up,Slab Duo Regular
-wifi,6,fa-duotone fa-wifi,Wifi,Duotone Solid
 foot-wing,8,fa-duotone fa-regular fa-foot-wing,Foot Wing,Duotone Regular
 nose,8,fa-duotone fa-regular fa-nose,Nose,Duotone Regular
 user-pilot-tie,21,fa-sharp fa-solid fa-user-pilot-tie,User Pilot Tie,Sharp Solid

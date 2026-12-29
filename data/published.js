@@ -9692,5 +9692,14 @@ window.FA_PUBLISHED = [
 "gifts:26",
 "toggle-off:21",
 "chevron-circle-down:21",
-"circle-tugrik:0"
+"circle-tugrik:0",
+"wheelchair:32",
+"camcorder:2",
+"down-from-bracket:9",
+"comment-arrow-up-right:3",
+"lychee:25",
+"align-center:21",
+"tally-2:0",
+"arrow-up:28",
+"wifi:6"
 ];

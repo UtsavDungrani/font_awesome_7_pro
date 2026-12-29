@@ -9701,5 +9701,14 @@ window.FA_PUBLISHED = [
 "align-center:21",
 "tally-2:0",
 "arrow-up:28",
-"wifi:6"
+"wifi:6",
+"foot-wing:8",
+"nose:8",
+"user-pilot-tie:21",
+"rectangle-code:9",
+"train-track:23",
+"shop:35",
+"book-arrow-up:20",
+"cookie:26",
+"columns-3:0"
 ];

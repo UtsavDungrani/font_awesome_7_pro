@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-foot-wing,8,fa-duotone fa-regular fa-foot-wing,Foot Wing,Duotone Regular
-nose,8,fa-duotone fa-regular fa-nose,Nose,Duotone Regular
-user-pilot-tie,21,fa-sharp fa-solid fa-user-pilot-tie,User Pilot Tie,Sharp Solid
-rectangle-code,9,fa-duotone fa-thin fa-rectangle-code,Rectangle Code,Duotone Thin
-train-track,23,fa-sharp-duotone fa-light fa-train-track,Train Track,Sharp Duotone Light
-shop,35,fa-vellum fa-solid fa-shop,Shop,Vellum Solid
-book-arrow-up,20,fa-sharp fa-regular fa-book-arrow-up,Book Arrow Up,Sharp Regular
-cookie,26,fa-sharp-duotone fa-thin fa-cookie,Cookie,Sharp Duotone Thin
-columns-3,0,fa-solid fa-columns-3,Columns 3,Solid
 volume-mute,14,fa-jelly-fill fa-regular fa-volume-mute,Volume Mute,Jelly Fill Regular
 bookmark-slash,26,fa-sharp-duotone fa-thin fa-bookmark-slash,Bookmark Slash,Sharp Duotone Thin
 bowl-scoop,7,fa-duotone fa-light fa-bowl-scoop,Bowl Scoop,Duotone Light

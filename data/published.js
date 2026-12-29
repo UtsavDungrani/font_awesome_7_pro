@@ -9656,5 +9656,14 @@ window.FA_PUBLISHED = [
 "table-cells-split:7",
 "cloud-showers-water:7",
 "location-crosshairs-slash:7",
-"quote-left:11"
+"quote-left:11",
+"tombstone-alt:3",
+"list-check:23",
+"arrow-turn-up:3",
+"broom:19",
+"arrow-alt-circle-up:0",
+"tablet:6",
+"frame:22",
+"sack-dollar:7",
+"person-ski-jumping:22"
 ];

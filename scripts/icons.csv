@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-tombstone-alt,3,fa-thin fa-tombstone-alt,Tombstone Alt,Thin
-list-check,23,fa-sharp-duotone fa-light fa-list-check,List Check,Sharp Duotone Light
-arrow-turn-up,3,fa-thin fa-arrow-turn-up,Arrow Turn Up,Thin
-broom,19,fa-sharp fa-light fa-broom,Broom,Sharp Light
-arrow-alt-circle-up,0,fa-solid fa-arrow-alt-circle-up,Arrow Alt Circle Up,Solid
-tablet,6,fa-duotone fa-tablet,Tablet,Duotone Solid
-frame,22,fa-sharp fa-thin fa-frame,Frame,Sharp Thin
-sack-dollar,7,fa-duotone fa-light fa-sack-dollar,Sack Dollar,Duotone Light
-person-ski-jumping,22,fa-sharp fa-thin fa-person-ski-jumping,Person Ski Jumping,Sharp Thin
 plug-circle-plus,24,fa-sharp-duotone fa-regular fa-plug-circle-plus,Plug Circle Plus,Sharp Duotone Regular
 grill-fire,1,fa-regular fa-grill-fire,Grill Fire,Regular
 file-plus-minus,7,fa-duotone fa-light fa-file-plus-minus,File Plus Minus,Duotone Light

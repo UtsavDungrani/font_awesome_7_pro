@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-pencil,18,fa-pixel fa-regular fa-pencil,Pencil,Pixel Regular
-face-smile-horns,19,fa-sharp fa-light fa-face-smile-horns,Face Smile Horns,Sharp Light
-owl,1,fa-regular fa-owl,Owl,Regular
-h-square,25,fa-sharp-duotone fa-solid fa-h-square,H Square,Sharp Duotone Solid
-circle-polish-zloty,9,fa-duotone fa-thin fa-circle-polish-zloty,Circle Polish Zloty,Duotone Thin
-clipboard-user,2,fa-light fa-clipboard-user,Clipboard User,Light
-circle-9,24,fa-sharp-duotone fa-regular fa-circle-9,Circle 9,Sharp Duotone Regular
-display-arrow-down,7,fa-duotone fa-light fa-display-arrow-down,Display Arrow Down,Duotone Light
-bring-forward,0,fa-solid fa-bring-forward,Bring Forward,Solid
 paperclip,27,fa-slab fa-regular fa-paperclip,Paperclip,Slab Regular
 deer,2,fa-light fa-deer,Deer,Light
 aries,19,fa-sharp fa-light fa-aries,Aries,Sharp Light

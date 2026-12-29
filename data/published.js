@@ -9674,5 +9674,14 @@ window.FA_PUBLISHED = [
 "100:22",
 "header:2",
 "diploma:1",
-"arrow-up-triangle-square:0"
+"arrow-up-triangle-square:0",
+"pencil:18",
+"face-smile-horns:19",
+"owl:1",
+"h-square:25",
+"circle-polish-zloty:9",
+"clipboard-user:2",
+"circle-9:24",
+"display-arrow-down:7",
+"bring-forward:0"
 ];

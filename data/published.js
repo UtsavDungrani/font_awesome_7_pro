@@ -9638,5 +9638,14 @@ window.FA_PUBLISHED = [
 "circle-parking:9",
 "sort:26",
 "magnifying-glass:33",
-"square-cent:19"
+"square-cent:19",
+"hyphen:22",
+"chair-office:26",
+"truck-moving:0",
+"eye-slash:18",
+"person-pinball:3",
+"award-simple:8",
+"bowl-scoops:6",
+"circleapore-dollar:2",
+"comment-check:22"
 ];

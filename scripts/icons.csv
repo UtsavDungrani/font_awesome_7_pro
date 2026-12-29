@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hyphen,22,fa-sharp fa-thin fa-hyphen,Hyphen,Sharp Thin
-chair-office,26,fa-sharp-duotone fa-thin fa-chair-office,Chair Office,Sharp Duotone Thin
-truck-moving,0,fa-solid fa-truck-moving,Truck Moving,Solid
-eye-slash,18,fa-pixel fa-regular fa-eye-slash,Eye Slash,Pixel Regular
-person-pinball,3,fa-thin fa-person-pinball,Person Pinball,Thin
-award-simple,8,fa-duotone fa-regular fa-award-simple,Award Simple,Duotone Regular
-bowl-scoops,6,fa-duotone fa-bowl-scoops,Bowl Scoops,Duotone Solid
-circleapore-dollar,2,fa-light fa-circleapore-dollar,Circleapore Dollar,Light
-comment-check,22,fa-sharp fa-thin fa-comment-check,Comment Check,Sharp Thin
 ear-circle-checkmark,3,fa-thin fa-ear-circle-checkmark,Ear Circle Checkmark,Thin
 messages-question,20,fa-sharp fa-regular fa-messages-question,Messages Question,Sharp Regular
 trailer,24,fa-sharp-duotone fa-regular fa-trailer,Trailer,Sharp Duotone Regular

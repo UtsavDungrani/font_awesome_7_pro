@@ -9710,5 +9710,14 @@ window.FA_PUBLISHED = [
 "shop:35",
 "book-arrow-up:20",
 "cookie:26",
-"columns-3:0"
+"columns-3:0",
+"volume-mute:14",
+"bookmark-slash:26",
+"bowl-scoop:7",
+"greater-than-equal:19",
+"leetcode:4",
+"caret-large-right:3",
+"arrow-right-to-line:1",
+"5:2",
+"thumbs-up:33"
 ];

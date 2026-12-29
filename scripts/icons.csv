@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-volume-mute,14,fa-jelly-fill fa-regular fa-volume-mute,Volume Mute,Jelly Fill Regular
-bookmark-slash,26,fa-sharp-duotone fa-thin fa-bookmark-slash,Bookmark Slash,Sharp Duotone Thin
-bowl-scoop,7,fa-duotone fa-light fa-bowl-scoop,Bowl Scoop,Duotone Light
-greater-than-equal,19,fa-sharp fa-light fa-greater-than-equal,Greater Than Equal,Sharp Light
-leetcode,4,fa-brands fa-leetcode,Leetcode,Brands
-caret-large-right,3,fa-thin fa-caret-large-right,Caret Large Right,Thin
-arrow-right-to-line,1,fa-regular fa-arrow-right-to-line,Arrow Right To Line,Regular
-5,2,fa-light fa-5,5,Light
-thumbs-up,33,fa-utility-duo fa-semibold fa-thumbs-up,Thumbs Up,Utility Duo Semibold
 menorah,6,fa-duotone fa-menorah,Menorah,Duotone Solid
 face-grin-hearts,7,fa-duotone fa-light fa-face-grin-hearts,Face Grin Hearts,Duotone Light
 comment-alt-smile,21,fa-sharp fa-solid fa-comment-alt-smile,Comment Alt Smile,Sharp Solid

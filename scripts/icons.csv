@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-user-circle-question,26,fa-sharp-duotone fa-thin fa-circle-user-circle-question,Circle User Circle Question,Sharp Duotone Thin
-hand,18,fa-pixel fa-regular fa-hand,Hand,Pixel Regular
-check-double,6,fa-duotone fa-check-double,Check Double,Duotone Solid
-play-flip,22,fa-sharp fa-thin fa-play-flip,Play Flip,Sharp Thin
-money-bill-wave,2,fa-light fa-money-bill-wave,Money Bill Wave,Light
-circle-parking,9,fa-duotone fa-thin fa-circle-parking,Circle Parking,Duotone Thin
-sort,26,fa-sharp-duotone fa-thin fa-sort,Sort,Sharp Duotone Thin
-magnifying-glass,33,fa-utility-duo fa-semibold fa-magnifying-glass,Magnifying Glass,Utility Duo Semibold
-square-cent,19,fa-sharp fa-light fa-square-cent,Square Cent,Sharp Light
 hyphen,22,fa-sharp fa-thin fa-hyphen,Hyphen,Sharp Thin
 chair-office,26,fa-sharp-duotone fa-thin fa-chair-office,Chair Office,Sharp Duotone Thin
 truck-moving,0,fa-solid fa-truck-moving,Truck Moving,Solid

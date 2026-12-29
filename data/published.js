@@ -9629,5 +9629,14 @@ window.FA_PUBLISHED = [
 "square-t:20",
 "brush:20",
 "backspace:6",
-"comment-code:19"
+"comment-code:19",
+"circle-user-circle-question:26",
+"hand:18",
+"check-double:6",
+"play-flip:22",
+"money-bill-wave:2",
+"circle-parking:9",
+"sort:26",
+"magnifying-glass:33",
+"square-cent:19"
 ];

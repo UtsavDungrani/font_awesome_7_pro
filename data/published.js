@@ -9620,5 +9620,14 @@ window.FA_PUBLISHED = [
 "dice:2",
 "plus-square:0",
 "robot-astromech:21",
-"shield:11"
+"shield:11",
+"cloud-moon:1",
+"bold:13",
+"projector:25",
+"arrow-down-up-across-line:8",
+"citrus-slice:2",
+"square-t:20",
+"brush:20",
+"backspace:6",
+"comment-code:19"
 ];

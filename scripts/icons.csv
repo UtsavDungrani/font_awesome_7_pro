@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-cloud-moon,1,fa-regular fa-cloud-moon,Cloud Moon,Regular
-bold,13,fa-jelly-duo fa-regular fa-bold,Bold,Jelly Duo Regular
-projector,25,fa-sharp-duotone fa-solid fa-projector,Projector,Sharp Duotone Solid
-arrow-down-up-across-line,8,fa-duotone fa-regular fa-arrow-down-up-across-line,Arrow Down Up Across Line,Duotone Regular
-citrus-slice,2,fa-light fa-citrus-slice,Citrus Slice,Light
-square-t,20,fa-sharp fa-regular fa-square-t,Square T,Sharp Regular
-brush,20,fa-sharp fa-regular fa-brush,Brush,Sharp Regular
-backspace,6,fa-duotone fa-backspace,Backspace,Duotone Solid
-comment-code,19,fa-sharp fa-light fa-comment-code,Comment Code,Sharp Light
 circle-user-circle-question,26,fa-sharp-duotone fa-thin fa-circle-user-circle-question,Circle User Circle Question,Sharp Duotone Thin
 hand,18,fa-pixel fa-regular fa-hand,Hand,Pixel Regular
 check-double,6,fa-duotone fa-check-double,Check Double,Duotone Solid

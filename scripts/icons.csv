@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-menorah,6,fa-duotone fa-menorah,Menorah,Duotone Solid
-face-grin-hearts,7,fa-duotone fa-light fa-face-grin-hearts,Face Grin Hearts,Duotone Light
-comment-alt-smile,21,fa-sharp fa-solid fa-comment-alt-smile,Comment Alt Smile,Sharp Solid
-bell-ring,1,fa-regular fa-bell-ring,Bell Ring,Regular
-dochub,4,fa-brands fa-dochub,Dochub,Brands
-face-smile-upside-down,19,fa-sharp fa-light fa-face-smile-upside-down,Face Smile Upside Down,Sharp Light
-folder-tree,3,fa-thin fa-folder-tree,Folder Tree,Thin
-shutters,3,fa-thin fa-shutters,Shutters,Thin
-temperature-0,6,fa-duotone fa-temperature-0,Temperature 0,Duotone Solid
 volume-mute,6,fa-duotone fa-volume-mute,Volume Mute,Duotone Solid
 person-snowmobiling,8,fa-duotone fa-regular fa-person-snowmobiling,Person Snowmobiling,Duotone Regular
 waveform,1,fa-regular fa-waveform,Waveform,Regular

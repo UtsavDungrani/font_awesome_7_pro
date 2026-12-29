@@ -9719,5 +9719,14 @@ window.FA_PUBLISHED = [
 "caret-large-right:3",
 "arrow-right-to-line:1",
 "5:2",
-"thumbs-up:33"
+"thumbs-up:33",
+"menorah:6",
+"face-grin-hearts:7",
+"comment-alt-smile:21",
+"bell-ring:1",
+"dochub:4",
+"face-smile-upside-down:19",
+"folder-tree:3",
+"shutters:3",
+"temperature-0:6"
 ];

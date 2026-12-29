@@ -9647,5 +9647,14 @@ window.FA_PUBLISHED = [
 "award-simple:8",
 "bowl-scoops:6",
 "circleapore-dollar:2",
-"comment-check:22"
+"comment-check:22",
+"ear-circle-checkmark:3",
+"messages-question:20",
+"trailer:24",
+"square-rupiah:3",
+"adjust:0",
+"table-cells-split:7",
+"cloud-showers-water:7",
+"location-crosshairs-slash:7",
+"quote-left:11"
 ];

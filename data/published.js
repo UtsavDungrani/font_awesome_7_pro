@@ -9800,5 +9800,14 @@ window.FA_PUBLISHED = [
 "bolt-auto:6",
 "hammer-brush:20",
 "shirt:26",
-"coins:19"
+"coins:19",
+"burger-lettuce:8",
+"clock-three-thirty:19",
+"border-inner:8",
+"skeleton:22",
+"automobile:7",
+"location-crosshairs-slash:24",
+"grapes:7",
+"shield-alt:21",
+"arrow-from-right:19"
 ];

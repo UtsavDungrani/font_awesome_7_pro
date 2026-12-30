@@ -9737,5 +9737,14 @@ window.FA_PUBLISHED = [
 "comment-nodes:20",
 "leaf:27",
 "game-console-handheld:3",
-"circle-peseta:26"
+"circle-peseta:26",
+"shirt-jersey:25",
+"square-1:7",
+"signal-3:2",
+"face-worried:0",
+"window-minimize:1",
+"diamond-exclamation:25",
+"bag-shopping-plus:20",
+"file-midi:24",
+"arrow-down-to-line:16"
 ];

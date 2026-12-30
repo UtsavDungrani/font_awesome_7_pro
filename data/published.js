@@ -9728,5 +9728,14 @@ window.FA_PUBLISHED = [
 "face-smile-upside-down:19",
 "folder-tree:3",
 "shutters:3",
-"temperature-0:6"
+"temperature-0:6",
+"volume-mute:6",
+"person-snowmobiling:8",
+"waveform:1",
+"conveyor-belt-alt:1",
+"section:24",
+"comment-nodes:20",
+"leaf:27",
+"game-console-handheld:3",
+"circle-peseta:26"
 ];

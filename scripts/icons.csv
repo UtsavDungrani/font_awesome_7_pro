@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-volume-mute,6,fa-duotone fa-volume-mute,Volume Mute,Duotone Solid
-person-snowmobiling,8,fa-duotone fa-regular fa-person-snowmobiling,Person Snowmobiling,Duotone Regular
-waveform,1,fa-regular fa-waveform,Waveform,Regular
-conveyor-belt-alt,1,fa-regular fa-conveyor-belt-alt,Conveyor Belt Alt,Regular
-section,24,fa-sharp-duotone fa-regular fa-section,Section,Sharp Duotone Regular
-comment-nodes,20,fa-sharp fa-regular fa-comment-nodes,Comment Nodes,Sharp Regular
-leaf,27,fa-slab fa-regular fa-leaf,Leaf,Slab Regular
-game-console-handheld,3,fa-thin fa-game-console-handheld,Game Console Handheld,Thin
-circle-peseta,26,fa-sharp-duotone fa-thin fa-circle-peseta,Circle Peseta,Sharp Duotone Thin
 shirt-jersey,25,fa-sharp-duotone fa-solid fa-shirt-jersey,Shirt Jersey,Sharp Duotone Solid
 square-1,7,fa-duotone fa-light fa-square-1,Square 1,Duotone Light
 signal-3,2,fa-light fa-signal-3,Signal 3,Light

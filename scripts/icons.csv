@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-gem,8,fa-duotone fa-regular fa-gem,Gem,Duotone Regular
-table-cells-row-unlock,3,fa-thin fa-table-cells-row-unlock,Table Cells Row Unlock,Thin
-person-shelter,20,fa-sharp fa-regular fa-person-shelter,Person Shelter,Sharp Regular
-circle-florin,24,fa-sharp-duotone fa-regular fa-circle-florin,Circle Florin,Sharp Duotone Regular
-folder-open,35,fa-vellum fa-solid fa-folder-open,Folder Open,Vellum Solid
-arrow-left-long,23,fa-sharp-duotone fa-light fa-arrow-left-long,Arrow Left Long,Sharp Duotone Light
-phone-arrow-right,19,fa-sharp fa-light fa-phone-arrow-right,Phone Arrow Right,Sharp Light
-location,6,fa-duotone fa-location,Location,Duotone Solid
-square-a-lock,6,fa-duotone fa-square-a-lock,Square A Lock,Duotone Solid
 computer-classic,22,fa-sharp fa-thin fa-computer-classic,Computer Classic,Sharp Thin
 rainbow-half,21,fa-sharp fa-solid fa-rainbow-half,Rainbow Half,Sharp Solid
 arrow-down-1-9,22,fa-sharp fa-thin fa-arrow-down-1-9,Arrow Down 1 9,Sharp Thin

@@ -9773,5 +9773,14 @@ window.FA_PUBLISHED = [
 "parking:21",
 "turn-left-up:26",
 "clock-two:25",
-"moon:6"
+"moon:6",
+"gem:8",
+"table-cells-row-unlock:3",
+"person-shelter:20",
+"circle-florin:24",
+"folder-open:35",
+"arrow-left-long:23",
+"phone-arrow-right:19",
+"location:6",
+"square-a-lock:6"
 ];

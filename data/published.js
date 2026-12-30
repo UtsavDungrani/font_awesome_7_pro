@@ -9818,5 +9818,14 @@ window.FA_PUBLISHED = [
 "balloon:25",
 "engine:26",
 "restroom:19",
-"file-alt:2"
+"file-alt:2",
+"skull:18",
+"arrow-right-long-to-line:1",
+"square-person-confined:24",
+"file-caret-up:24",
+"circle-ampersand:7",
+"cart-arrow-down:20",
+"wheat:26",
+"truck-ramp:21",
+"cabin:25"
 ];

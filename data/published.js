@@ -9809,5 +9809,14 @@ window.FA_PUBLISHED = [
 "location-crosshairs-slash:24",
 "grapes:7",
 "shield-alt:21",
-"arrow-from-right:19"
+"arrow-from-right:19",
+"chain-horizontal:26",
+"user-nurse-hair-long:7",
+"knife-kitchen:2",
+"circle-location-arrow:8",
+"trash-alt:6",
+"balloon:25",
+"engine:26",
+"restroom:19",
+"file-alt:2"
 ];

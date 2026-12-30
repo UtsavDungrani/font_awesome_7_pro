@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-cloud-rain,22,fa-sharp fa-thin fa-cloud-rain,Cloud Rain,Sharp Thin
-cog,31,fa-thumbprint fa-light fa-cog,Cog,Thumbprint Light
-table-bar,24,fa-sharp-duotone fa-regular fa-table-bar,Table Bar,Sharp Duotone Regular
-palette,16,fa-notdog fa-solid fa-palette,Palette,Notdog Solid
-person-seat-reclined,2,fa-light fa-person-seat-reclined,Person Seat Reclined,Light
-file-mp4,26,fa-sharp-duotone fa-thin fa-file-mp4,File Mp4,Sharp Duotone Thin
-arrow-turn-right,24,fa-sharp-duotone fa-regular fa-arrow-turn-right,Arrow Turn Right,Sharp Duotone Regular
-bracket-curly,22,fa-sharp fa-thin fa-bracket-curly,Bracket Curly,Sharp Thin
-high-definition,25,fa-sharp-duotone fa-solid fa-high-definition,High Definition,Sharp Duotone Solid
 bed,34,fa-utility-fill fa-semibold fa-bed,Bed,Utility Fill Semibold
 cny,21,fa-sharp fa-solid fa-cny,Cny,Sharp Solid
 road-circle-xmark,25,fa-sharp-duotone fa-solid fa-road-circle-xmark,Road Circle Xmark,Sharp Duotone Solid

@@ -9755,5 +9755,14 @@ window.FA_PUBLISHED = [
 "strikethrough:7",
 "water-temp:23",
 "face-holding-back-tears:9",
-"flute:20"
+"flute:20",
+"cloud-rain:22",
+"cog:31",
+"table-bar:24",
+"palette:16",
+"person-seat-reclined:2",
+"file-mp4:26",
+"arrow-turn-right:24",
+"bracket-curly:22",
+"high-definition:25"
 ];

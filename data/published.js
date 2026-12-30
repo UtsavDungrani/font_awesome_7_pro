@@ -9764,5 +9764,14 @@ window.FA_PUBLISHED = [
 "file-mp4:26",
 "arrow-turn-right:24",
 "bracket-curly:22",
-"high-definition:25"
+"high-definition:25",
+"bed:34",
+"cny:21",
+"road-circle-xmark:25",
+"location-check:6",
+"clapperboard-play:25",
+"parking:21",
+"turn-left-up:26",
+"clock-two:25",
+"moon:6"
 ];

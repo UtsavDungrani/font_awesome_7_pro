@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bed,34,fa-utility-fill fa-semibold fa-bed,Bed,Utility Fill Semibold
-cny,21,fa-sharp fa-solid fa-cny,Cny,Sharp Solid
-road-circle-xmark,25,fa-sharp-duotone fa-solid fa-road-circle-xmark,Road Circle Xmark,Sharp Duotone Solid
-location-check,6,fa-duotone fa-location-check,Location Check,Duotone Solid
-clapperboard-play,25,fa-sharp-duotone fa-solid fa-clapperboard-play,Clapperboard Play,Sharp Duotone Solid
-parking,21,fa-sharp fa-solid fa-parking,Parking,Sharp Solid
-turn-left-up,26,fa-sharp-duotone fa-thin fa-turn-left-up,Turn Left Up,Sharp Duotone Thin
-clock-two,25,fa-sharp-duotone fa-solid fa-clock-two,Clock Two,Sharp Duotone Solid
-moon,6,fa-duotone fa-moon,Moon,Duotone Solid
 gem,8,fa-duotone fa-regular fa-gem,Gem,Duotone Regular
 table-cells-row-unlock,3,fa-thin fa-table-cells-row-unlock,Table Cells Row Unlock,Thin
 person-shelter,20,fa-sharp fa-regular fa-person-shelter,Person Shelter,Sharp Regular

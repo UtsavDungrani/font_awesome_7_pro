@@ -9782,5 +9782,14 @@ window.FA_PUBLISHED = [
 "arrow-left-long:23",
 "phone-arrow-right:19",
 "location:6",
-"square-a-lock:6"
+"square-a-lock:6",
+"computer-classic:22",
+"rainbow-half:21",
+"arrow-down-1-9:22",
+"sort-asc:1",
+"teeth:25",
+"gamepad:26",
+"chf-sign:7",
+"money-bill-simple-wave:8",
+"glass-whiskey:22"
 ];

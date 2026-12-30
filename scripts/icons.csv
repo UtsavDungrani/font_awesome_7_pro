@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-computer-classic,22,fa-sharp fa-thin fa-computer-classic,Computer Classic,Sharp Thin
-rainbow-half,21,fa-sharp fa-solid fa-rainbow-half,Rainbow Half,Sharp Solid
-arrow-down-1-9,22,fa-sharp fa-thin fa-arrow-down-1-9,Arrow Down 1 9,Sharp Thin
-sort-asc,1,fa-regular fa-sort-asc,Sort Asc,Regular
-teeth,25,fa-sharp-duotone fa-solid fa-teeth,Teeth,Sharp Duotone Solid
-gamepad,26,fa-sharp-duotone fa-thin fa-gamepad,Gamepad,Sharp Duotone Thin
-chf-sign,7,fa-duotone fa-light fa-chf-sign,Chf Sign,Duotone Light
-money-bill-simple-wave,8,fa-duotone fa-regular fa-money-bill-simple-wave,Money Bill Simple Wave,Duotone Regular
-glass-whiskey,22,fa-sharp fa-thin fa-glass-whiskey,Glass Whiskey,Sharp Thin
 add,29,fa-slab-press fa-regular fa-add,Add,Slab Press Regular
 calendar-heart,2,fa-light fa-calendar-heart,Calendar Heart,Light
 flag,24,fa-sharp-duotone fa-regular fa-flag,Flag,Sharp Duotone Regular

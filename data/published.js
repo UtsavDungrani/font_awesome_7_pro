@@ -9746,5 +9746,14 @@ window.FA_PUBLISHED = [
 "diamond-exclamation:25",
 "bag-shopping-plus:20",
 "file-midi:24",
-"arrow-down-to-line:16"
+"arrow-down-to-line:16",
+"level-up-alt:6",
+"money-bill-wave:18",
+"lighthouse:26",
+"circle-k:3",
+"laptop:10",
+"strikethrough:7",
+"water-temp:23",
+"face-holding-back-tears:9",
+"flute:20"
 ];

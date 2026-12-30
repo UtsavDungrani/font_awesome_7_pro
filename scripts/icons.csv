@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-add,29,fa-slab-press fa-regular fa-add,Add,Slab Press Regular
-calendar-heart,2,fa-light fa-calendar-heart,Calendar Heart,Light
-flag,24,fa-sharp-duotone fa-regular fa-flag,Flag,Sharp Duotone Regular
-table-rows-remove-above,9,fa-duotone fa-thin fa-table-rows-remove-above,Table Rows Remove Above,Duotone Thin
-hard-drive,24,fa-sharp-duotone fa-regular fa-hard-drive,Hard Drive,Sharp Duotone Regular
-bolt-auto,6,fa-duotone fa-bolt-auto,Bolt Auto,Duotone Solid
-hammer-brush,20,fa-sharp fa-regular fa-hammer-brush,Hammer Brush,Sharp Regular
-shirt,26,fa-sharp-duotone fa-thin fa-shirt,Shirt,Sharp Duotone Thin
-coins,19,fa-sharp fa-light fa-coins,Coins,Sharp Light
 burger-lettuce,8,fa-duotone fa-regular fa-burger-lettuce,Burger Lettuce,Duotone Regular
 clock-three-thirty,19,fa-sharp fa-light fa-clock-three-thirty,Clock Three Thirty,Sharp Light
 border-inner,8,fa-duotone fa-regular fa-border-inner,Border Inner,Duotone Regular

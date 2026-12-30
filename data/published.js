@@ -9791,5 +9791,14 @@ window.FA_PUBLISHED = [
 "gamepad:26",
 "chf-sign:7",
 "money-bill-simple-wave:8",
-"glass-whiskey:22"
+"glass-whiskey:22",
+"add:29",
+"calendar-heart:2",
+"flag:24",
+"table-rows-remove-above:9",
+"hard-drive:24",
+"bolt-auto:6",
+"hammer-brush:20",
+"shirt:26",
+"coins:19"
 ];

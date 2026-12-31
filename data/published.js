@@ -9827,5 +9827,14 @@ window.FA_PUBLISHED = [
 "cart-arrow-down:20",
 "wheat:26",
 "truck-ramp:21",
-"cabin:25"
+"cabin:25",
+"rectangle-history:8",
+"table-columns-add-after:1",
+"lightbulb-slash:1",
+"chess-pawn:25",
+"circle-3:20",
+"cake-slice:26",
+"face-grin-wink:1",
+"bowl-chopsticks:23",
+"sort-desc:3"
 ];

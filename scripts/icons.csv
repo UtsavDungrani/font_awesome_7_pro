@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-rectangle-history,8,fa-duotone fa-regular fa-rectangle-history,Rectangle History,Duotone Regular
-table-columns-add-after,1,fa-regular fa-table-columns-add-after,Table Columns Add After,Regular
-lightbulb-slash,1,fa-regular fa-lightbulb-slash,Lightbulb Slash,Regular
-chess-pawn,25,fa-sharp-duotone fa-solid fa-chess-pawn,Chess Pawn,Sharp Duotone Solid
-circle-3,20,fa-sharp fa-regular fa-circle-3,Circle 3,Sharp Regular
-cake-slice,26,fa-sharp-duotone fa-thin fa-cake-slice,Cake Slice,Sharp Duotone Thin
-face-grin-wink,1,fa-regular fa-face-grin-wink,Face Grin Wink,Regular
-bowl-chopsticks,23,fa-sharp-duotone fa-light fa-bowl-chopsticks,Bowl Chopsticks,Sharp Duotone Light
-sort-desc,3,fa-thin fa-sort-desc,Sort Desc,Thin
 envelope-square,7,fa-duotone fa-light fa-envelope-square,Envelope Square,Duotone Light
 sax-hot,24,fa-sharp-duotone fa-regular fa-sax-hot,Sax Hot,Sharp Duotone Regular
 store-slash,8,fa-duotone fa-regular fa-store-slash,Store Slash,Duotone Regular

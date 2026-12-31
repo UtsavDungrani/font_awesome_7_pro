@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-circle-eurozone,1,fa-regular fa-circle-eurozone,Circle Eurozone,Regular
-blender,6,fa-duotone fa-blender,Blender,Duotone Solid
-circle-trash,20,fa-sharp fa-regular fa-circle-trash,Circle Trash,Sharp Regular
-times-to-slot,20,fa-sharp fa-regular fa-times-to-slot,Times To Slot,Sharp Regular
-pump,19,fa-sharp fa-light fa-pump,Pump,Sharp Light
-boot,25,fa-sharp-duotone fa-solid fa-boot,Boot,Sharp Duotone Solid
-circle-polish-zloty,1,fa-regular fa-circle-polish-zloty,Circle Polish Zloty,Regular
-sim-cards,6,fa-duotone fa-sim-cards,Sim Cards,Duotone Solid
-face-thermometer,23,fa-sharp-duotone fa-light fa-face-thermometer,Face Thermometer,Sharp Duotone Light
 face-surprise,22,fa-sharp fa-thin fa-face-surprise,Face Surprise,Sharp Thin
 car-burst,26,fa-sharp-duotone fa-thin fa-car-burst,Car Burst,Sharp Duotone Thin
 square-xmark,1,fa-regular fa-square-xmark,Square Xmark,Regular

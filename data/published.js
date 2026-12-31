@@ -9926,5 +9926,14 @@ window.FA_PUBLISHED = [
 "tv-retro:12",
 "watermelon-slice:3",
 "file-circle-question:21",
-"eclipse-alt:0"
+"eclipse-alt:0",
+"circle-eurozone:1",
+"blender:6",
+"circle-trash:20",
+"times-to-slot:20",
+"pump:19",
+"boot:25",
+"circle-polish-zloty:1",
+"sim-cards:6",
+"face-thermometer:23"
 ];

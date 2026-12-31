@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-palette,22,fa-sharp fa-thin fa-palette,Palette,Sharp Thin
-credit-card-front,3,fa-thin fa-credit-card-front,Credit Card Front,Thin
-direction-left-right,1,fa-regular fa-direction-left-right,Direction Left Right,Regular
-spray-can,22,fa-sharp fa-thin fa-spray-can,Spray Can,Sharp Thin
-nfc-lock,9,fa-duotone fa-thin fa-nfc-lock,Nfc Lock,Duotone Thin
-clock-seven,3,fa-thin fa-clock-seven,Clock Seven,Thin
-boot-heeled,7,fa-duotone fa-light fa-boot-heeled,Boot Heeled,Duotone Light
-fish,21,fa-sharp fa-solid fa-fish,Fish,Sharp Solid
-leafy-green,7,fa-duotone fa-light fa-leafy-green,Leafy Green,Duotone Light
 square,17,fa-notdog-duo fa-solid fa-square,Square,Notdog Duo Solid
 caduceus,7,fa-duotone fa-light fa-caduceus,Caduceus,Duotone Light
 arrows-up-down,1,fa-regular fa-arrows-up-down,Arrows Up Down,Regular

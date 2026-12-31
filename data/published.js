@@ -9845,5 +9845,14 @@ window.FA_PUBLISHED = [
 "helicopter:0",
 "microscope:26",
 "mandolin:24",
-"circle-hryvnia:0"
+"circle-hryvnia:0",
+"palette:22",
+"credit-card-front:3",
+"direction-left-right:1",
+"spray-can:22",
+"nfc-lock:9",
+"clock-seven:3",
+"boot-heeled:7",
+"fish:21",
+"leafy-green:7"
 ];

@@ -9935,5 +9935,14 @@ window.FA_PUBLISHED = [
 "boot:25",
 "circle-polish-zloty:1",
 "sim-cards:6",
-"face-thermometer:23"
+"face-thermometer:23",
+"face-surprise:22",
+"car-burst:26",
+"square-xmark:1",
+"garlic:9",
+"toggle-off:24",
+"dryer-alt:3",
+"hubspot:4",
+"blackboard:19",
+"filter:19"
 ];

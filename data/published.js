@@ -9899,5 +9899,14 @@ window.FA_PUBLISHED = [
 "mountain:1",
 "hexagon-nodes-bolt:1",
 "cheese-swiss:1",
-"qrcode:20"
+"qrcode:20",
+"arrow-right-long-to-line:23",
+"mastodon:4",
+"circle-equals:7",
+"caret-circle-right:21",
+"person-carry:26",
+"charging-station:3",
+"cart-circle-plus:23",
+"compress:12",
+"circle-plus:12"
 ];

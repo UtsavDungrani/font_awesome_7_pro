@@ -9872,5 +9872,14 @@ window.FA_PUBLISHED = [
 "user-pilot-hair-long:26",
 "u-turn-down-right:22",
 "ship:13",
-"bar-progress-empty:24"
+"bar-progress-empty:24",
+"face-swear:21",
+"angry:19",
+"user-edit:1",
+"phone-arrow-up:7",
+"franc-sign:22",
+"square-bangladeshi-taka:22",
+"circle-wifi:26",
+"tally-2:2",
+"truck-monster:23"
 ];

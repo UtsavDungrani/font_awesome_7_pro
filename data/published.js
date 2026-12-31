@@ -9854,5 +9854,14 @@ window.FA_PUBLISHED = [
 "clock-seven:3",
 "boot-heeled:7",
 "fish:21",
-"leafy-green:7"
+"leafy-green:7",
+"square:17",
+"caduceus:7",
+"arrows-up-down:1",
+"temperature-high:22",
+"ror:4",
+"plane:35",
+"party-horn:25",
+"message-question:24",
+"table-rows-remove-below:1"
 ];

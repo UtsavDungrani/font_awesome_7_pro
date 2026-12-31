@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-sliders,28,fa-slab-duo fa-regular fa-sliders,Sliders,Slab Duo Regular
-school-unlock,9,fa-duotone fa-thin fa-school-unlock,School Unlock,Duotone Thin
-face-downcast-sweat,0,fa-solid fa-face-downcast-sweat,Face Downcast Sweat,Solid
-cart-shopping,7,fa-duotone fa-light fa-cart-shopping,Cart Shopping,Duotone Light
-scarf,6,fa-duotone fa-scarf,Scarf,Duotone Solid
-tv-retro,12,fa-jelly fa-regular fa-tv-retro,Tv Retro,Jelly Regular
-watermelon-slice,3,fa-thin fa-watermelon-slice,Watermelon Slice,Thin
-file-circle-question,21,fa-sharp fa-solid fa-file-circle-question,File Circle Question,Sharp Solid
-eclipse-alt,0,fa-solid fa-eclipse-alt,Eclipse Alt,Solid
 circle-eurozone,1,fa-regular fa-circle-eurozone,Circle Eurozone,Regular
 blender,6,fa-duotone fa-blender,Blender,Duotone Solid
 circle-trash,20,fa-sharp fa-regular fa-circle-trash,Circle Trash,Sharp Regular

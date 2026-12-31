@@ -9917,5 +9917,14 @@ window.FA_PUBLISHED = [
 "vials:26",
 "arrow-down:34",
 "cart-arrow-down:19",
-"slider-circle:26"
+"slider-circle:26",
+"sliders:28",
+"school-unlock:9",
+"face-downcast-sweat:0",
+"cart-shopping:7",
+"scarf:6",
+"tv-retro:12",
+"watermelon-slice:3",
+"file-circle-question:21",
+"eclipse-alt:0"
 ];

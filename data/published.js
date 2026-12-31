@@ -9863,5 +9863,14 @@ window.FA_PUBLISHED = [
 "plane:35",
 "party-horn:25",
 "message-question:24",
-"table-rows-remove-below:1"
+"table-rows-remove-below:1",
+"anchor-circle-check:3",
+"arrow-up-a-z:20",
+"circle-w:6",
+"circle-hryvnia:21",
+"arrow-right-to-city:8",
+"user-pilot-hair-long:26",
+"u-turn-down-right:22",
+"ship:13",
+"bar-progress-empty:24"
 ];

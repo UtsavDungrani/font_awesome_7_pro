@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-anchor-circle-check,3,fa-thin fa-anchor-circle-check,Anchor Circle Check,Thin
-arrow-up-a-z,20,fa-sharp fa-regular fa-arrow-up-a-z,Arrow Up A Z,Sharp Regular
-circle-w,6,fa-duotone fa-circle-w,Circle W,Duotone Solid
-circle-hryvnia,21,fa-sharp fa-solid fa-circle-hryvnia,Circle Hryvnia,Sharp Solid
-arrow-right-to-city,8,fa-duotone fa-regular fa-arrow-right-to-city,Arrow Right To City,Duotone Regular
-user-pilot-hair-long,26,fa-sharp-duotone fa-thin fa-user-pilot-hair-long,User Pilot Hair Long,Sharp Duotone Thin
-u-turn-down-right,22,fa-sharp fa-thin fa-u-turn-down-right,U Turn Down Right,Sharp Thin
-ship,13,fa-jelly-duo fa-regular fa-ship,Ship,Jelly Duo Regular
-bar-progress-empty,24,fa-sharp-duotone fa-regular fa-bar-progress-empty,Bar Progress Empty,Sharp Duotone Regular
 face-swear,21,fa-sharp fa-solid fa-face-swear,Face Swear,Sharp Solid
 angry,19,fa-sharp fa-light fa-angry,Angry,Sharp Light
 user-edit,1,fa-regular fa-user-edit,User Edit,Regular

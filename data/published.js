@@ -9836,5 +9836,14 @@ window.FA_PUBLISHED = [
 "cake-slice:26",
 "face-grin-wink:1",
 "bowl-chopsticks:23",
-"sort-desc:3"
+"sort-desc:3",
+"envelope-square:7",
+"sax-hot:24",
+"store-slash:8",
+"box:33",
+"gun-squirt:7",
+"helicopter:0",
+"microscope:26",
+"mandolin:24",
+"circle-hryvnia:0"
 ];

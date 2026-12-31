@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-caret-circle-up,25,fa-sharp-duotone fa-solid fa-caret-circle-up,Caret Circle Up,Sharp Duotone Solid
-bible,7,fa-duotone fa-light fa-bible,Bible,Duotone Light
-award,26,fa-sharp-duotone fa-thin fa-award,Award,Sharp Duotone Thin
-face-kiss-beam,8,fa-duotone fa-regular fa-face-kiss-beam,Face Kiss Beam,Duotone Regular
-expand,12,fa-jelly fa-regular fa-expand,Expand,Jelly Regular
-square-litecoin,23,fa-sharp-duotone fa-light fa-square-litecoin,Square Litecoin,Sharp Duotone Light
-flag-alt,21,fa-sharp fa-solid fa-flag-alt,Flag Alt,Sharp Solid
-tag,24,fa-sharp-duotone fa-regular fa-tag,Tag,Sharp Duotone Regular
-screencast,32,fa-utility fa-semibold fa-screencast,Screencast,Utility Semibold
 square-danish-krone,23,fa-sharp-duotone fa-light fa-square-danish-krone,Square Danish Krone,Sharp Duotone Light
 clock-three-thirty,7,fa-duotone fa-light fa-clock-three-thirty,Clock Three Thirty,Duotone Light
 location-arrow,18,fa-pixel fa-regular fa-location-arrow,Location Arrow,Pixel Regular

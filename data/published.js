@@ -9881,5 +9881,14 @@ window.FA_PUBLISHED = [
 "square-bangladeshi-taka:22",
 "circle-wifi:26",
 "tally-2:2",
-"truck-monster:23"
+"truck-monster:23",
+"caret-circle-up:25",
+"bible:7",
+"award:26",
+"face-kiss-beam:8",
+"expand:12",
+"square-litecoin:23",
+"flag-alt:21",
+"tag:24",
+"screencast:32"
 ];

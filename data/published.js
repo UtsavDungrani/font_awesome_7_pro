@@ -9890,5 +9890,14 @@ window.FA_PUBLISHED = [
 "square-litecoin:23",
 "flag-alt:21",
 "tag:24",
-"screencast:32"
+"screencast:32",
+"square-danish-krone:23",
+"clock-three-thirty:7",
+"location-arrow:18",
+"eclipse-alt:21",
+"folder-cog:9",
+"mountain:1",
+"hexagon-nodes-bolt:1",
+"cheese-swiss:1",
+"qrcode:20"
 ];

@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-square-danish-krone,23,fa-sharp-duotone fa-light fa-square-danish-krone,Square Danish Krone,Sharp Duotone Light
-clock-three-thirty,7,fa-duotone fa-light fa-clock-three-thirty,Clock Three Thirty,Duotone Light
-location-arrow,18,fa-pixel fa-regular fa-location-arrow,Location Arrow,Pixel Regular
-eclipse-alt,21,fa-sharp fa-solid fa-eclipse-alt,Eclipse Alt,Sharp Solid
-folder-cog,9,fa-duotone fa-thin fa-folder-cog,Folder Cog,Duotone Thin
-mountain,1,fa-regular fa-mountain,Mountain,Regular
-hexagon-nodes-bolt,1,fa-regular fa-hexagon-nodes-bolt,Hexagon Nodes Bolt,Regular
-cheese-swiss,1,fa-regular fa-cheese-swiss,Cheese Swiss,Regular
-qrcode,20,fa-sharp fa-regular fa-qrcode,Qrcode,Sharp Regular
 arrow-right-long-to-line,23,fa-sharp-duotone fa-light fa-arrow-right-long-to-line,Arrow Right Long To Line,Sharp Duotone Light
 mastodon,4,fa-brands fa-mastodon,Mastodon,Brands
 circle-equals,7,fa-duotone fa-light fa-circle-equals,Circle Equals,Duotone Light

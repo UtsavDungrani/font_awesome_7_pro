@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-hand-scissors,0,fa-solid fa-hand-scissors,Hand Scissors,Solid
-stethoscope,1,fa-regular fa-stethoscope,Stethoscope,Regular
-bullseye,19,fa-sharp fa-light fa-bullseye,Bullseye,Sharp Light
-grid-round,2,fa-light fa-grid-round,Grid Round,Light
-tire-rugged,22,fa-sharp fa-thin fa-tire-rugged,Tire Rugged,Sharp Thin
-vials,26,fa-sharp-duotone fa-thin fa-vials,Vials,Sharp Duotone Thin
-arrow-down,34,fa-utility-fill fa-semibold fa-arrow-down,Arrow Down,Utility Fill Semibold
-cart-arrow-down,19,fa-sharp fa-light fa-cart-arrow-down,Cart Arrow Down,Sharp Light
-slider-circle,26,fa-sharp-duotone fa-thin fa-slider-circle,Slider Circle,Sharp Duotone Thin
 sliders,28,fa-slab-duo fa-regular fa-sliders,Sliders,Slab Duo Regular
 school-unlock,9,fa-duotone fa-thin fa-school-unlock,School Unlock,Duotone Thin
 face-downcast-sweat,0,fa-solid fa-face-downcast-sweat,Face Downcast Sweat,Solid

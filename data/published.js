@@ -9908,5 +9908,14 @@ window.FA_PUBLISHED = [
 "charging-station:3",
 "cart-circle-plus:23",
 "compress:12",
-"circle-plus:12"
+"circle-plus:12",
+"hand-scissors:0",
+"stethoscope:1",
+"bullseye:19",
+"grid-round:2",
+"tire-rugged:22",
+"vials:26",
+"arrow-down:34",
+"cart-arrow-down:19",
+"slider-circle:26"
 ];

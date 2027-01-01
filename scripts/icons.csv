@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-face-grin-beam-sweat,1,fa-regular fa-face-grin-beam-sweat,Face Grin Beam Sweat,Regular
-keyboard,3,fa-thin fa-keyboard,Keyboard,Thin
-face-kiss-beam,7,fa-duotone fa-light fa-face-kiss-beam,Face Kiss Beam,Duotone Light
-direction-left-right,3,fa-thin fa-direction-left-right,Direction Left Right,Thin
-columns-3,6,fa-duotone fa-columns-3,Columns 3,Duotone Solid
-bolt-lightning,20,fa-sharp fa-regular fa-bolt-lightning,Bolt Lightning,Sharp Regular
-cheese-swiss,7,fa-duotone fa-light fa-cheese-swiss,Cheese Swiss,Duotone Light
-circle-7,21,fa-sharp fa-solid fa-circle-7,Circle 7,Sharp Solid
-building,8,fa-duotone fa-regular fa-building,Building,Duotone Regular
 projector,7,fa-duotone fa-light fa-projector,Projector,Duotone Light
 money-bill-trend-up,23,fa-sharp-duotone fa-light fa-money-bill-trend-up,Money Bill Trend Up,Sharp Duotone Light
 square-nfi,21,fa-sharp fa-solid fa-square-nfi,Square Nfi,Sharp Solid

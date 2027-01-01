@@ -9998,5 +9998,14 @@ window.FA_PUBLISHED = [
 "circle-austral:0",
 "tugrik-sign:9",
 "shield-heart:20",
-"mug-hot:33"
+"mug-hot:33",
+"face-grin-beam-sweat:1",
+"keyboard:3",
+"face-kiss-beam:7",
+"direction-left-right:3",
+"columns-3:6",
+"bolt-lightning:20",
+"cheese-swiss:7",
+"circle-7:21",
+"building:8"
 ];

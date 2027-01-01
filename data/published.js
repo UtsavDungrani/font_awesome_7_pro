@@ -9971,5 +9971,14 @@ window.FA_PUBLISHED = [
 "chevron-double-up:26",
 "toilet:7",
 "magnifying-glass-minus:25",
-"person-military-pointing:7"
+"person-military-pointing:7",
+"table-columns-add-after:24",
+"minus:29",
+"teletype-answer:1",
+"blinds-raised:1",
+"ramp-loading:1",
+"wifi-slash:18",
+"kip-sign:3",
+"car-alt:7",
+"arrow-square-down:7"
 ];

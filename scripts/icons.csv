@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-table-columns-add-after,24,fa-sharp-duotone fa-regular fa-table-columns-add-after,Table Columns Add After,Sharp Duotone Regular
-minus,29,fa-slab-press fa-regular fa-minus,Minus,Slab Press Regular
-teletype-answer,1,fa-regular fa-teletype-answer,Teletype Answer,Regular
-blinds-raised,1,fa-regular fa-blinds-raised,Blinds Raised,Regular
-ramp-loading,1,fa-regular fa-ramp-loading,Ramp Loading,Regular
-wifi-slash,18,fa-pixel fa-regular fa-wifi-slash,Wifi Slash,Pixel Regular
-kip-sign,3,fa-thin fa-kip-sign,Kip Sign,Thin
-car-alt,7,fa-duotone fa-light fa-car-alt,Car Alt,Duotone Light
-arrow-square-down,7,fa-duotone fa-light fa-arrow-square-down,Arrow Square Down,Duotone Light
 bus,6,fa-duotone fa-bus,Bus,Duotone Solid
 bridge-circle-check,1,fa-regular fa-bridge-circle-check,Bridge Circle Check,Regular
 check-double,3,fa-thin fa-check-double,Check Double,Thin

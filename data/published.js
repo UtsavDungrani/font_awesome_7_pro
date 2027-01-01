@@ -9980,5 +9980,14 @@ window.FA_PUBLISHED = [
 "wifi-slash:18",
 "kip-sign:3",
 "car-alt:7",
-"arrow-square-down:7"
+"arrow-square-down:7",
+"bus:6",
+"bridge-circle-check:1",
+"check-double:3",
+"stretcher:26",
+"cassette-tape:25",
+"rectangle-history-circle-plus:25",
+"skull:27",
+"heart-half:23",
+"circle-microphone:19"
 ];

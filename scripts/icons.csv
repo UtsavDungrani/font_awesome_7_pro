@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bus,6,fa-duotone fa-bus,Bus,Duotone Solid
-bridge-circle-check,1,fa-regular fa-bridge-circle-check,Bridge Circle Check,Regular
-check-double,3,fa-thin fa-check-double,Check Double,Thin
-stretcher,26,fa-sharp-duotone fa-thin fa-stretcher,Stretcher,Sharp Duotone Thin
-cassette-tape,25,fa-sharp-duotone fa-solid fa-cassette-tape,Cassette Tape,Sharp Duotone Solid
-rectangle-history-circle-plus,25,fa-sharp-duotone fa-solid fa-rectangle-history-circle-plus,Rectangle History Circle Plus,Sharp Duotone Solid
-skull,27,fa-slab fa-regular fa-skull,Skull,Slab Regular
-heart-half,23,fa-sharp-duotone fa-light fa-heart-half,Heart Half,Sharp Duotone Light
-circle-microphone,19,fa-sharp fa-light fa-circle-microphone,Circle Microphone,Sharp Light
 laptop-binary,26,fa-sharp-duotone fa-thin fa-laptop-binary,Laptop Binary,Sharp Duotone Thin
 arrow-rotate-right-10,33,fa-utility-duo fa-semibold fa-arrow-rotate-right-10,Arrow Rotate Right 10,Utility Duo Semibold
 toothbrush,20,fa-sharp fa-regular fa-toothbrush,Toothbrush,Sharp Regular

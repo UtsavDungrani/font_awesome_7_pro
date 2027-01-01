@@ -9962,5 +9962,14 @@ window.FA_PUBLISHED = [
 "chair:2",
 "clapperboard:19",
 "person-waving:7",
-"file-contract:8"
+"file-contract:8",
+"caret-circle-down:7",
+"tablet-android-alt:24",
+"pen-alt-slash:8",
+"ballot:26",
+"circle-sort-up:26",
+"chevron-double-up:26",
+"toilet:7",
+"magnifying-glass-minus:25",
+"person-military-pointing:7"
 ];

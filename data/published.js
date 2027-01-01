@@ -9989,5 +9989,14 @@ window.FA_PUBLISHED = [
 "rectangle-history-circle-plus:25",
 "skull:27",
 "heart-half:23",
-"circle-microphone:19"
+"circle-microphone:19",
+"laptop-binary:26",
+"arrow-rotate-right-10:33",
+"toothbrush:20",
+"wand-sparkles:24",
+"non-binary:21",
+"circle-austral:0",
+"tugrik-sign:9",
+"shield-heart:20",
+"mug-hot:33"
 ];

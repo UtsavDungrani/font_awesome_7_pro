@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-left-long-to-line,2,fa-light fa-arrow-left-long-to-line,Arrow Left Long To Line,Light
-clipboard-list-check,2,fa-light fa-clipboard-list-check,Clipboard List Check,Light
-shirt-long-sleeve,8,fa-duotone fa-regular fa-shirt-long-sleeve,Shirt Long Sleeve,Duotone Regular
-chess-rook-alt,8,fa-duotone fa-regular fa-chess-rook-alt,Chess Rook Alt,Duotone Regular
-circle-q,22,fa-sharp fa-thin fa-circle-q,Circle Q,Sharp Thin
-barn-silo,25,fa-sharp-duotone fa-solid fa-barn-silo,Barn Silo,Sharp Duotone Solid
-lights-holiday,25,fa-sharp-duotone fa-solid fa-lights-holiday,Lights Holiday,Sharp Duotone Solid
-tree-alt,9,fa-duotone fa-thin fa-tree-alt,Tree Alt,Duotone Thin
-moon-full-inverse,22,fa-sharp fa-thin fa-moon-full-inverse,Moon Full Inverse,Sharp Thin
 pencil,34,fa-utility-fill fa-semibold fa-pencil,Pencil,Utility Fill Semibold
 truck-suv,6,fa-duotone fa-truck-suv,Truck Suv,Duotone Solid
 face-viewfinder,24,fa-sharp-duotone fa-regular fa-face-viewfinder,Face Viewfinder,Sharp Duotone Regular

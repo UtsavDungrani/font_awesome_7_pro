@@ -10016,5 +10016,14 @@ window.FA_PUBLISHED = [
 "circle-turkish-lira:22",
 "person-meditating:23",
 "clipboard-question:2",
-"outlet:26"
+"outlet:26",
+"arrow-left-long-to-line:2",
+"clipboard-list-check:2",
+"shirt-long-sleeve:8",
+"chess-rook-alt:8",
+"circle-q:22",
+"barn-silo:25",
+"lights-holiday:25",
+"tree-alt:9",
+"moon-full-inverse:22"
 ];

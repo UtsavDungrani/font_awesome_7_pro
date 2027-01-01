@@ -9944,5 +9944,14 @@ window.FA_PUBLISHED = [
 "dryer-alt:3",
 "hubspot:4",
 "blackboard:19",
-"filter:19"
+"filter:19",
+"arrow-up-from-ground-water:8",
+"mobile-alt:19",
+"truck-ladder:24",
+"face-disguise:25",
+"chess-clock-alt:19",
+"reflect-vertical:1",
+"bar-progress-full:24",
+"lira-sign:7",
+"compress-alt:8"
 ];

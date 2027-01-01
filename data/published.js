@@ -9953,5 +9953,14 @@ window.FA_PUBLISHED = [
 "reflect-vertical:1",
 "bar-progress-full:24",
 "lira-sign:7",
-"compress-alt:8"
+"compress-alt:8",
+"calendar-plus:21",
+"arrow-alt-circle-up:22",
+"snow-blowing:22",
+"pizza-slice:19",
+"chess-clock-alt:8",
+"chair:2",
+"clapperboard:19",
+"person-waving:7",
+"file-contract:8"
 ];

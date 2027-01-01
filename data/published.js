@@ -10007,5 +10007,14 @@ window.FA_PUBLISHED = [
 "bolt-lightning:20",
 "cheese-swiss:7",
 "circle-7:21",
-"building:8"
+"building:8",
+"projector:7",
+"money-bill-trend-up:23",
+"square-nfi:21",
+"user-pilot:20",
+"scroll:24",
+"circle-turkish-lira:22",
+"person-meditating:23",
+"clipboard-question:2",
+"outlet:26"
 ];

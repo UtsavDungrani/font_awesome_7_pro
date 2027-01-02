@@ -10034,5 +10034,14 @@ window.FA_PUBLISHED = [
 "cloud-bolt-moon:22",
 "square-p:23",
 "hand-back-point-ribbon:1",
-"h5:2"
+"h5:2",
+"blackboard:0",
+"dial-med:6",
+"cedi-sign:21",
+"arrow-alt-square-left:21",
+"triangle:5",
+"wardrobe:19",
+"camera-viewfinder:24",
+"plug-circle-plus:21",
+"envelope-open:19"
 ];

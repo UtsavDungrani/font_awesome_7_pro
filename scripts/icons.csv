@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-blackboard,0,fa-solid fa-blackboard,Blackboard,Solid
-dial-med,6,fa-duotone fa-dial-med,Dial Med,Duotone Solid
-cedi-sign,21,fa-sharp fa-solid fa-cedi-sign,Cedi Sign,Sharp Solid
-arrow-alt-square-left,21,fa-sharp fa-solid fa-arrow-alt-square-left,Arrow Alt Square Left,Sharp Solid
-triangle,5,fa-chisel fa-regular fa-triangle,Triangle,Chisel Regular
-wardrobe,19,fa-sharp fa-light fa-wardrobe,Wardrobe,Sharp Light
-camera-viewfinder,24,fa-sharp-duotone fa-regular fa-camera-viewfinder,Camera Viewfinder,Sharp Duotone Regular
-plug-circle-plus,21,fa-sharp fa-solid fa-plug-circle-plus,Plug Circle Plus,Sharp Solid
-envelope-open,19,fa-sharp fa-light fa-envelope-open,Envelope Open,Sharp Light
 copy,34,fa-utility-fill fa-semibold fa-copy,Copy,Utility Fill Semibold
 pig,8,fa-duotone fa-regular fa-pig,Pig,Duotone Regular
 book-open-reader,23,fa-sharp-duotone fa-light fa-book-open-reader,Book Open Reader,Sharp Duotone Light

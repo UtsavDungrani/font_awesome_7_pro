@@ -10106,5 +10106,14 @@ window.FA_PUBLISHED = [
 "gauge-min:0",
 "square-half-stroke-horizontal:9",
 "box-isometric-tape:20",
-"weight:8"
+"weight:8",
+"magnifying-glass-arrows-rotate:26",
+"card-club:9",
+"arrow-down-from-bracket:21",
+"star-of-david:24",
+"sandwich:8",
+"image-slash:1",
+"apartment:24",
+"arrows-rotate:20",
+"chart-mixed-up-circle-dollar:8"
 ];

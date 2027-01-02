@@ -10052,5 +10052,14 @@ window.FA_PUBLISHED = [
 "key:6",
 "viruses:20",
 "square-y:19",
-"image-circle-plus:25"
+"image-circle-plus:25",
+"rouble:19",
+"file-audio:7",
+"fork:24",
+"airplay:3",
+"head-side-cough:8",
+"voicemail:7",
+"sax-hot:3",
+"lightbulb-exclamation:22",
+"coin:0"
 ];

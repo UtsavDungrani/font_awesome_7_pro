@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-pencil,34,fa-utility-fill fa-semibold fa-pencil,Pencil,Utility Fill Semibold
-truck-suv,6,fa-duotone fa-truck-suv,Truck Suv,Duotone Solid
-face-viewfinder,24,fa-sharp-duotone fa-regular fa-face-viewfinder,Face Viewfinder,Sharp Duotone Regular
-circle-litecoin,23,fa-sharp-duotone fa-light fa-circle-litecoin,Circle Litecoin,Sharp Duotone Light
-eraser,9,fa-duotone fa-thin fa-eraser,Eraser,Duotone Thin
-cloud-bolt-moon,22,fa-sharp fa-thin fa-cloud-bolt-moon,Cloud Bolt Moon,Sharp Thin
-square-p,23,fa-sharp-duotone fa-light fa-square-p,Square P,Sharp Duotone Light
-hand-back-point-ribbon,1,fa-regular fa-hand-back-point-ribbon,Hand Back Point Ribbon,Regular
-h5,2,fa-light fa-h5,H5,Light
 blackboard,0,fa-solid fa-blackboard,Blackboard,Solid
 dial-med,6,fa-duotone fa-dial-med,Dial Med,Duotone Solid
 cedi-sign,21,fa-sharp fa-solid fa-cedi-sign,Cedi Sign,Sharp Solid

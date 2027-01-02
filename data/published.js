@@ -10025,5 +10025,14 @@ window.FA_PUBLISHED = [
 "barn-silo:25",
 "lights-holiday:25",
 "tree-alt:9",
-"moon-full-inverse:22"
+"moon-full-inverse:22",
+"pencil:34",
+"truck-suv:6",
+"face-viewfinder:24",
+"circle-litecoin:23",
+"eraser:9",
+"cloud-bolt-moon:22",
+"square-p:23",
+"hand-back-point-ribbon:1",
+"h5:2"
 ];

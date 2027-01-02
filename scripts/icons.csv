@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-bowl-rice,9,fa-duotone fa-thin fa-bowl-rice,Bowl Rice,Duotone Thin
-notes-medical,7,fa-duotone fa-light fa-notes-medical,Notes Medical,Duotone Light
-circle-stop,25,fa-sharp-duotone fa-solid fa-circle-stop,Circle Stop,Sharp Duotone Solid
-stopwatch,31,fa-thumbprint fa-light fa-stopwatch,Stopwatch,Thumbprint Light
-neos,4,fa-brands fa-neos,Neos,Brands
-grill-hot,1,fa-regular fa-grill-hot,Grill Hot,Regular
-comment-alt-minus,22,fa-sharp fa-thin fa-comment-alt-minus,Comment Alt Minus,Sharp Thin
-angry,2,fa-light fa-angry,Angry,Light
-computer-mouse-button-right,21,fa-sharp fa-solid fa-computer-mouse-button-right,Computer Mouse Button Right,Sharp Solid
 inventory,0,fa-solid fa-inventory,Inventory,Solid
 comment-dots,21,fa-sharp fa-solid fa-comment-dots,Comment Dots,Sharp Solid
 user-robot,0,fa-solid fa-user-robot,User Robot,Solid

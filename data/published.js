@@ -10061,5 +10061,14 @@ window.FA_PUBLISHED = [
 "voicemail:7",
 "sax-hot:3",
 "lightbulb-exclamation:22",
-"coin:0"
+"coin:0",
+"bowl-rice:9",
+"notes-medical:7",
+"circle-stop:25",
+"stopwatch:31",
+"neos:4",
+"grill-hot:1",
+"comment-alt-minus:22",
+"angry:2",
+"computer-mouse-button-right:21"
 ];

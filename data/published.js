@@ -10088,5 +10088,14 @@ window.FA_PUBLISHED = [
 "angle:6",
 "ear-muffs:2",
 "calendar-arrow-up:21",
-"shop:8"
+"shop:8",
+"cedi-sign:1",
+"book-user:1",
+"genderless:8",
+"h2:2",
+"cards-blank:20",
+"square-terminal:9",
+"norwegian-krone-sign:24",
+"layer-group-plus:24",
+"person-drowning:8"
 ];

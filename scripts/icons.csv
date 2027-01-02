@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-cedi-sign,1,fa-regular fa-cedi-sign,Cedi Sign,Regular
-book-user,1,fa-regular fa-book-user,Book User,Regular
-genderless,8,fa-duotone fa-regular fa-genderless,Genderless,Duotone Regular
-h2,2,fa-light fa-h2,H2,Light
-cards-blank,20,fa-sharp fa-regular fa-cards-blank,Cards Blank,Sharp Regular
-square-terminal,9,fa-duotone fa-thin fa-square-terminal,Square Terminal,Duotone Thin
-norwegian-krone-sign,24,fa-sharp-duotone fa-regular fa-norwegian-krone-sign,Norwegian Krone Sign,Sharp Duotone Regular
-layer-group-plus,24,fa-sharp-duotone fa-regular fa-layer-group-plus,Layer Group Plus,Sharp Duotone Regular
-person-drowning,8,fa-duotone fa-regular fa-person-drowning,Person Drowning,Duotone Regular
 arrow-left-from-bracket,7,fa-duotone fa-light fa-arrow-left-from-bracket,Arrow Left From Bracket,Duotone Light
 circle-half,23,fa-sharp-duotone fa-light fa-circle-half,Circle Half,Sharp Duotone Light
 grid-5,8,fa-duotone fa-regular fa-grid-5,Grid 5,Duotone Regular

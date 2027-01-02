@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-copy,34,fa-utility-fill fa-semibold fa-copy,Copy,Utility Fill Semibold
-pig,8,fa-duotone fa-regular fa-pig,Pig,Duotone Regular
-book-open-reader,23,fa-sharp-duotone fa-light fa-book-open-reader,Book Open Reader,Sharp Duotone Light
-clipboard-user,1,fa-regular fa-clipboard-user,Clipboard User,Regular
-eject,2,fa-light fa-eject,Eject,Light
-key,6,fa-duotone fa-key,Key,Duotone Solid
-viruses,20,fa-sharp fa-regular fa-viruses,Viruses,Sharp Regular
-square-y,19,fa-sharp fa-light fa-square-y,Square Y,Sharp Light
-image-circle-plus,25,fa-sharp-duotone fa-solid fa-image-circle-plus,Image Circle Plus,Sharp Duotone Solid
 rouble,19,fa-sharp fa-light fa-rouble,Rouble,Sharp Light
 file-audio,7,fa-duotone fa-light fa-file-audio,File Audio,Duotone Light
 fork,24,fa-sharp-duotone fa-regular fa-fork,Fork,Sharp Duotone Regular

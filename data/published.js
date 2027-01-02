@@ -10043,5 +10043,14 @@ window.FA_PUBLISHED = [
 "wardrobe:19",
 "camera-viewfinder:24",
 "plug-circle-plus:21",
-"envelope-open:19"
+"envelope-open:19",
+"copy:34",
+"pig:8",
+"book-open-reader:23",
+"clipboard-user:1",
+"eject:2",
+"key:6",
+"viruses:20",
+"square-y:19",
+"image-circle-plus:25"
 ];

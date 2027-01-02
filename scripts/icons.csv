@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-inventory,0,fa-solid fa-inventory,Inventory,Solid
-comment-dots,21,fa-sharp fa-solid fa-comment-dots,Comment Dots,Sharp Solid
-user-robot,0,fa-solid fa-user-robot,User Robot,Solid
-image-circle-check,20,fa-sharp fa-regular fa-image-circle-check,Image Circle Check,Sharp Regular
-arrow-right,2,fa-light fa-arrow-right,Arrow Right,Light
-clone,6,fa-duotone fa-clone,Clone,Duotone Solid
-5,24,fa-sharp-duotone fa-regular fa-5,5,Sharp Duotone Regular
-square-o,19,fa-sharp fa-light fa-square-o,Square O,Sharp Light
-inventory,23,fa-sharp-duotone fa-light fa-inventory,Inventory,Sharp Duotone Light
 circle-a,25,fa-sharp-duotone fa-solid fa-circle-a,Circle A,Sharp Duotone Solid
 chevron-square-right,3,fa-thin fa-chevron-square-right,Chevron Square Right,Thin
 face-angry-horns,19,fa-sharp fa-light fa-face-angry-horns,Face Angry Horns,Sharp Light

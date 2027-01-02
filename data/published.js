@@ -10070,5 +10070,14 @@ window.FA_PUBLISHED = [
 "grill-hot:1",
 "comment-alt-minus:22",
 "angry:2",
-"computer-mouse-button-right:21"
+"computer-mouse-button-right:21",
+"inventory:0",
+"comment-dots:21",
+"user-robot:0",
+"image-circle-check:20",
+"arrow-right:2",
+"clone:6",
+"5:24",
+"square-o:19",
+"inventory:23"
 ];

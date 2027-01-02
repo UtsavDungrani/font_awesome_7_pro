@@ -10079,5 +10079,14 @@ window.FA_PUBLISHED = [
 "clone:6",
 "5:24",
 "square-o:19",
-"inventory:23"
+"inventory:23",
+"circle-a:25",
+"chevron-square-right:3",
+"face-angry-horns:19",
+"synagogue:24",
+"hand-wave:23",
+"angle:6",
+"ear-muffs:2",
+"calendar-arrow-up:21",
+"shop:8"
 ];

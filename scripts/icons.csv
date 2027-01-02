@@ -1,13 +1,4 @@
 name,style,classes,label,style_label
-arrow-left-from-bracket,7,fa-duotone fa-light fa-arrow-left-from-bracket,Arrow Left From Bracket,Duotone Light
-circle-half,23,fa-sharp-duotone fa-light fa-circle-half,Circle Half,Sharp Duotone Light
-grid-5,8,fa-duotone fa-regular fa-grid-5,Grid 5,Duotone Regular
-external-link-alt,0,fa-solid fa-external-link-alt,External Link Alt,Solid
-section,3,fa-thin fa-section,Section,Thin
-gauge-min,0,fa-solid fa-gauge-min,Gauge Min,Solid
-square-half-stroke-horizontal,9,fa-duotone fa-thin fa-square-half-stroke-horizontal,Square Half Stroke Horizontal,Duotone Thin
-box-isometric-tape,20,fa-sharp fa-regular fa-box-isometric-tape,Box Isometric Tape,Sharp Regular
-weight,8,fa-duotone fa-regular fa-weight,Weight,Duotone Regular
 magnifying-glass-arrows-rotate,26,fa-sharp-duotone fa-thin fa-magnifying-glass-arrows-rotate,Magnifying Glass Arrows Rotate,Sharp Duotone Thin
 card-club,9,fa-duotone fa-thin fa-card-club,Card Club,Duotone Thin
 arrow-down-from-bracket,21,fa-sharp fa-solid fa-arrow-down-from-bracket,Arrow Down From Bracket,Sharp Solid

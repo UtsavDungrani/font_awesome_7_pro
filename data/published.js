@@ -10097,5 +10097,14 @@ window.FA_PUBLISHED = [
 "square-terminal:9",
 "norwegian-krone-sign:24",
 "layer-group-plus:24",
-"person-drowning:8"
+"person-drowning:8",
+"arrow-left-from-bracket:7",
+"circle-half:23",
+"grid-5:8",
+"external-link-alt:0",
+"section:3",
+"gauge-min:0",
+"square-half-stroke-horizontal:9",
+"box-isometric-tape:20",
+"weight:8"
 ];
